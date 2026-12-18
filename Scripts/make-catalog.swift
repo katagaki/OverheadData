@@ -13,7 +13,7 @@ import CryptoKit
 // downloaded: identity, colour, badge, stations for search, and the hash/size
 // used to decide whether an installed copy is stale.
 
-let schemaVersion = 2
+let schemaVersion = 3
 
 let root = CommandLine.arguments.count > 1
     ? CommandLine.arguments[1]

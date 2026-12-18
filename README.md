@@ -28,19 +28,18 @@ The corpus is ~1.2 MB gzipped, the catalog ~86 KB.
 
 `schemaVersion` in `catalog.json` is the contract between the data and the app.
 
-**Additive changes need no bump** — a new optional key, badge style, or segment
-is ignored by older builds. Every field added since v1 is optional for this
-reason.
+Catalog `20261218.19` uses schema 3. Release the app that supports both
+schemas 2 and 3 before publishing this catalog. It can install schema 2 on a
+fresh device and pick up schema 3 through the normal update check.
 
-**Breaking changes** — a renamed, removed, or redefined key — bump it, and in
-the same release freeze the last compatible generation under `legacy/v<old>/`:
-`catalog.json` (with `"dataPath": "legacy/v<old>/"`) plus the `Lines/` and
-`BadgeStyles/` trees as they stood.
+Builds limited to schema 2 retain downloaded data and show an app update
+warning in Timetable Data. Fresh installations of those builds cannot
+download timetables because there is no frozen schema 2 feed.
 
-An old build then sees a schema it cannot read, pins itself to that legacy
-catalog, shows 「アプリの更新が必要です」, and goes on working with frozen data
-instead of silently rotting. New builds read the root catalog and never look at
-`legacy/`.
+Keep the generator and the app’s supported schema in sync. Optional fields
+can usually be added within a schema. When raising the required schema,
+keep the catalog header and required fields readable by the preceding build
+so it can reach its version check.
 
 ## Scheduled train lengths
 
