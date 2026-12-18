@@ -186,6 +186,7 @@ let catalog = obj([
     ("operatorIcons", .array(operatorIcons.map { .string($0) })),
     ("segments", .array(segments)),
     ("operators", .array(operators)),
+    ("ridership", json(path("Ridership.json"))),
     ("lines", .array(lines)),
     ("stations", .array(stations)),
 ])
