@@ -1,0 +1,945 @@
+[
+    {
+        "colorHex": "#008DD1",
+        "delayInfo": {
+            "checkMethod": {
+                "en": "Check the JR East Train Operation Information page or the JR East app. Between 04:00 and 02:00 the next day, delays or suspensions of 30 minutes or more are posted.",
+                "ja": "JR東日本「列車運行情報」ページまたはJR東日本アプリで確認できます。4時〜翌2時の間に30分以上の遅れ・運休が発生または見込まれる場合に掲載されます。"
+            },
+            "statusPageURL": {
+                "en": "https://traininfo.jreast.co.jp/train_info/e/tohoku.aspx",
+                "ja": "https://traininfo.jreast.co.jp/train_info/tohoku.aspx"
+            }
+        },
+        "directions": [
+            {
+                "expressSaturdayHolidayRuns": [],
+                "expressWeekdayRuns": [],
+                "id": "static.RailDirection:JR-East.Tadami.Koide",
+                "intermediateOrigins": [],
+                "isAscending": true,
+                "name": {
+                    "en": "For Koide",
+                    "ja": "小出方面",
+                    "ko": "고이데 방면",
+                    "zh-Hans": "小出方向",
+                    "zh-Hant": "小出方向"
+                },
+                "saturdayHoliday": {
+                    "bands": [
+                        {
+                            "from": "06:08",
+                            "headwayMinutes": 93
+                        },
+                        {
+                            "from": "07:00",
+                            "headwayMinutes": 324
+                        },
+                        {
+                            "from": "13:00",
+                            "headwayMinutes": 235
+                        },
+                        {
+                            "from": "17:00",
+                            "headwayMinutes": 81
+                        },
+                        {
+                            "from": "19:00",
+                            "headwayMinutes": 124
+                        }
+                    ],
+                    "firstDeparture": "06:08",
+                    "lastDeparture": "21:46",
+                    "trainType": "Local"
+                },
+                "weekday": {
+                    "bands": [
+                        {
+                            "from": "06:08",
+                            "headwayMinutes": 93
+                        },
+                        {
+                            "from": "07:00",
+                            "headwayMinutes": 324
+                        },
+                        {
+                            "from": "13:00",
+                            "headwayMinutes": 235
+                        },
+                        {
+                            "from": "17:00",
+                            "headwayMinutes": 81
+                        },
+                        {
+                            "from": "19:00",
+                            "headwayMinutes": 124
+                        }
+                    ],
+                    "firstDeparture": "06:08",
+                    "lastDeparture": "21:46",
+                    "trainType": "Local"
+                }
+            },
+            {
+                "expressSaturdayHolidayRuns": [],
+                "expressWeekdayRuns": [],
+                "id": "static.RailDirection:JR-East.Tadami.AizuWakamatsu",
+                "intermediateOrigins": [],
+                "isAscending": false,
+                "name": {
+                    "en": "For Aizu-Wakamatsu",
+                    "ja": "会津若松方面",
+                    "ko": "아이즈와카마쓰 방면",
+                    "zh-Hans": "会津若松方向",
+                    "zh-Hant": "會津若松方向"
+                },
+                "saturdayHoliday": {
+                    "bands": [
+                        {
+                            "from": "05:36",
+                            "headwayMinutes": 456
+                        },
+                        {
+                            "from": "13:00",
+                            "headwayMinutes": 180
+                        }
+                    ],
+                    "firstDeparture": "05:36",
+                    "lastDeparture": "19:48",
+                    "trainType": "Local"
+                },
+                "weekday": {
+                    "bands": [
+                        {
+                            "from": "05:36",
+                            "headwayMinutes": 456
+                        },
+                        {
+                            "from": "13:00",
+                            "headwayMinutes": 180
+                        },
+                        {
+                            "from": "16:00",
+                            "headwayMinutes": 111
+                        }
+                    ],
+                    "firstDeparture": "05:36",
+                    "lastDeparture": "19:48",
+                    "trainType": "Local"
+                }
+            }
+        ],
+        "hopTimesMinutes": [3, 5, 5, 6, 5, 3, 3, 8, 6, 6, 5, 8, 6, 3, 4, 4, 9, 8, 7, 10, 6, 10, 7, 4, 8, 7, 20, 30, 10, 5, 7, 6, 4, 4, 6],
+        "id": "Railway:JR-East.Tadami",
+        "isLoop": false,
+        "name": {
+            "en": "JR Tadami Line",
+            "ja": "只見線",
+            "ko": "다다미선",
+            "zh-Hans": "只见线",
+            "zh-Hant": "只見線"
+        },
+        "operatorId": "Operator:JR-East",
+        "stations": [
+            {
+                "id": "Station:JR-East.Tadami.AizuWakamatsu",
+                "latitude": 37.508824,
+                "longitude": 139.930159,
+                "name": {
+                    "en": "Aizu-Wakamatsu",
+                    "ja": "会津若松",
+                    "ko": "아이즈와카마쓰",
+                    "zh-Hans": "会津若松",
+                    "zh-Hant": "會津若松"
+                },
+                "stationCode": ""
+            },
+            {
+                "id": "Station:JR-East.Tadami.Nanukamachi",
+                "latitude": 37.50121,
+                "longitude": 139.918958,
+                "name": {
+                    "en": "Nanukamachi",
+                    "ja": "七日町",
+                    "ko": "나누카마치",
+                    "zh-Hans": "七日町",
+                    "zh-Hant": "七日町"
+                },
+                "stationCode": ""
+            },
+            {
+                "id": "Station:JR-East.Tadami.NishiWakamatsu",
+                "latitude": 37.486034,
+                "longitude": 139.914172,
+                "name": {
+                    "en": "Nishi-Wakamatsu",
+                    "ja": "西若松",
+                    "ko": "니시와카마쓰",
+                    "zh-Hans": "西若松",
+                    "zh-Hant": "西若松"
+                },
+                "stationCode": ""
+            },
+            {
+                "id": "Station:JR-East.Tadami.AizuHongo",
+                "latitude": 37.463488,
+                "longitude": 139.892987,
+                "name": {
+                    "en": "Aizu-Hongo",
+                    "ja": "会津本郷",
+                    "ko": "아이즈혼고",
+                    "zh-Hans": "会津本乡",
+                    "zh-Hant": "會津本鄉"
+                },
+                "stationCode": ""
+            },
+            {
+                "id": "Station:JR-East.Tadami.AizuTakada",
+                "latitude": 37.470839,
+                "longitude": 139.841266,
+                "name": {
+                    "en": "Aizu-Takada",
+                    "ja": "会津高田",
+                    "ko": "아이즈타카다",
+                    "zh-Hans": "会津高田",
+                    "zh-Hant": "會津高田"
+                },
+                "stationCode": ""
+            },
+            {
+                "id": "Station:JR-East.Tadami.Negishi",
+                "latitude": 37.501885,
+                "longitude": 139.828603,
+                "name": {
+                    "en": "Negishi",
+                    "ja": "根岸",
+                    "ko": "네기시",
+                    "zh-Hans": "根岸",
+                    "zh-Hant": "根岸"
+                },
+                "stationCode": ""
+            },
+            {
+                "id": "Station:JR-East.Tadami.Niitsuru",
+                "latitude": 37.517161,
+                "longitude": 139.828499,
+                "name": {
+                    "en": "Niitsuru",
+                    "ja": "新鶴",
+                    "ko": "니쓰루",
+                    "zh-Hans": "新鹤",
+                    "zh-Hant": "新鶴"
+                },
+                "stationCode": ""
+            },
+            {
+                "id": "Station:JR-East.Tadami.Wakamiya",
+                "latitude": 37.535243,
+                "longitude": 139.828321,
+                "name": {
+                    "en": "Wakamiya",
+                    "ja": "若宮",
+                    "ko": "와카미야",
+                    "zh-Hans": "若宫",
+                    "zh-Hant": "若宮"
+                },
+                "stationCode": ""
+            },
+            {
+                "id": "Station:JR-East.Tadami.AizuBange",
+                "latitude": 37.556695,
+                "longitude": 139.821509,
+                "name": {
+                    "en": "Aizu-Bange",
+                    "ja": "会津坂下",
+                    "ko": "아이즈반게",
+                    "zh-Hans": "会津坂下",
+                    "zh-Hant": "會津坂下"
+                },
+                "stationCode": ""
+            },
+            {
+                "id": "Station:JR-East.Tadami.Todera",
+                "latitude": 37.569368,
+                "longitude": 139.785241,
+                "name": {
+                    "en": "Todera",
+                    "ja": "塔寺",
+                    "ko": "도데라",
+                    "zh-Hans": "塔寺",
+                    "zh-Hant": "塔寺"
+                },
+                "stationCode": ""
+            },
+            {
+                "id": "Station:JR-East.Tadami.AizuSakamoto",
+                "latitude": 37.553266,
+                "longitude": 139.756802,
+                "name": {
+                    "en": "Aizu-Sakamoto",
+                    "ja": "会津坂本",
+                    "ko": "아이즈사카모토",
+                    "zh-Hans": "会津坂本",
+                    "zh-Hant": "會津坂本"
+                },
+                "stationCode": ""
+            },
+            {
+                "id": "Station:JR-East.Tadami.AizuYanaizu",
+                "latitude": 37.538664,
+                "longitude": 139.723817,
+                "name": {
+                    "en": "Aizu-Yanaizu",
+                    "ja": "会津柳津",
+                    "ko": "아이즈야나이즈",
+                    "zh-Hans": "会津柳津",
+                    "zh-Hant": "會津柳津"
+                },
+                "stationCode": ""
+            },
+            {
+                "id": "Station:JR-East.Tadami.Godo",
+                "latitude": 37.51636,
+                "longitude": 139.709911,
+                "name": {
+                    "en": "Godo",
+                    "ja": "郷戸",
+                    "ko": "고도",
+                    "zh-Hans": "乡户",
+                    "zh-Hant": "鄉戶"
+                },
+                "stationCode": ""
+            },
+            {
+                "id": "Station:JR-East.Tadami.Takiya",
+                "latitude": 37.494315,
+                "longitude": 139.69799,
+                "name": {
+                    "en": "Takiya",
+                    "ja": "滝谷",
+                    "ko": "다키야",
+                    "zh-Hans": "泷谷",
+                    "zh-Hant": "瀧谷"
+                },
+                "stationCode": ""
+            },
+            {
+                "id": "Station:JR-East.Tadami.AizuHinohara",
+                "latitude": 37.491664,
+                "longitude": 139.679382,
+                "name": {
+                    "en": "Aizu-Hinohara",
+                    "ja": "会津桧原",
+                    "ko": "아이즈히노하라",
+                    "zh-Hans": "会津桧原",
+                    "zh-Hant": "會津檜原"
+                },
+                "stationCode": ""
+            },
+            {
+                "id": "Station:JR-East.Tadami.AizuNishikata",
+                "latitude": 37.480937,
+                "longitude": 139.661528,
+                "name": {
+                    "en": "Aizu-Nishikata",
+                    "ja": "会津西方",
+                    "ko": "아이즈니시카타",
+                    "zh-Hans": "会津西方",
+                    "zh-Hant": "會津西方"
+                },
+                "stationCode": ""
+            },
+            {
+                "id": "Station:JR-East.Tadami.AizuMiyashita",
+                "latitude": 37.471169,
+                "longitude": 139.647102,
+                "name": {
+                    "en": "Aizu-Miyashita",
+                    "ja": "会津宮下",
+                    "ko": "아이즈미야시타",
+                    "zh-Hans": "会津宫下",
+                    "zh-Hant": "會津宮下"
+                },
+                "stationCode": ""
+            },
+            {
+                "id": "Station:JR-East.Tadami.Hayato",
+                "latitude": 37.469953,
+                "longitude": 139.593605,
+                "name": {
+                    "en": "Hayato",
+                    "ja": "早戸",
+                    "ko": "하야토",
+                    "zh-Hans": "早户",
+                    "zh-Hant": "早戶"
+                },
+                "stationCode": ""
+            },
+            {
+                "id": "Station:JR-East.Tadami.AizuMizunuma",
+                "latitude": 37.483026,
+                "longitude": 139.560733,
+                "name": {
+                    "en": "Aizu-Mizunuma",
+                    "ja": "会津水沼",
+                    "ko": "아이즈미즈누마",
+                    "zh-Hans": "会津水沼",
+                    "zh-Hant": "會津水沼"
+                },
+                "stationCode": ""
+            },
+            {
+                "id": "Station:JR-East.Tadami.AizuNakagawa",
+                "latitude": 37.473785,
+                "longitude": 139.532135,
+                "name": {
+                    "en": "Aizu-Nakagawa",
+                    "ja": "会津中川",
+                    "ko": "아이즈나카가와",
+                    "zh-Hans": "会津中川",
+                    "zh-Hant": "會津中川"
+                },
+                "stationCode": ""
+            },
+            {
+                "id": "Station:JR-East.Tadami.AizuKawaguchi",
+                "latitude": 37.455076,
+                "longitude": 139.52384,
+                "name": {
+                    "en": "Aizu-Kawaguchi",
+                    "ja": "会津川口",
+                    "ko": "아이즈카와구치",
+                    "zh-Hans": "会津川口",
+                    "zh-Hant": "會津川口"
+                },
+                "stationCode": ""
+            },
+            {
+                "id": "Station:JR-East.Tadami.Honna",
+                "latitude": 37.44476,
+                "longitude": 139.49882,
+                "name": {
+                    "en": "Honna",
+                    "ja": "本名",
+                    "ko": "혼나",
+                    "zh-Hans": "本名",
+                    "zh-Hant": "本名"
+                },
+                "stationCode": ""
+            },
+            {
+                "id": "Station:JR-East.Tadami.AizuKosugawa",
+                "latitude": 37.398684,
+                "longitude": 139.469405,
+                "name": {
+                    "en": "Aizu-Kosugawa",
+                    "ja": "会津越川",
+                    "ko": "아이즈코스가와",
+                    "zh-Hans": "会津越川",
+                    "zh-Hant": "會津越川"
+                },
+                "stationCode": ""
+            },
+            {
+                "id": "Station:JR-East.Tadami.AizuYokota",
+                "latitude": 37.392353,
+                "longitude": 139.435853,
+                "name": {
+                    "en": "Aizu-Yokota",
+                    "ja": "会津横田",
+                    "ko": "아이즈요코타",
+                    "zh-Hans": "会津横田",
+                    "zh-Hant": "會津橫田"
+                },
+                "stationCode": ""
+            },
+            {
+                "id": "Station:JR-East.Tadami.AizuOshio",
+                "latitude": 37.392803,
+                "longitude": 139.413044,
+                "name": {
+                    "en": "Aizu-Oshio",
+                    "ja": "会津大塩",
+                    "ko": "아이즈오시오",
+                    "zh-Hans": "会津大盐",
+                    "zh-Hant": "會津大鹽"
+                },
+                "stationCode": ""
+            },
+            {
+                "id": "Station:JR-East.Tadami.AizuShiozawa",
+                "latitude": 37.393599,
+                "longitude": 139.355096,
+                "name": {
+                    "en": "Aizu-Shiozawa",
+                    "ja": "会津塩沢",
+                    "ko": "아이즈시오자와",
+                    "zh-Hans": "会津盐泽",
+                    "zh-Hant": "會津鹽澤"
+                },
+                "stationCode": ""
+            },
+            {
+                "id": "Station:JR-East.Tadami.AizuGamo",
+                "latitude": 37.381775,
+                "longitude": 139.333213,
+                "name": {
+                    "en": "Aizu-Gamo",
+                    "ja": "会津蒲生",
+                    "ko": "아이즈가모",
+                    "zh-Hans": "会津蒲生",
+                    "zh-Hant": "會津蒲生"
+                },
+                "stationCode": ""
+            },
+            {
+                "id": "Station:JR-East.Tadami.Tadami",
+                "latitude": 37.350239,
+                "longitude": 139.314783,
+                "name": {
+                    "en": "Tadami",
+                    "ja": "只見",
+                    "ko": "다다미",
+                    "zh-Hans": "只见",
+                    "zh-Hant": "只見"
+                },
+                "stationCode": ""
+            },
+            {
+                "id": "Station:JR-East.Tadami.Oshirakawa",
+                "latitude": 37.341687,
+                "longitude": 139.121373,
+                "name": {
+                    "en": "Oshirakawa",
+                    "ja": "大白川",
+                    "ko": "오시라카와",
+                    "zh-Hans": "大白川",
+                    "zh-Hant": "大白川"
+                },
+                "stationCode": ""
+            },
+            {
+                "id": "Station:JR-East.Tadami.Irihirose",
+                "latitude": 37.358818,
+                "longitude": 139.06599,
+                "name": {
+                    "en": "Irihirose",
+                    "ja": "入広瀬",
+                    "ko": "이리히로세",
+                    "zh-Hans": "入广濑",
+                    "zh-Hant": "入廣瀨"
+                },
+                "stationCode": ""
+            },
+            {
+                "id": "Station:JR-East.Tadami.Kamijo",
+                "latitude": 37.346836,
+                "longitude": 139.050698,
+                "name": {
+                    "en": "Kamijo",
+                    "ja": "上条",
+                    "ko": "가미조",
+                    "zh-Hans": "上条",
+                    "zh-Hant": "上條"
+                },
+                "stationCode": ""
+            },
+            {
+                "id": "Station:JR-East.Tadami.EchigoSuhara",
+                "latitude": 37.320591,
+                "longitude": 139.017463,
+                "name": {
+                    "en": "Echigo-Suhara",
+                    "ja": "越後須原",
+                    "ko": "에치고스하라",
+                    "zh-Hans": "越后须原",
+                    "zh-Hant": "越後須原"
+                },
+                "stationCode": ""
+            },
+            {
+                "id": "Station:JR-East.Tadami.UonumaTanaka",
+                "latitude": 37.294413,
+                "longitude": 138.992578,
+                "name": {
+                    "en": "Uonuma-Tanaka",
+                    "ja": "魚沼田中",
+                    "ko": "우오누마타나카",
+                    "zh-Hans": "鱼沼田中",
+                    "zh-Hant": "魚沼田中"
+                },
+                "stationCode": ""
+            },
+            {
+                "id": "Station:JR-East.Tadami.EchigoHirose",
+                "latitude": 37.274363,
+                "longitude": 138.981141,
+                "name": {
+                    "en": "Echigo-Hirose",
+                    "ja": "越後広瀬",
+                    "ko": "에치고히로세",
+                    "zh-Hans": "越后广濑",
+                    "zh-Hant": "越後廣瀨"
+                },
+                "stationCode": ""
+            },
+            {
+                "id": "Station:JR-East.Tadami.Yabukami",
+                "latitude": 37.256737,
+                "longitude": 138.975698,
+                "name": {
+                    "en": "Yabukami",
+                    "ja": "藪神",
+                    "ko": "야부카미",
+                    "zh-Hans": "薮神",
+                    "zh-Hant": "藪神"
+                },
+                "stationCode": ""
+            },
+            {
+                "id": "Station:JR-East.Tadami.Koide",
+                "latitude": 37.233581,
+                "longitude": 138.953526,
+                "name": {
+                    "en": "Koide",
+                    "ja": "小出",
+                    "ko": "고이데",
+                    "zh-Hans": "小出",
+                    "zh-Hant": "小出"
+                },
+                "stationCode": ""
+            }
+        ],
+        "stopPatterns": [],
+        "throughServices": [
+            {
+                "connectingLineId": "Railway:Aizu.Aizu",
+                "end": "ascending",
+                "junctionStationId": "Station:JR-East.Tadami.NishiWakamatsu",
+                "lineName": {
+                    "en": "Aizu Railway Aizu Line",
+                    "ja": "会津鉄道会津線",
+                    "ko": "아이즈 철도 아이즈선",
+                    "zh-Hans": "会津铁道会津线",
+                    "zh-Hant": "會津鐵道會津線"
+                },
+                "toward": {
+                    "en": "For Aizukogen-Ozeguchi",
+                    "ja": "会津高原尾瀬口方面",
+                    "ko": "아이즈코겐오제구치 방면",
+                    "zh-Hans": "会津高原尾濑口方向",
+                    "zh-Hant": "會津高原尾瀨口方向"
+                }
+            }
+        ],
+        "timetableRuns": [
+            {
+                "ascending": true,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 0,
+                "startsHere": true,
+                "stops": [368, 371, 376, 381, 387, 392, 395, 398, 407, 413, 419, 424, 432, 438, 441, 446, 458, 467, 475, 481, 495, 501, 512, 519, 522, 531, 537, 570, 599, 609, 614, 621, 626, 631, 635, 641],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 28,
+                "startsHere": true,
+                "stops": [382, 392, 397, 404, 409, 414, 418, 424],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 0,
+                "startsHere": true,
+                "stops": [461, 464, 469, 475, 482, 488, 491, 495, 505, 511, 517, 522, 530, 536, 539, 544, 555, 564, 571, 578, 583],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 0,
+                "startsHere": true,
+                "stops": [785, 788, 792, 798, 804, 809, 812, 816, 827, 834, 840, 845, 853, 858, 861, 865, 870, 879, 886, 893, 929, 935, 945, 952, 956, 964, 971, 991, 1024, 1035, 1040, 1046, 1052, 1056, 1061, 1067],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 0,
+                "startsHere": true,
+                "stops": [1020, 1023, 1032, 1037, 1043, 1048, 1051, 1054, 1060, 1067, 1073, 1078, 1085, 1091, 1094, 1098, 1102, 1111, 1119, 1126, 1141, 1147, 1157, 1164, 1168, 1176, 1183, 1203, 1233, 1244, 1249, 1256, 1262, 1266, 1271, 1277],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 0,
+                "startsHere": true,
+                "stops": [1062, 1065, 1070, 1075, 1081, 1086, 1089, 1092, 1096],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 0,
+                "startsHere": true,
+                "stops": [1182, 1185, 1191, 1197, 1203, 1208, 1211, 1215, 1223, 1229, 1235, 1240, 1248, 1253, 1257, 1261, 1264, 1274, 1281, 1288, 1293],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 0,
+                "startsHere": true,
+                "stops": [1306, 1309, 1314, 1319, 1325, 1330, 1333, 1336, 1341, 1348, 1354, 1359, 1366, 1372, 1375, 1379, 1383, 1392, 1400, 1406, 1411],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": false,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 20,
+                "startsHere": true,
+                "stops": [331, 336, 342, 350, 360, 363, 367, 370, 376, 383, 388, 394, 404, 408, 411, 414, 420, 426, 433, 438, 442],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": false,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 35,
+                "startsHere": true,
+                "stops": [336, 342, 347, 351, 358, 364, 370, 392, 431, 440, 447, 455, 458, 465, 476, 521, 526, 533, 540, 555, 558, 562, 565, 571, 578, 583, 589, 597, 601, 605, 608, 613, 619, 626, 629, 632],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": false,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 20,
+                "startsHere": true,
+                "stops": [426, 432, 438, 446, 456, 459, 463, 467, 472, 480, 485, 491, 503, 507, 510, 513, 518, 524, 531, 535, 538],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": false,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 20,
+                "startsHere": true,
+                "stops": [749, 754, 760, 768, 777, 781, 785, 788, 794, 801, 806, 812, 821, 826, 829, 832, 837, 843, 849, 852, 855],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": false,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 35,
+                "startsHere": true,
+                "stops": [792, 798, 803, 807, 814, 820, 825, 837, 875, 884, 890, 899, 902, 909, 919, 935, 939, 945, 953, 963, 966, 970, 974, 979, 987, 991, 997, 1005, 1009, 1012, 1015, 1021, 1026, 1037, 1040, 1044],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": false,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 35,
+                "startsHere": true,
+                "stops": [972, 979, 983, 988, 994, 1001, 1006, 1021, 1081, 1091, 1097, 1106, 1109, 1116, 1127, 1148, 1152, 1159, 1166, 1176, 1180, 1184, 1187, 1193, 1200, 1205, 1211, 1220, 1225, 1228, 1231, 1236, 1242, 1248, 1251, 1255],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": false,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 8,
+                "startsHere": true,
+                "stops": [1107, 1111, 1115, 1118, 1123, 1129, 1137, 1140, 1143],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": false,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 35,
+                "startsHere": true,
+                "stops": [1188, 1194, 1199, 1204, 1210, 1217, 1222, 1232],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": true,
+                "stops": [368, 371, 376, 381, 387, 392, 395, 398, 407, 413, 419, 424, 432, 438, 441, 446, 458, 467, 475, 481, 495, 501, 512, 519, 522, 531, 537, 570, 599, 609, 614, 621, 626, 631, 635, 641],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 28,
+                "startsHere": true,
+                "stops": [382, 392, 397, 404, 409, 414, 418, 424],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": true,
+                "stops": [461, 464, 469, 475, 482, 488, 491, 495, 505, 511, 517, 522, 530, 536, 539, 544, 555, 564, 571, 578, 583],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": true,
+                "stops": [785, 788, 792, 798, 804, 809, 812, 816, 827, 834, 840, 845, 853, 858, 861, 865, 870, 879, 886, 893, 929, 935, 945, 952, 956, 964, 971, 991, 1024, 1035, 1040, 1046, 1052, 1056, 1061, 1067],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": true,
+                "stops": [1020, 1023, 1032, 1037, 1043, 1048, 1051, 1054, 1060, 1067, 1073, 1078, 1085, 1091, 1094, 1098, 1102, 1111, 1119, 1126, 1141, 1147, 1157, 1164, 1168, 1176, 1183, 1203, 1233, 1244, 1249, 1256, 1262, 1266, 1271, 1277],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": true,
+                "stops": [1062, 1065, 1070, 1075, 1081, 1086, 1089, 1092, 1096],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 28,
+                "startsHere": true,
+                "stops": [1132, 1142, 1147, 1153, 1159, 1163, 1167, 1173],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": true,
+                "stops": [1182, 1185, 1191, 1197, 1203, 1208, 1211, 1215, 1223, 1229, 1235, 1240, 1248, 1253, 1257, 1261, 1264, 1274, 1281, 1288, 1293],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": true,
+                "stops": [1306, 1309, 1314, 1319, 1325, 1330, 1333, 1336, 1341, 1348, 1354, 1359, 1366, 1372, 1375, 1379, 1383, 1392, 1400, 1406, 1411],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": false,
+                "calendar": "Weekday",
+                "startIndex": 20,
+                "startsHere": true,
+                "stops": [331, 336, 342, 350, 360, 363, 367, 370, 376, 383, 388, 394, 404, 408, 411, 414, 420, 426, 433, 438, 442],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": false,
+                "calendar": "Weekday",
+                "startIndex": 35,
+                "startsHere": true,
+                "stops": [336, 342, 347, 351, 358, 364, 370, 392, 431, 440, 447, 455, 458, 465, 476, 521, 526, 533, 540, 555, 558, 562, 565, 571, 578, 583, 589, 597, 601, 605, 608, 613, 619, 626, 629, 632],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": false,
+                "calendar": "Weekday",
+                "startIndex": 20,
+                "startsHere": true,
+                "stops": [426, 432, 438, 446, 456, 459, 463, 467, 472, 480, 485, 491, 503, 507, 510, 513, 518, 524, 531, 535, 538],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": false,
+                "calendar": "Weekday",
+                "startIndex": 20,
+                "startsHere": true,
+                "stops": [749, 754, 760, 768, 777, 781, 785, 788, 794, 801, 806, 812, 821, 826, 829, 832, 837, 843, 849, 852, 855],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": false,
+                "calendar": "Weekday",
+                "startIndex": 35,
+                "startsHere": true,
+                "stops": [792, 798, 803, 807, 814, 820, 825, 837, 875, 884, 890, 899, 902, 909, 919, 935, 939, 945, 953, 963, 966, 970, 974, 979, 987, 991, 997, 1005, 1009, 1012, 1015, 1021, 1026, 1037, 1040, 1044],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": false,
+                "calendar": "Weekday",
+                "startIndex": 35,
+                "startsHere": true,
+                "stops": [972, 979, 983, 988, 994, 1001, 1006, 1021, 1081, 1091, 1097, 1106, 1109, 1116, 1127, 1148, 1152, 1159, 1166, 1176, 1180, 1184, 1187, 1193, 1200, 1205, 1211, 1220, 1225, 1228, 1231, 1236, 1242, 1248, 1251, 1255],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": false,
+                "calendar": "Weekday",
+                "startIndex": 35,
+                "startsHere": true,
+                "stops": [1083, 1089, 1094, 1098, 1105, 1111, 1116, 1127],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": false,
+                "calendar": "Weekday",
+                "startIndex": 8,
+                "startsHere": true,
+                "stops": [1107, 1111, 1115, 1118, 1123, 1129, 1137, 1140, 1143],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": false,
+                "calendar": "Weekday",
+                "startIndex": 35,
+                "startsHere": true,
+                "stops": [1188, 1194, 1199, 1204, 1210, 1217, 1222, 1232],
+                "terminates": true,
+                "type": "Local"
+            }
+        ],
+        "upHopTimesMinutes": [3, 3, 7, 6, 5, 3, 3, 4, 9, 6, 5, 7, 6, 3, 4, 3, 10, 8, 6, 5, 21, 11, 7, 3, 9, 6, 9, 39, 12, 5, 6, 7, 4, 5, 6]
+    }
+]
