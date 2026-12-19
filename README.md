@@ -26,20 +26,17 @@ The corpus is ~1.2 MB gzipped, the catalog ~86 KB.
 
 ## Schema changes
 
-`schemaVersion` in `catalog.json` is the contract between the data and the app.
+The app reads `schemaVersion` in `catalog.json` to check whether it can
+install the data.
 
-Catalog `20261218.19` uses schema 3. Release the app that supports both
-schemas 2 and 3 before publishing this catalog. It can install schema 2 on a
-fresh device and pick up schema 3 through the normal update check.
+Older builds that only support schema 2 keep their downloaded timetables
+and show an app update warning in Timetable Data. Fresh installs of those
+builds cannot download timetables because there is no separate schema 2 feed.
 
-Builds limited to schema 2 retain downloaded data and show an app update
-warning in Timetable Data. Fresh installations of those builds cannot
-download timetables because there is no frozen schema 2 feed.
-
-Keep the generator and the app’s supported schema in sync. Optional fields
-can usually be added within a schema. When raising the required schema,
-keep the catalog header and required fields readable by the preceding build
-so it can reach its version check.
+Keep the catalog generator and the app’s supported schema versions in sync.
+Adding optional fields usually doesn’t require a new schema. When you raise
+`schemaVersion`, keep the catalog header and required fields readable by
+the previous build so it can still check the version.
 
 ## Scheduled train lengths
 
