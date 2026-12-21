@@ -1,0 +1,961 @@
+[
+    {
+        "colorHex": "#3399FF",
+        "delayInfo": {
+            "checkMethod": {
+                "en": "Check the JR East Train Operation Information page or the JR East app. Between 04:00 and 02:00 the next day, delays or suspensions of 30 minutes or more are posted.",
+                "ja": "JR東日本「列車運行情報」ページまたはJR東日本アプリで確認できます。4時〜翌2時の間に30分以上の遅れ・運休が発生または見込まれる場合に掲載されます。"
+            },
+            "statusPageURL": {
+                "en": "https://traininfo.jreast.co.jp/train_info/e/tohoku.aspx",
+                "ja": "https://traininfo.jreast.co.jp/train_info/tohoku.aspx"
+            }
+        },
+        "directions": [
+            {
+                "expressSaturdayHolidayRuns": [],
+                "expressWeekdayRuns": [],
+                "id": "static.RailDirection:JR-East.Kamaishi.Kamaishi",
+                "intermediateOrigins": [],
+                "isAscending": true,
+                "name": {
+                    "en": "For Kamaishi",
+                    "ja": "釜石方面",
+                    "ko": "가마이시 방면",
+                    "zh-Hans": "釜石方向",
+                    "zh-Hant": "釜石方向"
+                },
+                "saturdayHoliday": {
+                    "bands": [
+                        {
+                            "from": "06:35",
+                            "headwayMinutes": 145
+                        },
+                        {
+                            "from": "09:00",
+                            "headwayMinutes": 90.5
+                        },
+                        {
+                            "from": "13:00",
+                            "headwayMinutes": 132
+                        },
+                        {
+                            "from": "17:00",
+                            "headwayMinutes": 50
+                        },
+                        {
+                            "from": "19:00",
+                            "headwayMinutes": 64
+                        }
+                    ],
+                    "firstDeparture": "06:35",
+                    "lastDeparture": "20:47",
+                    "trainType": "Local"
+                },
+                "weekday": {
+                    "bands": [
+                        {
+                            "from": "06:35",
+                            "headwayMinutes": 145
+                        },
+                        {
+                            "from": "09:00",
+                            "headwayMinutes": 90.5
+                        },
+                        {
+                            "from": "13:00",
+                            "headwayMinutes": 132
+                        },
+                        {
+                            "from": "17:00",
+                            "headwayMinutes": 50
+                        },
+                        {
+                            "from": "19:00",
+                            "headwayMinutes": 64
+                        }
+                    ],
+                    "firstDeparture": "06:35",
+                    "lastDeparture": "20:47",
+                    "trainType": "Local"
+                }
+            },
+            {
+                "expressSaturdayHolidayRuns": [],
+                "expressWeekdayRuns": [],
+                "id": "static.RailDirection:JR-East.Kamaishi.Hanamaki",
+                "intermediateOrigins": [],
+                "isAscending": false,
+                "name": {
+                    "en": "For Hanamaki",
+                    "ja": "花巻方面",
+                    "ko": "하나마키 방면",
+                    "zh-Hans": "花卷方向",
+                    "zh-Hant": "花捲方向"
+                },
+                "saturdayHoliday": {
+                    "bands": [
+                        {
+                            "from": "05:23",
+                            "headwayMinutes": 76
+                        },
+                        {
+                            "from": "06:00",
+                            "headwayMinutes": 49
+                        },
+                        {
+                            "from": "07:00",
+                            "headwayMinutes": 135
+                        },
+                        {
+                            "from": "15:00",
+                            "headwayMinutes": 63
+                        }
+                    ],
+                    "firstDeparture": "05:23",
+                    "lastDeparture": "18:53",
+                    "trainType": "Local"
+                },
+                "weekday": {
+                    "bands": [
+                        {
+                            "from": "05:23",
+                            "headwayMinutes": 76
+                        },
+                        {
+                            "from": "06:00",
+                            "headwayMinutes": 49
+                        },
+                        {
+                            "from": "07:00",
+                            "headwayMinutes": 135
+                        },
+                        {
+                            "from": "15:00",
+                            "headwayMinutes": 63
+                        }
+                    ],
+                    "firstDeparture": "05:23",
+                    "lastDeparture": "18:53",
+                    "trainType": "Local"
+                }
+            }
+        ],
+        "hopTimesMinutes": [8, 4, 3, 5, 4, 7, 5, 8, 4, 5, 4, 3, 6, 5, 5, 4, 6, 6, 11, 10, 5, 5, 4],
+        "id": "Railway:JR-East.Kamaishi",
+        "isLoop": false,
+        "name": {
+            "en": "JR Kamaishi Line",
+            "ja": "釜石線",
+            "ko": "가마이시선",
+            "zh-Hans": "釜石线",
+            "zh-Hant": "釜石線"
+        },
+        "operatorId": "Operator:JR-East",
+        "stations": [
+            {
+                "id": "Station:JR-East.Kamaishi.Hanamaki",
+                "latitude": 39.393182,
+                "longitude": 141.110458,
+                "name": {
+                    "en": "Hanamaki",
+                    "ja": "花巻",
+                    "ko": "하나마키",
+                    "zh-Hans": "花卷",
+                    "zh-Hant": "花捲"
+                },
+                "stationCode": ""
+            },
+            {
+                "id": "Station:JR-East.Kamaishi.Nitanai",
+                "latitude": 39.406819,
+                "longitude": 141.140889,
+                "name": {
+                    "en": "Nitanai",
+                    "ja": "似内",
+                    "ko": "니타나이",
+                    "zh-Hans": "似内",
+                    "zh-Hant": "似內"
+                },
+                "stationCode": ""
+            },
+            {
+                "id": "Station:JR-East.Kamaishi.ShinHanamaki",
+                "latitude": 39.405839,
+                "longitude": 141.17302,
+                "name": {
+                    "en": "Shin-Hanamaki",
+                    "ja": "新花巻",
+                    "ko": "신하나마키",
+                    "zh-Hans": "新花卷",
+                    "zh-Hant": "新花捲"
+                },
+                "stationCode": ""
+            },
+            {
+                "id": "Station:JR-East.Kamaishi.Oyamada",
+                "latitude": 39.4086,
+                "longitude": 141.193999,
+                "name": {
+                    "en": "Oyamada",
+                    "ja": "小山田",
+                    "ko": "오야마다",
+                    "zh-Hans": "小山田",
+                    "zh-Hant": "小山田"
+                },
+                "stationCode": ""
+            },
+            {
+                "id": "Station:JR-East.Kamaishi.Tsuchizawa",
+                "latitude": 39.383381,
+                "longitude": 141.232488,
+                "name": {
+                    "en": "Tsuchizawa",
+                    "ja": "土沢",
+                    "ko": "쓰치자와",
+                    "zh-Hans": "土泽",
+                    "zh-Hant": "土澤"
+                },
+                "stationCode": ""
+            },
+            {
+                "id": "Station:JR-East.Kamaishi.Haruyama",
+                "latitude": 39.366617,
+                "longitude": 141.257892,
+                "name": {
+                    "en": "Haruyama",
+                    "ja": "晴山",
+                    "ko": "하루야마",
+                    "zh-Hans": "晴山",
+                    "zh-Hant": "晴山"
+                },
+                "stationCode": ""
+            },
+            {
+                "id": "Station:JR-East.Kamaishi.Iwanebashi",
+                "latitude": 39.355264,
+                "longitude": 141.318795,
+                "name": {
+                    "en": "Iwanebashi",
+                    "ja": "岩根橋",
+                    "ko": "이와네바시",
+                    "zh-Hans": "岩根桥",
+                    "zh-Hant": "巖根橋"
+                },
+                "stationCode": ""
+            },
+            {
+                "id": "Station:JR-East.Kamaishi.Miyamori",
+                "latitude": 39.351066,
+                "longitude": 141.350271,
+                "name": {
+                    "en": "Miyamori",
+                    "ja": "宮守",
+                    "ko": "미야모리",
+                    "zh-Hans": "宫守",
+                    "zh-Hant": "宮守"
+                },
+                "stationCode": ""
+            },
+            {
+                "id": "Station:JR-East.Kamaishi.Kashiwagidaira",
+                "latitude": 39.30606,
+                "longitude": 141.379862,
+                "name": {
+                    "en": "Kashiwagidaira",
+                    "ja": "柏木平",
+                    "ko": "가시와기다이라",
+                    "zh-Hans": "柏木平",
+                    "zh-Hant": "柏木平"
+                },
+                "stationCode": ""
+            },
+            {
+                "id": "Station:JR-East.Kamaishi.Masuzawa",
+                "latitude": 39.300158,
+                "longitude": 141.399252,
+                "name": {
+                    "en": "Masuzawa",
+                    "ja": "鱒沢",
+                    "ko": "마스자와",
+                    "zh-Hans": "鳟泽",
+                    "zh-Hant": "鱒澤"
+                },
+                "stationCode": ""
+            },
+            {
+                "id": "Station:JR-East.Kamaishi.Arayamae",
+                "latitude": 39.309928,
+                "longitude": 141.428507,
+                "name": {
+                    "en": "Arayamae",
+                    "ja": "荒谷前",
+                    "ko": "아라야마에",
+                    "zh-Hans": "荒谷前",
+                    "zh-Hant": "荒谷前"
+                },
+                "stationCode": ""
+            },
+            {
+                "id": "Station:JR-East.Kamaishi.IwateFutsukamachi",
+                "latitude": 39.323441,
+                "longitude": 141.45606,
+                "name": {
+                    "en": "Iwate-Futsukamachi",
+                    "ja": "岩手二日町",
+                    "ko": "이와테후쓰카마치",
+                    "zh-Hans": "岩手二日町",
+                    "zh-Hant": "巖手二日町"
+                },
+                "stationCode": ""
+            },
+            {
+                "id": "Station:JR-East.Kamaishi.Ayaori",
+                "latitude": 39.328422,
+                "longitude": 141.476845,
+                "name": {
+                    "en": "Ayaori",
+                    "ja": "綾織",
+                    "ko": "아야오리",
+                    "zh-Hans": "绫织",
+                    "zh-Hant": "綾織"
+                },
+                "stationCode": ""
+            },
+            {
+                "id": "Station:JR-East.Kamaishi.Tono",
+                "latitude": 39.332529,
+                "longitude": 141.53072,
+                "name": {
+                    "en": "Tono",
+                    "ja": "遠野",
+                    "ko": "도노",
+                    "zh-Hans": "远野",
+                    "zh-Hant": "遠野"
+                },
+                "stationCode": ""
+            },
+            {
+                "id": "Station:JR-East.Kamaishi.Aozasa",
+                "latitude": 39.311482,
+                "longitude": 141.568957,
+                "name": {
+                    "en": "Aozasa",
+                    "ja": "青笹",
+                    "ko": "아오자사",
+                    "zh-Hans": "青笹",
+                    "zh-Hant": "青笹"
+                },
+                "stationCode": ""
+            },
+            {
+                "id": "Station:JR-East.Kamaishi.IwateKamigo",
+                "latitude": 39.284658,
+                "longitude": 141.585834,
+                "name": {
+                    "en": "Iwate-Kamigo",
+                    "ja": "岩手上郷",
+                    "ko": "이와테카미고",
+                    "zh-Hans": "岩手上乡",
+                    "zh-Hant": "巖手上鄉"
+                },
+                "stationCode": ""
+            },
+            {
+                "id": "Station:JR-East.Kamaishi.Hirakura",
+                "latitude": 39.264682,
+                "longitude": 141.595661,
+                "name": {
+                    "en": "Hirakura",
+                    "ja": "平倉",
+                    "ko": "히라쿠라",
+                    "zh-Hans": "平仓",
+                    "zh-Hant": "平倉"
+                },
+                "stationCode": ""
+            },
+            {
+                "id": "Station:JR-East.Kamaishi.Ashigase",
+                "latitude": 39.254766,
+                "longitude": 141.645807,
+                "name": {
+                    "en": "Ashigase",
+                    "ja": "足ケ瀬",
+                    "ko": "아시가세",
+                    "zh-Hans": "足濑",
+                    "zh-Hant": "足瀨"
+                },
+                "stationCode": ""
+            },
+            {
+                "id": "Station:JR-East.Kamaishi.KamiArisu",
+                "latitude": 39.242013,
+                "longitude": 141.681522,
+                "name": {
+                    "en": "Kami-Arisu",
+                    "ja": "上有住",
+                    "ko": "가미아리스",
+                    "zh-Hans": "上有住",
+                    "zh-Hant": "上有住"
+                },
+                "stationCode": ""
+            },
+            {
+                "id": "Station:JR-East.Kamaishi.RikuchuOhashi",
+                "latitude": 39.280451,
+                "longitude": 141.718436,
+                "name": {
+                    "en": "Rikuchu-Ohashi",
+                    "ja": "陸中大橋",
+                    "ko": "리쿠추오하시",
+                    "zh-Hans": "陆中大桥",
+                    "zh-Hant": "陸中大橋"
+                },
+                "stationCode": ""
+            },
+            {
+                "id": "Station:JR-East.Kamaishi.Dosen",
+                "latitude": 39.250671,
+                "longitude": 141.760388,
+                "name": {
+                    "en": "Dosen",
+                    "ja": "洞泉",
+                    "ko": "도센",
+                    "zh-Hans": "洞泉",
+                    "zh-Hant": "洞泉"
+                },
+                "stationCode": ""
+            },
+            {
+                "id": "Station:JR-East.Kamaishi.Matsukura",
+                "latitude": 39.256458,
+                "longitude": 141.801484,
+                "name": {
+                    "en": "Matsukura",
+                    "ja": "松倉",
+                    "ko": "마쓰쿠라",
+                    "zh-Hans": "松仓",
+                    "zh-Hant": "松倉"
+                },
+                "stationCode": ""
+            },
+            {
+                "id": "Station:JR-East.Kamaishi.Kosano",
+                "latitude": 39.264464,
+                "longitude": 141.836515,
+                "name": {
+                    "en": "Kosano",
+                    "ja": "小佐野",
+                    "ko": "고사노",
+                    "zh-Hans": "小佐野",
+                    "zh-Hant": "小佐野"
+                },
+                "stationCode": ""
+            },
+            {
+                "id": "Station:JR-East.Kamaishi.Kamaishi",
+                "latitude": 39.273321,
+                "longitude": 141.87267,
+                "name": {
+                    "en": "Kamaishi",
+                    "ja": "釜石",
+                    "ko": "가마이시",
+                    "zh-Hans": "釜石",
+                    "zh-Hant": "釜石"
+                },
+                "stationCode": ""
+            }
+        ],
+        "stopPatterns": [],
+        "throughServices": [
+            {
+                "connectingLineId": "Railway:JR-East.Tohoku",
+                "end": "descending",
+                "junctionStationId": "Station:JR-East.Kamaishi.Hanamaki",
+                "lineName": {
+                    "en": "JR Tohoku Main Line (Kuroiso–Morioka)",
+                    "ja": "東北本線（黒磯～盛岡）",
+                    "ko": "도호쿠 본선 (구로이소–모리오카)",
+                    "zh-Hans": "东北本线（黑矶～盛冈）",
+                    "zh-Hant": "東北本線（黑磯～盛岡）"
+                },
+                "toward": {
+                    "en": "For Morioka",
+                    "ja": "盛岡方面",
+                    "ko": "모리오카 방면",
+                    "zh-Hans": "盛冈方向",
+                    "zh-Hant": "盛岡方向"
+                }
+            }
+        ],
+        "timetableRuns": [
+            {
+                "ascending": true,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 13,
+                "startsHere": true,
+                "stops": [385, 390, 395, 399, 405, 411, 422, 432, 437, 442, 446],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 0,
+                "startsHere": true,
+                "stops": [395, 399, 403, 406, 411, 415, 423, 427, 435, 439, 445, 449, 452, 462, 468, 472, 476, 486, 492, 502, 512, 516, 521, 526],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 0,
+                "startsHere": true,
+                "stops": [540, 549, 553, 556, 561, 565, 573, 577, 585, 589, 595, 599, 602, 607, 613, 617, 621, 627, 634, 644, 654, 658, 663, 668],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [599, -1, 606, -1, 613, -1, -1, 627, -1, -1, -1, -1, -1, 650, -1, -1, -1, -1, -1, -1, -1, 691, 696, 701],
+                "terminates": true,
+                "type": "Rapid"
+            },
+            {
+                "ascending": true,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 0,
+                "startsHere": true,
+                "stops": [721, -1, 728, -1, 735, -1, -1, 749, -1, -1, -1, -1, -1, 772, -1, 781, -1, -1, -1, -1, -1, 816, 821, 825],
+                "terminates": true,
+                "type": "Rapid"
+            },
+            {
+                "ascending": true,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 0,
+                "startsHere": true,
+                "stops": [821, 825, 829, 832, 837, 841, 848, 853, 861, 865, 870, 874, 877, 883, 888, 893, 897, 903, 909, 920, 929, 934, 939, 943],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 0,
+                "startsHere": true,
+                "stops": [953, 957, 961, 964, 969, 973, 980, 985, 993, 1000, 1005, 1009, 1012, 1018, 1023, 1028, 1032, 1038, 1044, 1055, 1064, 1069, 1074, 1078],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [1071, -1, 1078, -1, 1086, -1, -1, 1100, -1, 1111, -1, -1, -1, 1130, -1, -1, -1, -1, -1, -1, -1, 1171, 1176, 1181],
+                "terminates": true,
+                "type": "Rapid"
+            },
+            {
+                "ascending": true,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [1121, 1129, 1133, 1136, 1142, 1146, 1153, 1161, 1169, 1173, 1178, 1182, 1185, 1196, 1202, 1206, 1210, 1216, 1223, 1233, 1243, 1248, 1253, 1258],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [1183, 1195, 1199, 1202, 1207, 1211, 1218, 1226, 1234, 1238, 1243, 1247, 1250, 1256, 1261, 1266, 1270, 1276, 1282, 1293, 1302, 1308, 1313, 1317],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 0,
+                "startsHere": true,
+                "stops": [1247, 1255, 1258, 1261, 1266, 1270, 1278, 1282, 1290, 1294, 1300, 1304, 1307, 1313],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": false,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 23,
+                "startsHere": true,
+                "stops": [323, 328, 333, 337, 346, 357, 364, 370, 374, 378, 394, 399, 402, 406, 411, 416, 427, 432, 439, 444, 449, 452, 456, 460],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Morioka",
+                    "ja": "盛岡",
+                    "ko": "모리오카",
+                    "zh-Hans": "盛冈",
+                    "zh-Hant": "盛岡"
+                },
+                "type": "Local"
+            },
+            {
+                "ascending": false,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 13,
+                "startsHere": true,
+                "stops": [361, 367, 370, 374, 379, 383, 391, 396, 403, 411, 416, 420, 424, 428],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Morioka",
+                    "ja": "盛岡",
+                    "ko": "모리오카",
+                    "zh-Hans": "盛冈",
+                    "zh-Hant": "盛岡"
+                },
+                "type": "Local"
+            },
+            {
+                "ascending": false,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 23,
+                "startsHere": true,
+                "stops": [399, 404, 409, 413, 423, 434, 441, 447, 451, 456, 462, 468, 470, 474, 480, 484, 492, 496, 504, 508, 513, 516, 520, 525],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": false,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 23,
+                "startsHere": true,
+                "stops": [448, 453, 458, -1, -1, -1, -1, -1, -1, -1, 500, -1, -1, -1, -1, -1, 523, -1, -1, 537, -1, 544, -1, 551],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Morioka",
+                    "ja": "盛岡",
+                    "ko": "모리오카",
+                    "zh-Hans": "盛冈",
+                    "zh-Hant": "盛岡"
+                },
+                "type": "Rapid"
+            },
+            {
+                "ascending": false,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 23,
+                "startsHere": true,
+                "stops": [583, 588, 593, 597, 606, 617, 627, 634, 637, 642, 656, 661, 664, 668, 674, 678, 686, 691, 699, 703, 708, 712, 725, 729],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": false,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 23,
+                "startsHere": true,
+                "stops": [688, 696, 701, -1, -1, -1, -1, -1, -1, -1, 743, -1, -1, -1, 760, -1, 770, -1, -1, 784, -1, 791, -1, 798],
+                "terminates": true,
+                "type": "Rapid"
+            },
+            {
+                "ascending": false,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 23,
+                "startsHere": true,
+                "stops": [812, 821, 826, 830, 839, 850, 857, 863, 867, 871, 883, 889, 892, 896, 901, 905, 913, 918, 925, 929, 934, 938, 941, 946],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": false,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 23,
+                "startsHere": true,
+                "stops": [931, 939, 944, -1, -1, -1, -1, -1, -1, -1, 986, -1, -1, -1, -1, -1, 1010, -1, -1, 1024, -1, 1031, -1, 1040],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Morioka",
+                    "ja": "盛岡",
+                    "ko": "모리오카",
+                    "zh-Hans": "盛冈",
+                    "zh-Hant": "盛岡"
+                },
+                "type": "Rapid"
+            },
+            {
+                "ascending": false,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 23,
+                "startsHere": true,
+                "stops": [994, 999, 1004, 1008, 1017, 1028, 1038, 1044, 1048, 1052, 1067, 1072, 1075, 1079, 1084, 1089, 1100, 1105, 1112, 1116, 1121, 1125, 1129, 1133],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Morioka",
+                    "ja": "盛岡",
+                    "ko": "모리오카",
+                    "zh-Hans": "盛冈",
+                    "zh-Hant": "盛岡"
+                },
+                "type": "Local"
+            },
+            {
+                "ascending": false,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 23,
+                "startsHere": true,
+                "stops": [1065, 1074, 1079, 1083, 1093, 1103, 1110, 1116, 1120, 1124, 1130, 1136, 1139, 1143, 1149, 1153, 1161, 1166, 1173, 1178, 1183, 1186, 1190, 1194],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": false,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 23,
+                "startsHere": true,
+                "stops": [1133, 1138, 1143, 1147, 1160, 1170, 1177, 1183, 1187, 1191, 1196, 1202, 1205, 1209, 1214, 1218, 1226, 1231, 1238, 1242, 1247, 1250, 1254, 1258],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 13,
+                "startsHere": true,
+                "stops": [385, 390, 395, 399, 405, 411, 422, 432, 437, 442, 446],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": true,
+                "stops": [395, 399, 403, 406, 411, 415, 423, 427, 435, 439, 445, 449, 452, 462, 468, 472, 476, 486, 492, 502, 512, 516, 521, 526],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": true,
+                "stops": [540, 549, 553, 556, 561, 565, 573, 577, 585, 589, 595, 599, 602, 607, 613, 617, 621, 627, 634, 644, 654, 658, 663, 668],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [599, -1, 606, -1, 613, -1, -1, 627, -1, -1, -1, -1, -1, 650, -1, -1, -1, -1, -1, -1, -1, 691, 696, 701],
+                "terminates": true,
+                "type": "Rapid"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": true,
+                "stops": [721, -1, 728, -1, 735, -1, -1, 749, -1, -1, -1, -1, -1, 772, -1, 781, -1, -1, -1, -1, -1, 816, 821, 825],
+                "terminates": true,
+                "type": "Rapid"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": true,
+                "stops": [821, 825, 829, 832, 837, 841, 848, 853, 861, 865, 870, 874, 877, 883, 888, 893, 897, 903, 909, 920, 929, 934, 939, 943],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": true,
+                "stops": [953, 957, 961, 964, 969, 973, 980, 985, 993, 1000, 1005, 1009, 1012, 1018, 1023, 1028, 1032, 1038, 1044, 1055, 1064, 1069, 1074, 1078],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [1071, -1, 1078, -1, 1086, -1, -1, 1100, -1, 1111, -1, -1, -1, 1130, -1, -1, -1, -1, -1, -1, -1, 1171, 1176, 1181],
+                "terminates": true,
+                "type": "Rapid"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [1121, 1129, 1133, 1136, 1142, 1146, 1153, 1161, 1169, 1173, 1178, 1182, 1185, 1196, 1202, 1206, 1210, 1216, 1223, 1233, 1243, 1248, 1253, 1258],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [1183, 1195, 1199, 1202, 1207, 1211, 1218, 1226, 1234, 1238, 1243, 1247, 1250, 1256, 1261, 1266, 1270, 1276, 1282, 1293, 1302, 1308, 1313, 1317],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": true,
+                "stops": [1247, 1255, 1258, 1261, 1266, 1270, 1278, 1282, 1290, 1294, 1300, 1304, 1307, 1313],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": false,
+                "calendar": "Weekday",
+                "startIndex": 23,
+                "startsHere": true,
+                "stops": [323, 328, 333, 337, 346, 357, 364, 370, 374, 378, 394, 399, 402, 406, 411, 416, 427, 432, 439, 444, 449, 452, 456, 460],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Morioka",
+                    "ja": "盛岡",
+                    "ko": "모리오카",
+                    "zh-Hans": "盛冈",
+                    "zh-Hant": "盛岡"
+                },
+                "type": "Local"
+            },
+            {
+                "ascending": false,
+                "calendar": "Weekday",
+                "startIndex": 13,
+                "startsHere": true,
+                "stops": [361, 367, 370, 374, 379, 383, 391, 396, 403, 411, 416, 420, 424, 428],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Morioka",
+                    "ja": "盛岡",
+                    "ko": "모리오카",
+                    "zh-Hans": "盛冈",
+                    "zh-Hant": "盛岡"
+                },
+                "type": "Local"
+            },
+            {
+                "ascending": false,
+                "calendar": "Weekday",
+                "startIndex": 23,
+                "startsHere": true,
+                "stops": [399, 404, 409, 413, 423, 434, 441, 447, 451, 456, 462, 468, 470, 474, 480, 484, 492, 496, 504, 508, 513, 516, 520, 525],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": false,
+                "calendar": "Weekday",
+                "startIndex": 23,
+                "startsHere": true,
+                "stops": [448, 453, 458, -1, -1, -1, -1, -1, -1, -1, 500, -1, -1, -1, -1, -1, 523, -1, -1, 537, -1, 544, -1, 551],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Morioka",
+                    "ja": "盛岡",
+                    "ko": "모리오카",
+                    "zh-Hans": "盛冈",
+                    "zh-Hant": "盛岡"
+                },
+                "type": "Rapid"
+            },
+            {
+                "ascending": false,
+                "calendar": "Weekday",
+                "startIndex": 23,
+                "startsHere": true,
+                "stops": [583, 588, 593, 597, 606, 617, 627, 634, 637, 642, 656, 661, 664, 668, 674, 678, 686, 691, 699, 703, 708, 712, 725, 729],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": false,
+                "calendar": "Weekday",
+                "startIndex": 23,
+                "startsHere": true,
+                "stops": [688, 696, 701, -1, -1, -1, -1, -1, -1, -1, 743, -1, -1, -1, 760, -1, 770, -1, -1, 784, -1, 791, -1, 798],
+                "terminates": true,
+                "type": "Rapid"
+            },
+            {
+                "ascending": false,
+                "calendar": "Weekday",
+                "startIndex": 23,
+                "startsHere": true,
+                "stops": [812, 821, 826, 830, 839, 850, 857, 863, 867, 871, 883, 889, 892, 896, 901, 905, 913, 918, 925, 929, 934, 938, 941, 946],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": false,
+                "calendar": "Weekday",
+                "startIndex": 23,
+                "startsHere": true,
+                "stops": [931, 939, 944, -1, -1, -1, -1, -1, -1, -1, 986, -1, -1, -1, -1, -1, 1010, -1, -1, 1024, -1, 1031, -1, 1040],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Morioka",
+                    "ja": "盛岡",
+                    "ko": "모리오카",
+                    "zh-Hans": "盛冈",
+                    "zh-Hant": "盛岡"
+                },
+                "type": "Rapid"
+            },
+            {
+                "ascending": false,
+                "calendar": "Weekday",
+                "startIndex": 23,
+                "startsHere": true,
+                "stops": [994, 999, 1004, 1008, 1017, 1028, 1038, 1044, 1048, 1052, 1067, 1072, 1075, 1079, 1084, 1089, 1100, 1105, 1112, 1116, 1121, 1125, 1129, 1133],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Morioka",
+                    "ja": "盛岡",
+                    "ko": "모리오카",
+                    "zh-Hans": "盛冈",
+                    "zh-Hant": "盛岡"
+                },
+                "type": "Local"
+            },
+            {
+                "ascending": false,
+                "calendar": "Weekday",
+                "startIndex": 23,
+                "startsHere": true,
+                "stops": [1065, 1074, 1079, 1083, 1093, 1103, 1110, 1116, 1120, 1124, 1130, 1136, 1139, 1143, 1149, 1153, 1161, 1166, 1173, 1178, 1183, 1186, 1190, 1194],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": false,
+                "calendar": "Weekday",
+                "startIndex": 23,
+                "startsHere": true,
+                "stops": [1133, 1138, 1143, 1147, 1160, 1170, 1177, 1183, 1187, 1191, 1196, 1202, 1205, 1209, 1214, 1218, 1226, 1231, 1238, 1242, 1247, 1250, 1254, 1258],
+                "terminates": true,
+                "type": "Local"
+            }
+        ],
+        "upHopTimesMinutes": [4, 4, 4, 5, 4, 7, 5, 8, 4, 5, 4, 3, 6, 12, 4, 4, 6, 7, 11, 9, 4, 5, 5]
+    }
+]

@@ -1,0 +1,1131 @@
+[
+    {
+        "colorHex": "#1E9B49",
+        "delayInfo": {
+            "checkMethod": {
+                "en": "Check the operator’s website for service updates.",
+                "ja": "弘南鉄道の公式サイトで運行情報をご確認ください。"
+            },
+            "statusPageURL": {
+                "en": "https://konantetsudo.jp/",
+                "ja": "https://konantetsudo.jp/"
+            }
+        },
+        "directions": [
+            {
+                "expressSaturdayHolidayRuns": [],
+                "expressWeekdayRuns": [],
+                "id": "static.RailDirection:Konan.Konan.Kuroishi",
+                "intermediateOrigins": [],
+                "isAscending": true,
+                "name": {
+                    "en": "For Kuroishi",
+                    "ja": "黒石方面",
+                    "ko": "구로이시 방면",
+                    "zh-Hans": "黑石方向",
+                    "zh-Hant": "黑石方向"
+                },
+                "saturdayHoliday": {
+                    "bands": [
+                        {
+                            "from": "06:08",
+                            "headwayMinutes": 30
+                        },
+                        {
+                            "from": "08:00",
+                            "headwayMinutes": 51
+                        },
+                        {
+                            "from": "15:00",
+                            "headwayMinutes": 35
+                        }
+                    ],
+                    "firstDeparture": "06:08",
+                    "lastDeparture": "21:40",
+                    "trainType": "Local"
+                },
+                "weekday": {
+                    "bands": [
+                        {
+                            "from": "06:08",
+                            "headwayMinutes": 30
+                        },
+                        {
+                            "from": "08:00",
+                            "headwayMinutes": 51
+                        },
+                        {
+                            "from": "15:00",
+                            "headwayMinutes": 35
+                        }
+                    ],
+                    "firstDeparture": "06:08",
+                    "lastDeparture": "21:40",
+                    "trainType": "Local"
+                }
+            },
+            {
+                "expressSaturdayHolidayRuns": [],
+                "expressWeekdayRuns": [],
+                "id": "static.RailDirection:Konan.Konan.Hirosaki",
+                "intermediateOrigins": [],
+                "isAscending": false,
+                "name": {
+                    "en": "For Hirosaki",
+                    "ja": "弘前方面",
+                    "ko": "히로사키 방면",
+                    "zh-Hans": "弘前方向",
+                    "zh-Hant": "弘前方向"
+                },
+                "saturdayHoliday": {
+                    "bands": [
+                        {
+                            "from": "05:50",
+                            "headwayMinutes": 30
+                        },
+                        {
+                            "from": "08:00",
+                            "headwayMinutes": 80
+                        },
+                        {
+                            "from": "09:00",
+                            "headwayMinutes": 60
+                        },
+                        {
+                            "from": "15:00",
+                            "headwayMinutes": 35
+                        }
+                    ],
+                    "firstDeparture": "05:50",
+                    "lastDeparture": "21:30",
+                    "trainType": "Local"
+                },
+                "weekday": {
+                    "bands": [
+                        {
+                            "from": "05:50",
+                            "headwayMinutes": 30
+                        },
+                        {
+                            "from": "08:00",
+                            "headwayMinutes": 80
+                        },
+                        {
+                            "from": "09:00",
+                            "headwayMinutes": 60
+                        },
+                        {
+                            "from": "15:00",
+                            "headwayMinutes": 35
+                        }
+                    ],
+                    "firstDeparture": "05:50",
+                    "lastDeparture": "21:30",
+                    "trainType": "Local"
+                }
+            }
+        ],
+        "hopTimesMinutes": [2, 3, 3, 4, 5, 3, 4, 3, 3, 3, 3],
+        "id": "Railway:Konan.Konan",
+        "isLoop": false,
+        "name": {
+            "en": "Konan Railway Konan Line",
+            "ja": "弘南鉄道弘南線",
+            "ko": "고난 철도 고난선",
+            "zh-Hans": "弘南铁道弘南线",
+            "zh-Hant": "弘南鐵道弘南線"
+        },
+        "operatorId": "Operator:Konan",
+        "stations": [
+            {
+                "id": "Station:Konan.Konan.Hirosaki",
+                "latitude": 40.59899,
+                "longitude": 140.485708,
+                "name": {
+                    "en": "Hirosaki",
+                    "ja": "弘前",
+                    "ko": "히로사키",
+                    "zh-Hans": "弘前",
+                    "zh-Hant": "弘前"
+                },
+                "stationCode": "KK01"
+            },
+            {
+                "id": "Station:Konan.Konan.HirosakiHigashiHighSchool",
+                "latitude": 40.592301,
+                "longitude": 140.488529,
+                "name": {
+                    "en": "Hirosaki Higashi High School",
+                    "ja": "弘前東高前",
+                    "ko": "히로사키히가시고등학교앞",
+                    "zh-Hans": "弘前东高中前",
+                    "zh-Hant": "弘前東高中前"
+                },
+                "stationCode": "KK02"
+            },
+            {
+                "id": "Station:Konan.Konan.SportsPark",
+                "latitude": 40.589527,
+                "longitude": 140.502875,
+                "name": {
+                    "en": "Sports Park",
+                    "ja": "運動公園前",
+                    "ko": "운동공원앞",
+                    "zh-Hans": "体育公园前",
+                    "zh-Hant": "體育公園前"
+                },
+                "stationCode": "KK03"
+            },
+            {
+                "id": "Station:Konan.Konan.Nisato",
+                "latitude": 40.587445,
+                "longitude": 140.519879,
+                "name": {
+                    "en": "Nisato",
+                    "ja": "新里",
+                    "ko": "니사토",
+                    "zh-Hans": "新里",
+                    "zh-Hant": "新裏"
+                },
+                "stationCode": "KK04"
+            },
+            {
+                "id": "Station:Konan.Konan.Tachita",
+                "latitude": 40.585135,
+                "longitude": 140.538617,
+                "name": {
+                    "en": "Tachita",
+                    "ja": "館田",
+                    "ko": "다치타",
+                    "zh-Hans": "馆田",
+                    "zh-Hant": "館田"
+                },
+                "stationCode": "KK05"
+            },
+            {
+                "id": "Station:Konan.Konan.Hiraka",
+                "latitude": 40.585044,
+                "longitude": 140.561048,
+                "name": {
+                    "en": "Hiraka",
+                    "ja": "平賀",
+                    "ko": "히라카",
+                    "zh-Hans": "平贺",
+                    "zh-Hant": "平賀"
+                },
+                "stationCode": "KK06"
+            },
+            {
+                "id": "Station:Konan.Konan.HakunoHighSchool",
+                "latitude": 40.601867,
+                "longitude": 140.564367,
+                "name": {
+                    "en": "Hakuno High School",
+                    "ja": "柏農高校前",
+                    "ko": "하쿠노오고등학교앞",
+                    "zh-Hans": "柏农高中前",
+                    "zh-Hant": "柏農高中前"
+                },
+                "stationCode": "KK07"
+            },
+            {
+                "id": "Station:Konan.Konan.Tsugaruonoe",
+                "latitude": 40.613869,
+                "longitude": 140.576068,
+                "name": {
+                    "en": "Tsugaru-onoe",
+                    "ja": "津軽尾上",
+                    "ko": "쓰가루오노에",
+                    "zh-Hans": "津轻尾上",
+                    "zh-Hant": "津輕尾上"
+                },
+                "stationCode": "KK08"
+            },
+            {
+                "id": "Station:Konan.Konan.OnoeHighSchool",
+                "latitude": 40.627634,
+                "longitude": 140.576806,
+                "name": {
+                    "en": "Onoe High School",
+                    "ja": "尾上高校前",
+                    "ko": "오노에고등학교앞",
+                    "zh-Hans": "尾上高中前",
+                    "zh-Hant": "尾上高中前"
+                },
+                "stationCode": "KK09"
+            },
+            {
+                "id": "Station:Konan.Konan.Inakadate",
+                "latitude": 40.637274,
+                "longitude": 140.57097,
+                "name": {
+                    "en": "Inakadate",
+                    "ja": "田舎館",
+                    "ko": "이나카다테",
+                    "zh-Hans": "田舍馆",
+                    "zh-Hant": "田舍館"
+                },
+                "stationCode": "KK11"
+            },
+            {
+                "id": "Station:Konan.Konan.Sakaimatsu",
+                "latitude": 40.648609,
+                "longitude": 140.575691,
+                "name": {
+                    "en": "Sakaimatsu",
+                    "ja": "境松",
+                    "ko": "사카이마쓰",
+                    "zh-Hans": "境松",
+                    "zh-Hant": "境松"
+                },
+                "stationCode": "KK12"
+            },
+            {
+                "id": "Station:Konan.Konan.Kuroishi",
+                "latitude": 40.648342,
+                "longitude": 140.591045,
+                "name": {
+                    "en": "Kuroishi",
+                    "ja": "黒石",
+                    "ko": "구로이시",
+                    "zh-Hans": "黑石",
+                    "zh-Hant": "黑石"
+                },
+                "stationCode": "KK13"
+            }
+        ],
+        "stopPatterns": [],
+        "throughServices": [],
+        "timetableRuns": [
+            {
+                "ascending": true,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 0,
+                "startsHere": true,
+                "stops": [368, 370, 373, 376, 379, 383, 387, 391, 394, 398, 400, 403],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 0,
+                "startsHere": true,
+                "stops": [398, 400, 403, 406, 409, 413, 417, 421, 424, 428, 430, 433],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 0,
+                "startsHere": true,
+                "stops": [428, 430, 433, 436, 439, 443, 447, 451, 454, 458, 460, 463],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 0,
+                "startsHere": true,
+                "stops": [458, 460, 463, 466, 469, 473, 477, 481, 484, 488, 490, 493],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 0,
+                "startsHere": true,
+                "stops": [488, 490, 493, 496, 499, 503, 507, 511, 514, 518, 520, 523],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 0,
+                "startsHere": true,
+                "stops": [518, 520, 523, 526, 529, 533, 537, 540, 543, 547, 549, 552],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 0,
+                "startsHere": true,
+                "stops": [590, 592, 595, 598, 602, 607, 610, 614, 617, 620, 623, 626],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 0,
+                "startsHere": true,
+                "stops": [650, 652, 655, 658, 662, 667, 670, 674, 677, 680, 683, 686],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 0,
+                "startsHere": true,
+                "stops": [710, 712, 715, 718, 722, 727, 730, 734, 737, 740, 743, 746],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 0,
+                "startsHere": true,
+                "stops": [770, 772, 775, 778, 782, 787, 790, 794, 797, 800, 803, 806],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 0,
+                "startsHere": true,
+                "stops": [830, 832, 835, 838, 842, 847, 850, 854, 857, 860, 863, 866],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 0,
+                "startsHere": true,
+                "stops": [890, 892, 895, 898, 902, 907, 910, 914, 917, 920, 923, 926],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 0,
+                "startsHere": true,
+                "stops": [950, 952, 955, 958, 962, 967, 970, 974, 977, 980, 983, 986],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 0,
+                "startsHere": true,
+                "stops": [985, 987, 990, 993, 997, 1002, 1005, 1009, 1012, 1015, 1018, 1021],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 0,
+                "startsHere": true,
+                "stops": [1020, 1022, 1025, 1028, 1032, 1037, 1040, 1044, 1047, 1050, 1053, 1056],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 0,
+                "startsHere": true,
+                "stops": [1055, 1057, 1060, 1063, 1067, 1072, 1075, 1079, 1082, 1085, 1088, 1091],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 0,
+                "startsHere": true,
+                "stops": [1090, 1092, 1095, 1098, 1102, 1107, 1110, 1114, 1117, 1120, 1123, 1126],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 0,
+                "startsHere": true,
+                "stops": [1125, 1127, 1130, 1133, 1137, 1142, 1145, 1149, 1152, 1155, 1158, 1161],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 0,
+                "startsHere": true,
+                "stops": [1160, 1162, 1165, 1168, 1172, 1177, 1180, 1184, 1187, 1190, 1193, 1196],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 0,
+                "startsHere": true,
+                "stops": [1195, 1197, 1200, 1203, 1207, 1212, 1215, 1219, 1222, 1225, 1228, 1231],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 0,
+                "startsHere": true,
+                "stops": [1230, 1232, 1235, 1238, 1242, 1247, 1250, 1254, 1257, 1260, 1263, 1266],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 0,
+                "startsHere": true,
+                "stops": [1265, 1267, 1270, 1273, 1277, 1282, 1285, 1289, 1292, 1295, 1298, 1301],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 0,
+                "startsHere": true,
+                "stops": [1300, 1302, 1305, 1308, 1312, 1317, 1320, 1324, 1327, 1330, 1333, 1336],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": false,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 11,
+                "startsHere": true,
+                "stops": [350, 353, 355, 359, 362, 365, 368, 373, 376, 379, 381, 384],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": false,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 11,
+                "startsHere": true,
+                "stops": [380, 383, 385, 389, 392, 395, 398, 403, 406, 409, 411, 414],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": false,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 11,
+                "startsHere": true,
+                "stops": [410, 413, 415, 419, 422, 425, 428, 433, 436, 439, 441, 444],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": false,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 11,
+                "startsHere": true,
+                "stops": [440, 443, 445, 449, 452, 455, 458, 463, 466, 469, 471, 474],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": false,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 11,
+                "startsHere": true,
+                "stops": [470, 473, 475, 479, 482, 485, 488, 493, 496, 499, 501, 504],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": false,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 11,
+                "startsHere": true,
+                "stops": [500, 503, 505, 509, 512, 515, 518, 523, 526, 529, 531, 534],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": false,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 11,
+                "startsHere": true,
+                "stops": [580, 583, 585, 589, 592, 595, 598, 603, 606, 609, 611, 614],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": false,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 11,
+                "startsHere": true,
+                "stops": [640, 643, 645, 649, 652, 655, 658, 663, 666, 669, 671, 674],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": false,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 11,
+                "startsHere": true,
+                "stops": [700, 703, 705, 709, 712, 715, 718, 723, 726, 729, 731, 734],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": false,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 11,
+                "startsHere": true,
+                "stops": [760, 763, 765, 769, 772, 775, 778, 783, 786, 789, 791, 794],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": false,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 11,
+                "startsHere": true,
+                "stops": [820, 823, 825, 829, 832, 835, 838, 843, 846, 849, 851, 854],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": false,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 11,
+                "startsHere": true,
+                "stops": [880, 883, 885, 889, 892, 895, 898, 903, 906, 909, 911, 914],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": false,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 11,
+                "startsHere": true,
+                "stops": [940, 943, 945, 949, 952, 955, 958, 963, 966, 969, 971, 974],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": false,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 11,
+                "startsHere": true,
+                "stops": [975, 978, 980, 984, 987, 990, 993, 998, 1001, 1004, 1006, 1009],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": false,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 11,
+                "startsHere": true,
+                "stops": [1010, 1013, 1015, 1019, 1022, 1025, 1028, 1033, 1036, 1039, 1041, 1044],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": false,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 11,
+                "startsHere": true,
+                "stops": [1045, 1048, 1050, 1054, 1057, 1060, 1063, 1068, 1071, 1074, 1076, 1079],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": false,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 11,
+                "startsHere": true,
+                "stops": [1080, 1083, 1085, 1089, 1092, 1095, 1098, 1103, 1106, 1109, 1111, 1114],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": false,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 11,
+                "startsHere": true,
+                "stops": [1115, 1118, 1120, 1124, 1127, 1130, 1133, 1138, 1141, 1144, 1146, 1149],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": false,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 11,
+                "startsHere": true,
+                "stops": [1150, 1153, 1155, 1159, 1162, 1165, 1168, 1173, 1176, 1179, 1181, 1184],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": false,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 11,
+                "startsHere": true,
+                "stops": [1185, 1188, 1190, 1194, 1197, 1200, 1203, 1208, 1211, 1214, 1216, 1219],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": false,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 11,
+                "startsHere": true,
+                "stops": [1220, 1223, 1225, 1229, 1232, 1235, 1238, 1243, 1246, 1249, 1251, 1254],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": false,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 11,
+                "startsHere": true,
+                "stops": [1255, 1258, 1260, 1264, 1267, 1270, 1273, 1278, 1281, 1284, 1286, 1289],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": false,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 11,
+                "startsHere": true,
+                "stops": [1290, 1293, 1295, 1299, 1302, 1305, 1308, 1313, 1316, 1319, 1321, 1324],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": true,
+                "stops": [368, 370, 373, 376, 379, 383, 387, 391, 394, 398, 400, 403],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": true,
+                "stops": [398, 400, 403, 406, 409, 413, 417, 421, 424, 428, 430, 433],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": true,
+                "stops": [428, 430, 433, 436, 439, 443, 447, 451, 454, 458, 460, 463],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": true,
+                "stops": [458, 460, 463, 466, 469, 473, 477, 481, 484, 488, 490, 493],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": true,
+                "stops": [488, 490, 493, 496, 499, 503, 507, 511, 514, 518, 520, 523],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": true,
+                "stops": [518, 520, 523, 526, 529, 533, 537, 540, 543, 547, 549, 552],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": true,
+                "stops": [590, 592, 595, 598, 602, 607, 610, 614, 617, 620, 623, 626],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": true,
+                "stops": [650, 652, 655, 658, 662, 667, 670, 674, 677, 680, 683, 686],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": true,
+                "stops": [710, 712, 715, 718, 722, 727, 730, 734, 737, 740, 743, 746],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": true,
+                "stops": [770, 772, 775, 778, 782, 787, 790, 794, 797, 800, 803, 806],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": true,
+                "stops": [830, 832, 835, 838, 842, 847, 850, 854, 857, 860, 863, 866],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": true,
+                "stops": [890, 892, 895, 898, 902, 907, 910, 914, 917, 920, 923, 926],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": true,
+                "stops": [950, 952, 955, 958, 962, 967, 970, 974, 977, 980, 983, 986],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": true,
+                "stops": [985, 987, 990, 993, 997, 1002, 1005, 1009, 1012, 1015, 1018, 1021],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": true,
+                "stops": [1020, 1022, 1025, 1028, 1032, 1037, 1040, 1044, 1047, 1050, 1053, 1056],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": true,
+                "stops": [1055, 1057, 1060, 1063, 1067, 1072, 1075, 1079, 1082, 1085, 1088, 1091],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": true,
+                "stops": [1090, 1092, 1095, 1098, 1102, 1107, 1110, 1114, 1117, 1120, 1123, 1126],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": true,
+                "stops": [1125, 1127, 1130, 1133, 1137, 1142, 1145, 1149, 1152, 1155, 1158, 1161],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": true,
+                "stops": [1160, 1162, 1165, 1168, 1172, 1177, 1180, 1184, 1187, 1190, 1193, 1196],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": true,
+                "stops": [1195, 1197, 1200, 1203, 1207, 1212, 1215, 1219, 1222, 1225, 1228, 1231],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": true,
+                "stops": [1230, 1232, 1235, 1238, 1242, 1247, 1250, 1254, 1257, 1260, 1263, 1266],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": true,
+                "stops": [1265, 1267, 1270, 1273, 1277, 1282, 1285, 1289, 1292, 1295, 1298, 1301],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": true,
+                "stops": [1300, 1302, 1305, 1308, 1312, 1317, 1320, 1324, 1327, 1330, 1333, 1336],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": false,
+                "calendar": "Weekday",
+                "startIndex": 11,
+                "startsHere": true,
+                "stops": [350, 353, 355, 359, 362, 365, 368, 373, 376, 379, 381, 384],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": false,
+                "calendar": "Weekday",
+                "startIndex": 11,
+                "startsHere": true,
+                "stops": [380, 383, 385, 389, 392, 395, 398, 403, 406, 409, 411, 414],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": false,
+                "calendar": "Weekday",
+                "startIndex": 11,
+                "startsHere": true,
+                "stops": [410, 413, 415, 419, 422, 425, 428, 433, 436, 439, 441, 444],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": false,
+                "calendar": "Weekday",
+                "startIndex": 11,
+                "startsHere": true,
+                "stops": [440, 443, 445, 449, 452, 455, 458, 463, 466, 469, 471, 474],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": false,
+                "calendar": "Weekday",
+                "startIndex": 11,
+                "startsHere": true,
+                "stops": [470, 473, 475, 479, 482, 485, 488, 493, 496, 499, 501, 504],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": false,
+                "calendar": "Weekday",
+                "startIndex": 11,
+                "startsHere": true,
+                "stops": [500, 503, 505, 509, 512, 515, 518, 523, 526, 529, 531, 534],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": false,
+                "calendar": "Weekday",
+                "startIndex": 11,
+                "startsHere": true,
+                "stops": [580, 583, 585, 589, 592, 595, 598, 603, 606, 609, 611, 614],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": false,
+                "calendar": "Weekday",
+                "startIndex": 11,
+                "startsHere": true,
+                "stops": [640, 643, 645, 649, 652, 655, 658, 663, 666, 669, 671, 674],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": false,
+                "calendar": "Weekday",
+                "startIndex": 11,
+                "startsHere": true,
+                "stops": [700, 703, 705, 709, 712, 715, 718, 723, 726, 729, 731, 734],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": false,
+                "calendar": "Weekday",
+                "startIndex": 11,
+                "startsHere": true,
+                "stops": [760, 763, 765, 769, 772, 775, 778, 783, 786, 789, 791, 794],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": false,
+                "calendar": "Weekday",
+                "startIndex": 11,
+                "startsHere": true,
+                "stops": [820, 823, 825, 829, 832, 835, 838, 843, 846, 849, 851, 854],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": false,
+                "calendar": "Weekday",
+                "startIndex": 11,
+                "startsHere": true,
+                "stops": [880, 883, 885, 889, 892, 895, 898, 903, 906, 909, 911, 914],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": false,
+                "calendar": "Weekday",
+                "startIndex": 11,
+                "startsHere": true,
+                "stops": [940, 943, 945, 949, 952, 955, 958, 963, 966, 969, 971, 974],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": false,
+                "calendar": "Weekday",
+                "startIndex": 11,
+                "startsHere": true,
+                "stops": [975, 978, 980, 984, 987, 990, 993, 998, 1001, 1004, 1006, 1009],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": false,
+                "calendar": "Weekday",
+                "startIndex": 11,
+                "startsHere": true,
+                "stops": [1010, 1013, 1015, 1019, 1022, 1025, 1028, 1033, 1036, 1039, 1041, 1044],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": false,
+                "calendar": "Weekday",
+                "startIndex": 11,
+                "startsHere": true,
+                "stops": [1045, 1048, 1050, 1054, 1057, 1060, 1063, 1068, 1071, 1074, 1076, 1079],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": false,
+                "calendar": "Weekday",
+                "startIndex": 11,
+                "startsHere": true,
+                "stops": [1080, 1083, 1085, 1089, 1092, 1095, 1098, 1103, 1106, 1109, 1111, 1114],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": false,
+                "calendar": "Weekday",
+                "startIndex": 11,
+                "startsHere": true,
+                "stops": [1115, 1118, 1120, 1124, 1127, 1130, 1133, 1138, 1141, 1144, 1146, 1149],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": false,
+                "calendar": "Weekday",
+                "startIndex": 11,
+                "startsHere": true,
+                "stops": [1150, 1153, 1155, 1159, 1162, 1165, 1168, 1173, 1176, 1179, 1181, 1184],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": false,
+                "calendar": "Weekday",
+                "startIndex": 11,
+                "startsHere": true,
+                "stops": [1185, 1188, 1190, 1194, 1197, 1200, 1203, 1208, 1211, 1214, 1216, 1219],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": false,
+                "calendar": "Weekday",
+                "startIndex": 11,
+                "startsHere": true,
+                "stops": [1220, 1223, 1225, 1229, 1232, 1235, 1238, 1243, 1246, 1249, 1251, 1254],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": false,
+                "calendar": "Weekday",
+                "startIndex": 11,
+                "startsHere": true,
+                "stops": [1255, 1258, 1260, 1264, 1267, 1270, 1273, 1278, 1281, 1284, 1286, 1289],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": false,
+                "calendar": "Weekday",
+                "startIndex": 11,
+                "startsHere": true,
+                "stops": [1290, 1293, 1295, 1299, 1302, 1305, 1308, 1313, 1316, 1319, 1321, 1324],
+                "terminates": true,
+                "type": "Local"
+            }
+        ],
+        "upHopTimesMinutes": [3, 2, 3, 3, 5, 3, 3, 3, 4, 2, 3]
+    }
+]

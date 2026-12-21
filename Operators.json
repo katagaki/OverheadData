@@ -12,6 +12,46 @@
             },
             "order": 0,
             "searchTerms": ["JR East", "JR東日本", "ジェイアール", "jeiaru", "どこトレ", "dokotore"],
+            "serviceRule": {
+                "end": "</ul>",
+                "fieldEnd": "</span>",
+                "fieldStart": "<span>",
+                "format": "html",
+                "interval": 180,
+                "lineURLs": {
+                    "Railway:JR-East.BanetsuEast": "https://traininfo.jreast.co.jp/train_info/line.aspx?gid=4&lineid=ban-etsu-eastline",
+                    "Railway:JR-East.BanetsuWest": "https://traininfo.jreast.co.jp/train_info/line.aspx?gid=4&lineid=ban-etsu-westline",
+                    "Railway:JR-East.BanetsuWestNiitsu": "https://traininfo.jreast.co.jp/train_info/line.aspx?gid=4&lineid=ban-etsu-westline",
+                    "Railway:JR-East.Gono": "https://traininfo.jreast.co.jp/train_info/line.aspx?gid=4&lineid=gonoline",
+                    "Railway:JR-East.Hachinohe": "https://traininfo.jreast.co.jp/train_info/line.aspx?gid=4&lineid=hachinoheline",
+                    "Railway:JR-East.Hanawa": "https://traininfo.jreast.co.jp/train_info/line.aspx?gid=4&lineid=hanawaline",
+                    "Railway:JR-East.Ishinomaki": "https://traininfo.jreast.co.jp/train_info/line.aspx?gid=4&lineid=ishinomakiline",
+                    "Railway:JR-East.JobanSendai": "https://traininfo.jreast.co.jp/train_info/line.aspx?gid=4&lineid=jobanline",
+                    "Railway:JR-East.Kamaishi": "https://traininfo.jreast.co.jp/train_info/line.aspx?gid=4&lineid=kamaishiline",
+                    "Railway:JR-East.Kesennuma": "https://traininfo.jreast.co.jp/train_info/line.aspx?gid=4&lineid=kesennumaline",
+                    "Railway:JR-East.Kitakami": "https://traininfo.jreast.co.jp/train_info/line.aspx?gid=4&lineid=kitakamiline",
+                    "Railway:JR-East.Ofunato": "https://traininfo.jreast.co.jp/train_info/line.aspx?gid=4&lineid=ofunatoline",
+                    "Railway:JR-East.Oga": "https://traininfo.jreast.co.jp/train_info/line.aspx?gid=4&lineid=ogaline",
+                    "Railway:JR-East.Ominato": "https://traininfo.jreast.co.jp/train_info/line.aspx?gid=4&lineid=ominatoline",
+                    "Railway:JR-East.Ou": "https://traininfo.jreast.co.jp/train_info/line.aspx?gid=4&lineid=ouline",
+                    "Railway:JR-East.RikuuEast": "https://traininfo.jreast.co.jp/train_info/line.aspx?gid=4&lineid=riku-eastline",
+                    "Railway:JR-East.RikuuWest": "https://traininfo.jreast.co.jp/train_info/line.aspx?gid=4&lineid=riku-westline",
+                    "Railway:JR-East.Senseki": "https://traininfo.jreast.co.jp/train_info/line.aspx?gid=4&lineid=sensekiline",
+                    "Railway:JR-East.SensekiTohoku": "https://traininfo.jreast.co.jp/train_info/line.aspx?gid=4&lineid=senseki-tohokuline",
+                    "Railway:JR-East.Senzan": "https://traininfo.jreast.co.jp/train_info/line.aspx?gid=4&lineid=senzanline",
+                    "Railway:JR-East.SotetsuDirect": "https://traininfo.jreast.co.jp/train_info/line.aspx?gid=1&lineid=sotetsuline",
+                    "Railway:JR-East.Tadami": "https://traininfo.jreast.co.jp/train_info/line.aspx?gid=4&lineid=tadamiline",
+                    "Railway:JR-East.Tazawako": "https://traininfo.jreast.co.jp/train_info/line.aspx?gid=4&lineid=tazawakoline",
+                    "Railway:JR-East.Tohoku": "https://traininfo.jreast.co.jp/train_info/line.aspx?gid=4&lineid=tohokuline",
+                    "Railway:JR-East.TohokuRifu": "https://traininfo.jreast.co.jp/train_info/line.aspx?gid=4&lineid=tohokuline",
+                    "Railway:JR-East.Tsugaru": "https://traininfo.jreast.co.jp/train_info/line.aspx?gid=4&lineid=tsugaruline",
+                    "Railway:JR-East.Uetsu": "https://traininfo.jreast.co.jp/train_info/line.aspx?gid=4&lineid=uetsuline",
+                    "Railway:JR-East.Yamada": "https://traininfo.jreast.co.jp/train_info/line.aspx?gid=4&lineid=yamadaline",
+                    "Railway:JR-East.Yamagata": "https://traininfo.jreast.co.jp/train_info/line.aspx?gid=4&lineid=ouline_yamagataline",
+                    "Railway:JR-East.Yonesaka": "https://traininfo.jreast.co.jp/train_info/line.aspx?gid=4&lineid=yonesakaline"
+                },
+                "start": "<ul class=\"traininfo-line-info\">"
+            },
             "website": "https://www.jreast.co.jp/"
         },
         {
@@ -26,6 +66,36 @@
             },
             "order": 1,
             "searchTerms": ["東京メトロ", "とうきょうめとろ", "tokyo metro", "営団"],
+            "serviceRule": {
+                "end": "</tr>",
+                "fieldEnd": "</td>",
+                "fieldStart": "</a></td><td>",
+                "format": "html",
+                "interval": 300,
+                "lineKeys": {
+                    "Railway:TokyoMetro.Chiyoda": "136",
+                    "Railway:TokyoMetro.Fukutoshin": "540",
+                    "Railway:TokyoMetro.Ginza": "132",
+                    "Railway:TokyoMetro.Hanzomon": "138",
+                    "Railway:TokyoMetro.Hibiya": "134",
+                    "Railway:TokyoMetro.Marunouchi": "133",
+                    "Railway:TokyoMetro.MarunouchiBranch": "133",
+                    "Railway:TokyoMetro.Namboku": "139",
+                    "Railway:TokyoMetro.Tozai": "135",
+                    "Railway:TokyoMetro.Yurakucho": "137"
+                },
+                "sourceName": "Yahoo!乗換案内",
+                "start": "<tr><td><a href=\"/diainfo/{line}/0\">",
+                "statuses": {
+                    "一部運休": "partial",
+                    "列車遅延": "delayed",
+                    "平常運転": "normal",
+                    "運転変更": "disrupted",
+                    "運転状況": "disrupted",
+                    "運転見合わせ": "suspended"
+                },
+                "url": "https://transit.yahoo.co.jp/diainfo/area/4"
+            },
             "website": "https://www.tokyometro.jp/"
         },
         {
@@ -40,6 +110,32 @@
             },
             "order": 2,
             "searchTerms": ["都営地下鉄", "とえい", "toei"],
+            "serviceRule": {
+                "end": "</tr>",
+                "fieldEnd": "</td>",
+                "fieldStart": "</a></td><td>",
+                "format": "html",
+                "interval": 300,
+                "lineKeys": {
+                    "Railway:Toei.Arakawa": "190",
+                    "Railway:Toei.Asakusa": "128",
+                    "Railway:Toei.Mita": "129",
+                    "Railway:Toei.NipporiToneri": "541",
+                    "Railway:Toei.Oedo": "131",
+                    "Railway:Toei.Shinjuku": "130"
+                },
+                "sourceName": "Yahoo!乗換案内",
+                "start": "<tr><td><a href=\"/diainfo/{line}/0\">",
+                "statuses": {
+                    "一部運休": "partial",
+                    "列車遅延": "delayed",
+                    "平常運転": "normal",
+                    "運転変更": "disrupted",
+                    "運転状況": "disrupted",
+                    "運転見合わせ": "suspended"
+                },
+                "url": "https://transit.yahoo.co.jp/diainfo/area/4"
+            },
             "website": "https://www.kotsu.metro.tokyo.jp/"
         },
         {
@@ -54,6 +150,13 @@
             },
             "order": 3,
             "searchTerms": ["けいせい", "keisei"],
+            "serviceRule": {
+                "end": "</span>",
+                "format": "html",
+                "interval": 180,
+                "operatorWide": true,
+                "start": "<span id='jp_txt'>"
+            },
             "website": "https://www.keisei.co.jp/"
         },
         {
@@ -68,6 +171,50 @@
             },
             "order": 4,
             "searchTerms": ["とうぶ", "tobu"],
+            "serviceRule": {
+                "end": "</description>",
+                "format": "xml",
+                "interval": 120,
+                "lineKeys": {
+                    "Railway:Tobu.Daishi": "亀戸線・大師線",
+                    "Railway:Tobu.Isesaki": "伊勢崎線　久喜　以北エリア",
+                    "Railway:Tobu.Kameido": "亀戸線・大師線",
+                    "Railway:Tobu.Nikko": "日光線　南栗橋　以北エリア",
+                    "Railway:Tobu.Ogose": "越生線",
+                    "Railway:Tobu.TobuSkytree": "東武スカイツリーライン〜久喜・南栗橋",
+                    "Railway:Tobu.TobuUrbanPark": "東武アーバンパークライン",
+                    "Railway:Tobu.Tojo": "東上本線",
+                    "Railway:Tobu.TojoYorii": "東上本線"
+                },
+                "start": "<line>{line}</line>",
+                "url": "https://www.tobu.co.jp/file/trainop/trainop.xml"
+            },
+            "supplementalServiceRule": {
+                "end": "</tr>",
+                "fieldEnd": "</td>",
+                "fieldStart": "</a></td><td>",
+                "format": "html",
+                "interval": 300,
+                "lineKeys": {
+                    "Railway:Tobu.Kinugawa": "170",
+                    "Railway:Tobu.Kiryu": "173",
+                    "Railway:Tobu.Koizumi": "171",
+                    "Railway:Tobu.KoizumiBranch": "171",
+                    "Railway:Tobu.Sano": "172",
+                    "Railway:Tobu.Utsunomiya": "169"
+                },
+                "sourceName": "Yahoo!乗換案内",
+                "start": "<tr><td><a href=\"/diainfo/{line}/0\">",
+                "statuses": {
+                    "一部運休": "partial",
+                    "列車遅延": "delayed",
+                    "平常運転": "normal",
+                    "運転変更": "disrupted",
+                    "運転状況": "disrupted",
+                    "運転見合わせ": "suspended"
+                },
+                "url": "https://transit.yahoo.co.jp/diainfo/area/4"
+            },
             "website": "https://www.tobu.co.jp/"
         },
         {
@@ -82,6 +229,14 @@
             },
             "order": 5,
             "searchTerms": ["おだきゅう", "odakyu"],
+            "serviceRule": {
+                "end": "\"",
+                "format": "text",
+                "interval": 180,
+                "operatorWide": true,
+                "start": "\"message\":\"",
+                "url": "https://traininfo.odakyu-rt.jp/external/emergency/emergency.jsonp"
+            },
             "website": "https://www.odakyu.jp/"
         },
         {
@@ -96,6 +251,23 @@
             },
             "order": 6,
             "searchTerms": ["とうきゅう", "tokyu", "東京急行"],
+            "serviceRule": {
+                "format": "json",
+                "interval": 120,
+                "lineKeys": {
+                    "Railway:Tokyu.DenEnToshi": "dt",
+                    "Railway:Tokyu.Ikegami": "ik",
+                    "Railway:Tokyu.Kodomonokuni": "kd",
+                    "Railway:Tokyu.Meguro": "mg",
+                    "Railway:Tokyu.Oimachi": "om",
+                    "Railway:Tokyu.Setagaya": "sg",
+                    "Railway:Tokyu.TokyuShinYokohama": "sh",
+                    "Railway:Tokyu.TokyuTamagawa": "tm",
+                    "Railway:Tokyu.Toyoko": "ty"
+                },
+                "path": ["unten_{line}"],
+                "url": "https://www.tokyu.co.jp/unten/unten2.json"
+            },
             "website": "https://www.tokyu.co.jp/"
         },
         {
@@ -110,6 +282,13 @@
             },
             "order": 7,
             "searchTerms": ["けいきゅう", "keikyu", "京浜急行"],
+            "serviceRule": {
+                "end": "</span>",
+                "format": "html",
+                "interval": 180,
+                "operatorWide": true,
+                "start": "<span id=\"railway-map-text-info\">"
+            },
             "website": "https://www.keikyu.co.jp/"
         },
         {
@@ -124,6 +303,13 @@
             },
             "order": 8,
             "searchTerms": ["けいおう", "keio"],
+            "serviceRule": {
+                "end": "</div>",
+                "format": "html",
+                "interval": 180,
+                "operatorWide": true,
+                "start": "<div class=\"c-bg-box unko_txt\">"
+            },
             "website": "https://www.keio.co.jp/"
         },
         {
@@ -138,6 +324,30 @@
             },
             "order": 9,
             "searchTerms": ["せいぶ", "seibu"],
+            "serviceRule": {
+                "end": "</lif>",
+                "fieldEnd": "</nm>",
+                "fieldStart": "<nm xml:lang=\"ja\">",
+                "format": "xml",
+                "interval": 120,
+                "lineKeys": {
+                    "Railway:Seibu.Haijima": "拝島線",
+                    "Railway:Seibu.Ikebukuro": "池袋線",
+                    "Railway:Seibu.IkebukuroAgano": "池袋線",
+                    "Railway:Seibu.Kokubunji": "国分寺線",
+                    "Railway:Seibu.Sayama": "狭山線",
+                    "Railway:Seibu.SeibuChichibu": "秩父線",
+                    "Railway:Seibu.SeibuYurakucho": "有楽町線",
+                    "Railway:Seibu.Seibuen": "西武園線",
+                    "Railway:Seibu.Shinjuku": "新宿線",
+                    "Railway:Seibu.Tamagawa": "多摩川線",
+                    "Railway:Seibu.Tamako": "多摩湖線",
+                    "Railway:Seibu.Toshima": "豊島線",
+                    "Railway:Seibu.Yamaguchi": "山口線（レオライナー）"
+                },
+                "start": "<nm xml:lang=\"ja\">{line}</nm>",
+                "url": "https://www.seiburailway.jp/api/v1/travelinfo/raw/IDS2Web.xml"
+            },
             "website": "https://www.seiburailway.jp/"
         },
         {
@@ -152,6 +362,13 @@
             },
             "order": 10,
             "searchTerms": ["そうてつ", "sotetsu", "相模鉄道"],
+            "serviceRule": {
+                "format": "json",
+                "interval": 120,
+                "operatorWide": true,
+                "path": ["0", "MSG"],
+                "url": "https://cdn.sotetsu.co.jp/unkou/dat/train_status1_v2.json"
+            },
             "website": "https://www.sotetsu.co.jp/"
         },
         {
@@ -165,6 +382,12 @@
             },
             "order": 11,
             "searchTerms": ["みなとみらい", "minatomirai", "横浜高速鉄道"],
+            "serviceRule": {
+                "end": "</div>",
+                "format": "html",
+                "interval": 180,
+                "start": "<div class=\"service_information\">"
+            },
             "website": "https://www.mm21railway.co.jp/"
         },
         {
@@ -178,6 +401,12 @@
             },
             "order": 12,
             "searchTerms": ["埼玉高速鉄道", "さいたまこうそく", "saitama", "埼玉スタジアム線"],
+            "serviceRule": {
+                "format": "json",
+                "interval": 120,
+                "path": ["messages", "0", "langs", "ja", "text"],
+                "url": "https://www.s-rail.co.jp/service_status/status.json"
+            },
             "website": "https://www.s-rail.co.jp/"
         },
         {
@@ -191,6 +420,12 @@
             },
             "order": 13,
             "searchTerms": ["りんかい", "rinkai", "東京臨海高速鉄道"],
+            "serviceRule": {
+                "end": "</div>",
+                "format": "html",
+                "interval": 180,
+                "start": "<div id=\"serviceInfo\">"
+            },
             "website": "https://www.twr.co.jp/"
         },
         {
@@ -204,6 +439,12 @@
             },
             "order": 14,
             "searchTerms": ["つくばエクスプレス", "つくば", "tsukuba", "tx", "首都圏新都市鉄道"],
+            "serviceRule": {
+                "format": "json",
+                "interval": 120,
+                "path": ["result", "0", "message"],
+                "url": "https://www.mir.co.jp/diainfo.json"
+            },
             "website": "https://www.mir.co.jp/"
         },
         {
@@ -217,6 +458,14 @@
             },
             "order": 15,
             "searchTerms": ["とうきょうものれーる", "tokyo monorail", "monorail"],
+            "serviceRule": {
+                "end": "</ul>",
+                "fieldEnd": "</span>",
+                "fieldStart": "<span>",
+                "format": "html",
+                "interval": 180,
+                "start": "<ul class=\"traininfo-line-info\">"
+            },
             "website": "https://www.tokyo-monorail.co.jp/"
         },
         {
@@ -230,6 +479,13 @@
             },
             "order": 16,
             "searchTerms": ["ゆりかもめ", "yurikamome"],
+            "serviceRule": {
+                "end": "</h2>",
+                "format": "html",
+                "interval": 180,
+                "start": "<h2 class=\"info_title\">",
+                "url": "https://cms-2.yurikamome.co.jp/api/operation/"
+            },
             "website": "https://www.yurikamome.co.jp/"
         },
         {
@@ -243,6 +499,12 @@
             },
             "order": 17,
             "searchTerms": ["東葉高速鉄道", "とうよう", "toyo rapid"],
+            "serviceRule": {
+                "end": "</h3>",
+                "format": "html",
+                "interval": 180,
+                "start": "<div id=\"ujinfo\" class=\"clearfix\">"
+            },
             "website": "https://www.toyokosoku.co.jp/"
         },
         {
@@ -256,6 +518,13 @@
             },
             "order": 18,
             "searchTerms": ["ほくそう", "hokuso"],
+            "serviceRule": {
+                "end": "';",
+                "format": "text",
+                "interval": 180,
+                "start": "emgc_info='",
+                "url": "https://www.hokuso-railway.co.jp/data/train_info/emgc.js"
+            },
             "website": "https://www.hokuso-railway.co.jp/"
         },
         {
@@ -269,6 +538,13 @@
             },
             "order": 19,
             "searchTerms": ["埼玉新都市交通", "ニューシャトル", "new shuttle", "saitama"],
+            "serviceRule": {
+                "fallbackPath": ["info", "0", "stdtxt"],
+                "format": "json",
+                "interval": 120,
+                "path": ["info", "0", "message", "status"],
+                "url": "https://www.new-shuttle.jp/api/train_info/data/data.json"
+            },
             "website": "https://www.new-shuttle.jp/"
         },
         {
@@ -282,6 +558,12 @@
             },
             "order": 20,
             "searchTerms": ["多摩都市モノレール", "たま", "tama monorail"],
+            "serviceRule": {
+                "format": "json",
+                "interval": 120,
+                "path": ["status_label"],
+                "url": "https://www.tama-monorail.co.jp/api/operation/status.json"
+            },
             "website": "https://www.tama-monorail.co.jp/"
         },
         {
@@ -295,6 +577,13 @@
             },
             "order": 21,
             "searchTerms": ["千葉都市モノレール", "ちばとしものれーる", "chiba monorail", "千葉モノレール"],
+            "serviceRule": {
+                "end": "</div>",
+                "format": "html",
+                "interval": 180,
+                "operatorWide": true,
+                "start": "<div class=\"train-info\">"
+            },
             "website": "https://chiba-monorail.co.jp/"
         },
         {
@@ -309,6 +598,18 @@
             },
             "order": 22,
             "searchTerms": ["横浜市営地下鉄", "よこはま", "yokohama", "ブルーライン", "グリーンライン"],
+            "serviceRule": {
+                "format": "json",
+                "interval": 120,
+                "lineKeys": {
+                    "Railway:YokohamaMunicipal.Blue": "1",
+                    "Railway:YokohamaMunicipal.Green": "2"
+                },
+                "matchPath": ["line", "id"],
+                "path": ["operationStatus", "name"],
+                "records": "items",
+                "url": "https://cms.yokohama-operation.cld.navitime.jp/api/web/railroad/operations?lang=ja"
+            },
             "website": "https://www.city.yokohama.lg.jp/"
         },
         {
@@ -322,6 +623,12 @@
             },
             "order": 23,
             "searchTerms": ["横浜シーサイドライン", "しーさいど", "seaside", "yokohama"],
+            "serviceRule": {
+                "end": "</dd>",
+                "format": "html",
+                "interval": 180,
+                "start": "現在の運行状況</a>"
+            },
             "website": "https://www.seasideline.co.jp/"
         },
         {
@@ -335,6 +642,12 @@
             },
             "order": 24,
             "searchTerms": ["江ノ電", "えのでん", "enoden", "enoshima"],
+            "serviceRule": {
+                "end": "</div>",
+                "format": "html",
+                "interval": 180,
+                "start": "<div class=\"train-status-content-inner\">"
+            },
             "website": "https://www.enoden.co.jp/"
         },
         {
@@ -348,6 +661,12 @@
             },
             "order": 25,
             "searchTerms": ["湘南モノレール", "しょうなん", "shonan monorail"],
+            "serviceRule": {
+                "end": "</div>",
+                "format": "html",
+                "interval": 180,
+                "start": "<div class=\"serviceStatusBoxNew wideBox\">"
+            },
             "website": "https://www.shonan-monorail.co.jp/"
         },
         {
@@ -361,6 +680,13 @@
             },
             "order": 26,
             "searchTerms": ["いずはこね", "izuhakone", "大雄山", "daiyuzan"],
+            "serviceRule": {
+                "end": "</p>",
+                "format": "html",
+                "interval": 180,
+                "operatorWide": true,
+                "start": "<div class=\"operation__inner\">"
+            },
             "website": "https://www.izuhakone.co.jp/"
         },
         {
@@ -374,6 +700,14 @@
             },
             "order": 27,
             "searchTerms": ["しばやま", "shibayama"],
+            "serviceRule": {
+                "end": "</span>",
+                "format": "html",
+                "interval": 180,
+                "operatorWide": true,
+                "reportingOperator": "Operator:Keisei",
+                "start": "<span id='jp_txt'>"
+            },
             "website": "https://www.sibatetu.co.jp/"
         },
         {
@@ -387,6 +721,12 @@
             },
             "order": 28,
             "searchTerms": ["やままん", "yamaman", "ユーカリが丘", "yukarigaoka"],
+            "serviceRule": {
+                "end": "</span>",
+                "format": "html",
+                "interval": 180,
+                "start": "<span class=\"operation-info__text\">"
+            },
             "website": "https://town.yukarigaoka.jp/"
         },
         {
@@ -400,6 +740,27 @@
             },
             "order": 29,
             "searchTerms": ["りゅうてつ", "ryutetsu", "流山"],
+            "serviceRule": {
+                "end": "</tr>",
+                "fieldEnd": "</td>",
+                "fieldStart": "</a></td><td>",
+                "format": "html",
+                "interval": 300,
+                "lineKeys": {
+                    "Railway:Ryutetsu.Nagareyama": "145"
+                },
+                "sourceName": "Yahoo!乗換案内",
+                "start": "<tr><td><a href=\"/diainfo/{line}/0\">",
+                "statuses": {
+                    "一部運休": "partial",
+                    "列車遅延": "delayed",
+                    "平常運転": "normal",
+                    "運転変更": "disrupted",
+                    "運転状況": "disrupted",
+                    "運転見合わせ": "suspended"
+                },
+                "url": "https://transit.yahoo.co.jp/diainfo/area/4"
+            },
             "website": "https://ryutetsu.jp/"
         },
         {
@@ -413,6 +774,12 @@
             },
             "order": 30,
             "searchTerms": ["ちょうし", "choshi"],
+            "serviceRule": {
+                "end": "</li>",
+                "format": "html",
+                "interval": 180,
+                "start": "【運行情報】"
+            },
             "website": "https://www.choshi-dentetsu.jp/"
         },
         {
@@ -426,6 +793,13 @@
             },
             "order": 31,
             "searchTerms": ["じょうもう", "jomo"],
+            "serviceRule": {
+                "end": "</li>",
+                "format": "html",
+                "interval": 300,
+                "start": "<li>",
+                "url": "https://jomorailway.com/login/contents-maker-2/php/index.php"
+            },
             "website": "https://jomorailway.com/"
         },
         {
@@ -439,6 +813,28 @@
             },
             "order": 32,
             "searchTerms": ["かんてつ", "kantetsu", "kanto railway"],
+            "serviceRule": {
+                "end": "</tr>",
+                "fieldEnd": "</td>",
+                "fieldStart": "</a></td><td>",
+                "format": "html",
+                "interval": 300,
+                "lineKeys": {
+                    "Railway:Kantetsu.Joso": "175",
+                    "Railway:Kantetsu.Ryugasaki": "176"
+                },
+                "sourceName": "Yahoo!乗換案内",
+                "start": "<tr><td><a href=\"/diainfo/{line}/0\">",
+                "statuses": {
+                    "一部運休": "partial",
+                    "列車遅延": "delayed",
+                    "平常運転": "normal",
+                    "運転変更": "disrupted",
+                    "運転状況": "disrupted",
+                    "運転見合わせ": "suspended"
+                },
+                "url": "https://transit.yahoo.co.jp/diainfo/area/4"
+            },
             "website": "https://www.kantetsu.co.jp/"
         },
         {
@@ -452,6 +848,27 @@
             },
             "order": 33,
             "searchTerms": ["ひたちなか", "hitachinaka"],
+            "serviceRule": {
+                "end": "</tr>",
+                "fieldEnd": "</td>",
+                "fieldStart": "</a></td><td>",
+                "format": "html",
+                "interval": 300,
+                "lineKeys": {
+                    "Railway:Hitachinaka.Minato": "177"
+                },
+                "sourceName": "Yahoo!乗換案内",
+                "start": "<tr><td><a href=\"/diainfo/{line}/0\">",
+                "statuses": {
+                    "一部運休": "partial",
+                    "列車遅延": "delayed",
+                    "平常運転": "normal",
+                    "運転変更": "disrupted",
+                    "運転状況": "disrupted",
+                    "運転見合わせ": "suspended"
+                },
+                "url": "https://transit.yahoo.co.jp/diainfo/area/4"
+            },
             "website": "https://www.hitachinaka-rail.co.jp/"
         },
         {
@@ -465,6 +882,12 @@
             },
             "order": 34,
             "searchTerms": ["こみなと", "kominato"],
+            "serviceRule": {
+                "end": "★",
+                "format": "html",
+                "interval": 180,
+                "start": "<b>【運行情報】</b>"
+            },
             "website": "https://www.kominato.co.jp/"
         },
         {
@@ -478,6 +901,12 @@
             },
             "order": 35,
             "searchTerms": ["もおか", "mooka"],
+            "serviceRule": {
+                "end": "</h5>",
+                "format": "html",
+                "interval": 180,
+                "start": "<h5 class=\"operations-title\">"
+            },
             "website": "https://www.moka-railway.co.jp/"
         },
         {
@@ -491,6 +920,12 @@
             },
             "order": 36,
             "searchTerms": ["ちちぶ", "chichibu"],
+            "serviceRule": {
+                "end": "</div>",
+                "format": "html",
+                "interval": 180,
+                "start": "<div id=\"operation\">"
+            },
             "website": "https://www.chichibu-railway.co.jp/"
         },
         {
@@ -504,6 +939,12 @@
             },
             "order": 37,
             "searchTerms": ["じょうしん", "joshin", "上信線"],
+            "serviceRule": {
+                "end": "</div>",
+                "format": "html",
+                "interval": 180,
+                "start": "<div class=\"maquee\">"
+            },
             "website": "https://www.joshin-dentetsu.co.jp/"
         },
         {
@@ -517,6 +958,13 @@
             },
             "order": 38,
             "searchTerms": ["わたらせ", "watarase", "わ鐵", "watetsu"],
+            "serviceRule": {
+                "encoding": "euc-jp",
+                "end": "</a>",
+                "format": "html",
+                "interval": 180,
+                "start": "rail-info/traffic.php\" target=\"_blank\" rel=\"noopener noreferrer\">"
+            },
             "website": "https://www.watetsu.com/"
         },
         {
@@ -530,6 +978,12 @@
             },
             "order": 39,
             "searchTerms": ["やがん", "yagan", "会津鬼怒川"],
+            "serviceRule": {
+                "end": "</div>",
+                "format": "html",
+                "interval": 180,
+                "start": "<div class=\"swiper-slide p-trafficinfo__text\">"
+            },
             "website": "https://www.yagan.co.jp/"
         },
         {
@@ -543,6 +997,12 @@
             },
             "order": 40,
             "searchTerms": ["かしまりんかい", "kashima rinkai", "大洗", "oarai"],
+            "serviceRule": {
+                "end": "</p>",
+                "format": "html",
+                "interval": 180,
+                "start": "運行情報<p>"
+            },
             "website": "https://www.rintetsu.co.jp/"
         },
         {
@@ -557,6 +1017,20 @@
             },
             "order": 41,
             "searchTerms": ["小田急箱根", "箱根登山鉄道", "はこねとざん", "hakone tozan", "odakyu hakone"],
+            "serviceRule": {
+                "end": "</div>",
+                "fieldEnd": "</p>",
+                "fieldStart": "<div class=\"operation_stateWrap\">",
+                "format": "html",
+                "interval": 180,
+                "lineKeys": {
+                    "Railway:OdakyuHakone.Cable": "箱根登山ケーブルカー",
+                    "Railway:OdakyuHakone.Ropeway": "箱根ロープウェイ",
+                    "Railway:OdakyuHakone.Tozan": "箱根登山電車"
+                },
+                "start": "<div data-name=\"{line}\" data-code=\"",
+                "url": "https://www.hakonenavi.jp/transportation/"
+            },
             "website": "https://www.hakonenavi.jp/"
         },
         {
@@ -571,6 +1045,27 @@
             },
             "order": 42,
             "searchTerms": ["舞浜リゾートライン", "ディズニーリゾートライン", "まいはま", "maihama", "disney resort line"],
+            "serviceRule": {
+                "end": "</tr>",
+                "fieldEnd": "</td>",
+                "fieldStart": "</a></td><td>",
+                "format": "html",
+                "interval": 300,
+                "lineKeys": {
+                    "Railway:MaihamaResortLine.DisneyResort": "188"
+                },
+                "sourceName": "Yahoo!乗換案内",
+                "start": "<tr><td><a href=\"/diainfo/{line}/0\">",
+                "statuses": {
+                    "一部運休": "partial",
+                    "列車遅延": "delayed",
+                    "平常運転": "normal",
+                    "運転変更": "disrupted",
+                    "運転状況": "disrupted",
+                    "運転見合わせ": "suspended"
+                },
+                "url": "https://transit.yahoo.co.jp/diainfo/area/4"
+            },
             "website": "https://www.mrc.olc.co.jp/"
         },
         {
@@ -585,6 +1080,14 @@
             },
             "order": 43,
             "searchTerms": ["宇都宮ライトレール", "ライトライン", "うつのみやらいとれーる", "utsunomiya light rail", "lightline", "LRT", "芳賀", "宇都宮"],
+            "serviceRule": {
+                "end": "</a>",
+                "fieldEnd": "。",
+                "fieldStart": ">",
+                "format": "html",
+                "interval": 180,
+                "start": "<a class=\"status_link\""
+            },
             "website": "https://www.miyarail.co.jp/"
         },
         {
@@ -599,6 +1102,13 @@
             },
             "order": 44,
             "searchTerms": ["高尾登山電鉄", "高尾山ケーブルカー", "たかおとざん", "takao tozan", "takaosan cable car", "高尾山", "ケーブルカー"],
+            "serviceRule": {
+                "end": "</span>",
+                "format": "html",
+                "interval": 180,
+                "start": "<span id=\"alert_message\">",
+                "url": "https://www.takaotozan.co.jp/"
+            },
             "website": "https://www.takaotozan.co.jp/"
         },
         {
@@ -613,6 +1123,23 @@
             },
             "order": 45,
             "searchTerms": ["御岳登山鉄道", "御岳山ケーブルカー", "みたけとざん", "mitake tozan", "mitakesan cable car", "御岳山", "ケーブルカー"],
+            "serviceRule": {
+                "datedEntry": true,
+                "end": "<time ",
+                "fieldEnd": "</div>",
+                "fieldStart": "（Cable Car）",
+                "format": "html",
+                "interval": 600,
+                "start": "<div class=\"desc\">",
+                "statuses": {
+                    "×": "suspended",
+                    "○": "normal",
+                    "✕": "suspended",
+                    "✖": "suspended",
+                    "〇": "normal"
+                },
+                "url": "https://soleil-d.com/test/ameblo/rss.php"
+            },
             "website": "https://www.mitaketozan.co.jp/"
         },
         {
@@ -627,6 +1154,15 @@
             },
             "order": 46,
             "searchTerms": ["大山観光電鉄", "大山ケーブルカー", "おおやまかんこう", "oyama kanko", "oyama cable car", "大山", "ケーブルカー"],
+            "serviceRule": {
+                "end": "</div>",
+                "fieldEnd": "<br>",
+                "fieldStart": ">",
+                "format": "html",
+                "interval": 180,
+                "start": "class=\"bsu_text\"",
+                "url": "https://www.ooyama-cable.co.jp/"
+            },
             "website": "https://www.ooyama-cable.co.jp/"
         },
         {
@@ -641,6 +1177,33 @@
             },
             "order": 47,
             "searchTerms": ["筑波観光鉄道", "筑波山ケーブルカー", "つくばかんこう", "tsukuba kanko", "tsukubasan cable car", "筑波山", "ケーブルカー"],
+            "serviceRule": {
+                "closures": {
+                    "Railway:TsukubaKanko.Cable": [
+                        {
+                            "from": "2026-12-21T00:00:00+09:00",
+                            "until": "2026-12-24T00:00:00+09:00"
+                        },
+                        {
+                            "from": "2027-01-12T00:00:00+09:00",
+                            "until": "2027-02-20T00:00:00+09:00"
+                        }
+                    ],
+                    "Railway:TsukubaKanko.Ropeway": [
+                        {
+                            "from": "2026-12-07T00:00:00+09:00",
+                            "until": "2026-12-12T00:00:00+09:00"
+                        },
+                        {
+                            "from": "2026-12-14T00:00:00+09:00",
+                            "until": "2026-12-19T00:00:00+09:00"
+                        }
+                    ]
+                },
+                "format": "schedule",
+                "sourceName": "筑波観光鉄道",
+                "url": "https://mt-tsukuba.com/点検に伴うケーブルカー・ロープウェイ運行休止/"
+            },
             "website": "https://www.mt-tsukuba.com/"
         },
         {
@@ -654,6 +1217,12 @@
             },
             "order": 48,
             "searchTerms": ["富士急行", "富士山麓電気鉄道", "ふじきゅう", "fujikyu", "fuji kyuko"],
+            "serviceRule": {
+                "end": "</p>",
+                "format": "html",
+                "interval": 180,
+                "start": "<p class=\"status_label\">"
+            },
             "website": "https://www.fujikyu-railway.jp/"
         },
         {
@@ -667,6 +1236,12 @@
             },
             "order": 49,
             "searchTerms": ["伊豆急行", "いずきゅう", "izukyu", "izu kyuko"],
+            "serviceRule": {
+                "end": "</a>",
+                "format": "html",
+                "interval": 180,
+                "start": "<a href=\"update/detail.php\">"
+            },
             "website": "https://www.izukyu.co.jp/"
         },
         {
@@ -681,7 +1256,352 @@
             },
             "order": 50,
             "searchTerms": ["JR東海", "東海旅客鉄道", "jr central", "jr tokai", "ジェイアールとうかい"],
+            "serviceRule": {
+                "format": "json",
+                "interval": 120,
+                "lineKeys": {
+                    "Railway:JR-Central.Gotemba": "御殿場線",
+                    "Railway:JR-Central.Minobu": "身延線"
+                },
+                "matchPath": ["imp_line", "0", "name"],
+                "path": ["status", "0", "name"],
+                "records": "events",
+                "statuses": {
+                    "遅れあり": "delayed",
+                    "遅れ／運休あり": "disrupted",
+                    "運休あり": "partial"
+                },
+                "url": "https://traininfo.jr-central.co.jp/zairaisen/data/trainInfo/json/unkou.json"
+            },
             "website": "https://jr-central.co.jp/"
+        },
+        {
+            "brandColorHex": "#B5E61D",
+            "id": "Operator:YuriKogen",
+            "name": {
+                "en": "Yuri Kogen Railway",
+                "ja": "由利高原鉄道",
+                "ko": "유리 고원 철도",
+                "zh-Hans": "由利高原铁道",
+                "zh-Hant": "由利高原鐵道"
+            },
+            "order": 51,
+            "searchTerms": ["ゆりこうげんてつどう", "由鉄", "おばこ号", "yuri kogen", "yuri kougen"],
+            "serviceRule": {
+                "end": "</tr>",
+                "fieldEnd": "</td>",
+                "fieldStart": "</a></td><td>",
+                "format": "html",
+                "interval": 300,
+                "lineKeys": {
+                    "Railway:YuriKogen.ChokaiSanroku": "555"
+                },
+                "sourceName": "Yahoo!乗換案内",
+                "start": "<tr><td><a href=\"/diainfo/{line}/0\">",
+                "statuses": {
+                    "一部運休": "partial",
+                    "列車遅延": "delayed",
+                    "平常運転": "normal",
+                    "運転変更": "disrupted",
+                    "運転状況": "disrupted",
+                    "運転見合わせ": "suspended"
+                },
+                "url": "https://transit.yahoo.co.jp/diainfo/area/3"
+            },
+            "website": "https://www.obako5.com/"
+        },
+        {
+            "brandColorHex": "#8D8335",
+            "id": "Operator:Tsugaru",
+            "name": {
+                "en": "Tsugaru Railway",
+                "ja": "津軽鉄道",
+                "ko": "쓰가루철도",
+                "zh-Hans": "津轻铁道",
+                "zh-Hant": "津輕鐵道"
+            },
+            "order": 52,
+            "searchTerms": ["ツガルテツドウ", "Tsugaru"],
+            "serviceRule": {
+                "end": "</tr>",
+                "fieldEnd": "</td>",
+                "fieldStart": "</a></td><td>",
+                "format": "html",
+                "interval": 300,
+                "lineKeys": {
+                    "Railway:Tsugaru.TsugaruRailway": "560"
+                },
+                "sourceName": "Yahoo!乗換案内",
+                "start": "<tr><td><a href=\"/diainfo/{line}/0\">",
+                "statuses": {
+                    "一部運休": "partial",
+                    "列車遅延": "delayed",
+                    "平常運転": "normal",
+                    "運転変更": "disrupted",
+                    "運転状況": "disrupted",
+                    "運転見合わせ": "suspended"
+                },
+                "url": "https://transit.yahoo.co.jp/diainfo/area/3"
+            },
+            "website": "https://tsutetsu.com/"
+        },
+        {
+            "brandColorHex": "#1E9B49",
+            "id": "Operator:Konan",
+            "name": {
+                "en": "Konan Railway",
+                "ja": "弘南鉄道",
+                "ko": "고난철도",
+                "zh-Hans": "弘南铁道",
+                "zh-Hant": "弘南鐵道"
+            },
+            "order": 53,
+            "searchTerms": ["コウナンテツドウ", "Konan"],
+            "serviceRule": {
+                "end": "</h4>",
+                "format": "html",
+                "interval": 180,
+                "operatorWide": true,
+                "start": "<h4>運行状況："
+            },
+            "website": "https://konantetsudo.jp/"
+        },
+        {
+            "brandColorHex": "#003399",
+            "id": "Operator:IGR",
+            "name": {
+                "en": "Iwate Ginga Railway",
+                "ja": "IGRいわて銀河鉄道",
+                "ko": "IGR이와테은하철도",
+                "zh-Hans": "IGR岩手银河铁道",
+                "zh-Hant": "IGR巖手銀河鐵道"
+            },
+            "order": 54,
+            "searchTerms": ["アイジーアールイワテギンガテツドウ", "IGR"],
+            "serviceRule": {
+                "end": "</tr>",
+                "fieldEnd": "</td>",
+                "fieldStart": "</a></td><td>",
+                "format": "html",
+                "interval": 300,
+                "lineKeys": {
+                    "Railway:IGR.IwateGinga": "554"
+                },
+                "sourceName": "Yahoo!乗換案内",
+                "start": "<tr><td><a href=\"/diainfo/{line}/0\">",
+                "statuses": {
+                    "一部運休": "partial",
+                    "列車遅延": "delayed",
+                    "平常運転": "normal",
+                    "運転変更": "disrupted",
+                    "運転状況": "disrupted",
+                    "運転見合わせ": "suspended"
+                },
+                "url": "https://transit.yahoo.co.jp/diainfo/area/3"
+            },
+            "website": "https://www.igr.jp/"
+        },
+        {
+            "brandColorHex": "#00FFFF",
+            "id": "Operator:Aoimori",
+            "name": {
+                "en": "Aoimori Railway",
+                "ja": "青い森鉄道",
+                "ko": "아오이모리철도",
+                "zh-Hans": "青森铁道",
+                "zh-Hant": "青森鐵道"
+            },
+            "order": 55,
+            "searchTerms": ["アオイモリテツドウ", "Aoimori"],
+            "serviceRule": {
+                "end": "</p>",
+                "format": "html",
+                "interval": 180,
+                "start": "<h2>運行情報</h2>"
+            },
+            "website": "https://aoimorirailway.com/"
+        },
+        {
+            "brandColorHex": "#EC6821",
+            "id": "Operator:Sanriku",
+            "name": {
+                "en": "Sanriku Railway",
+                "ja": "三陸鉄道",
+                "ko": "산리쿠철도",
+                "zh-Hans": "三陆铁道",
+                "zh-Hant": "三陸鐵道"
+            },
+            "order": 56,
+            "searchTerms": ["サンリクテツドウ", "Sanriku"],
+            "serviceRule": {
+                "end": "</a><div class=\"dotline\">",
+                "format": "html",
+                "interval": 180,
+                "start": "現在の列車の運行状況はこちら"
+            },
+            "website": "https://www.sanrikutetsudou.com/"
+        },
+        {
+            "brandColorHex": "#990000",
+            "id": "Operator:AkitaNairiku",
+            "name": {
+                "en": "Akita Nairiku Jukan Railway",
+                "ja": "秋田内陸縦貫鉄道",
+                "ko": "아키타내륙종관철도",
+                "zh-Hans": "秋田内陆纵贯铁道",
+                "zh-Hant": "秋田內陸縱貫鐵道"
+            },
+            "order": 57,
+            "searchTerms": ["アキタナイリクジュウカンテツドウ", "AkitaNairiku"],
+            "serviceRule": {
+                "end": "</dd>",
+                "format": "html",
+                "interval": 180,
+                "start": "<dt>運行情報：</dt>"
+            },
+            "website": "https://www.akita-nairiku.com/"
+        },
+        {
+            "brandColorHex": "#F892F4",
+            "id": "Operator:Yamagata",
+            "name": {
+                "en": "Yamagata Railway",
+                "ja": "山形鉄道",
+                "ko": "야마가타철도",
+                "zh-Hans": "山形铁道",
+                "zh-Hant": "山形鐵道"
+            },
+            "order": 58,
+            "searchTerms": ["ヤマガタテツドウ", "Yamagata"],
+            "serviceRule": {
+                "end": "</p>",
+                "format": "html",
+                "interval": 180,
+                "start": "<p class=\"op_info\">",
+                "url": "https://flower-liner.jp/"
+            },
+            "website": "https://www.flower-liner.jp/"
+        },
+        {
+            "brandColorHex": "#37CB7F",
+            "id": "Operator:Abukuma",
+            "name": {
+                "en": "Abukuma Express",
+                "ja": "阿武隈急行",
+                "ko": "아부쿠마급행",
+                "zh-Hans": "阿武隈急行",
+                "zh-Hant": "阿武隈急行"
+            },
+            "order": 59,
+            "searchTerms": ["アブクマキュウコウ", "Abukuma"],
+            "serviceRule": {
+                "end": "</div>",
+                "format": "html",
+                "interval": 180,
+                "start": "<span>運行情報</span>"
+            },
+            "website": "https://www.abukyu.co.jp/"
+        },
+        {
+            "brandColorHex": "#339966",
+            "id": "Operator:SendaiSubway",
+            "name": {
+                "en": "Sendai City Transportation Bureau",
+                "ja": "仙台市交通局",
+                "ko": "센다이시교통국",
+                "zh-Hans": "仙台市交通局",
+                "zh-Hant": "仙台市交通局"
+            },
+            "order": 60,
+            "searchTerms": ["センダイシコウツウキョク", "SendaiSubway"],
+            "serviceRule": {
+                "end": "</dd>",
+                "format": "html",
+                "interval": 180,
+                "lineKeys": {
+                    "Railway:SendaiSubway.SendaiNamboku": "南北線",
+                    "Railway:SendaiSubway.SendaiTozai": "東西線"
+                },
+                "start": "{line}</dt>"
+            },
+            "website": "https://www.kotsu.city.sendai.jp/"
+        },
+        {
+            "brandColorHex": "#BFBFFF",
+            "id": "Operator:FukushimaKotsu",
+            "name": {
+                "en": "Fukushima Transportation",
+                "ja": "福島交通",
+                "ko": "후쿠시마교통",
+                "zh-Hans": "福岛交通",
+                "zh-Hant": "福島交通"
+            },
+            "order": 61,
+            "searchTerms": ["フクシマコウツウ", "FukushimaKotsu"],
+            "serviceRule": {
+                "end": "</p>",
+                "format": "html",
+                "interval": 180,
+                "start": "<p class=\"statusTitle\">",
+                "url": "https://ii-den.jp/"
+            },
+            "website": "https://www.fukushima-koutu.co.jp/"
+        },
+        {
+            "brandColorHex": "#265613",
+            "id": "Operator:Aizu",
+            "name": {
+                "en": "Aizu Railway",
+                "ja": "会津鉄道",
+                "ko": "아이즈철도",
+                "zh-Hans": "会津铁道",
+                "zh-Hant": "會津鐵道"
+            },
+            "order": 62,
+            "searchTerms": ["アイヅテツドウ", "Aizu"],
+            "serviceRule": {
+                "end": "</p>",
+                "format": "html",
+                "interval": 180,
+                "start": "運行状況</span>",
+                "url": "https://aizutetsudo.jp/"
+            },
+            "website": "https://www.aizutetsudo.jp/"
+        },
+        {
+            "brandColorHex": "#2A5CAA",
+            "id": "Operator:SendaiAirport",
+            "name": {
+                "en": "Sendai Airport Transit",
+                "ja": "仙台空港鉄道",
+                "ko": "센다이공항철도",
+                "zh-Hans": "仙台机场铁道",
+                "zh-Hant": "仙台機場鐵道"
+            },
+            "order": 63,
+            "searchTerms": ["センダイクウコウテツドウ", "SendaiAirport"],
+            "serviceRule": {
+                "end": "</tr>",
+                "fieldEnd": "</td>",
+                "fieldStart": "</a></td><td>",
+                "format": "html",
+                "interval": 300,
+                "lineKeys": {
+                    "Railway:SendaiAirport.SendaiAirport": "542"
+                },
+                "sourceName": "Yahoo!乗換案内",
+                "start": "<tr><td><a href=\"/diainfo/{line}/0\">",
+                "statuses": {
+                    "一部運休": "partial",
+                    "列車遅延": "delayed",
+                    "平常運転": "normal",
+                    "運転変更": "disrupted",
+                    "運転状況": "disrupted",
+                    "運転見合わせ": "suspended"
+                },
+                "url": "https://transit.yahoo.co.jp/diainfo/area/3"
+            },
+            "website": "https://www.senat.co.jp/"
         }
     ]
 }
