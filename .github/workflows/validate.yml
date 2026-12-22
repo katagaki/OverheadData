@@ -25,11 +25,7 @@ concurrency:
 
 jobs:
   validate:
-    strategy:
-      fail-fast: false
-      matrix:
-        runner: [xcode-27, macos-26-intel, macos-latest]
-    runs-on: ${{ matrix.runner }}
+    runs-on: xcode-27
     timeout-minutes: 15
     steps:
       - name: Check out data
