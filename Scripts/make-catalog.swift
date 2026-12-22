@@ -1,9 +1,10 @@
 #!/bin/sh
 //usr/bin/true; SRC="$(cd "$(dirname "$0")/.." && pwd)"
-//usr/bin/true; WORK="${TMPDIR:-/tmp}/overhead-make-catalog"; mkdir -p "$WORK"
-//usr/bin/true; cp "$0" "$WORK/main.swift"
-//usr/bin/true; swiftc -O -o "$WORK/make-catalog" "$SRC/Scripts/JSONFormat.swift" "$WORK/main.swift" || exit 1
-//usr/bin/true; exec "$WORK/make-catalog" "${1:-$SRC}"
+//usr/bin/true; WORK="${OVERHEAD_CACHE_DIR:-${TMPDIR:-/tmp}/overhead-scripts}/make-catalog"; mkdir -p "$WORK"
+//usr/bin/true; KEY="$( (swiftc --version 2>&1; shasum -a 256 "$SRC/Scripts/JSONFormat.swift" "$0" | awk '{print $1}') | shasum -a 256 | awk '{print $1}' )"
+//usr/bin/true; BIN="$WORK/make-catalog-$KEY"
+//usr/bin/true; if [ ! -x "$BIN" ]; then BUILD="$WORK/build.$$"; mkdir -p "$BUILD"; cp "$0" "$BUILD/main.swift"; swiftc -O -o "$BUILD/bin" "$SRC/Scripts/JSONFormat.swift" "$BUILD/main.swift" || { rm -rf "$BUILD"; exit 1; }; rm -f "$WORK"/make-catalog-*; mv "$BUILD/bin" "$BIN"; rm -rf "$BUILD"; fi
+//usr/bin/true; exec "$BIN" "${1:-$SRC}"
 import Foundation
 import CryptoKit
 
@@ -89,71 +90,100 @@ let operators = section("Operators.json", "operators")
 
 // MARK: - Lines
 
-var lines: [JSONFormat.Value] = []
-var stations: [JSONFormat.Value] = []
+func digest(_ data: Data) -> String {
+    SHA256.hash(data: data).map { String(format: "%02x", $0) }.joined()
+}
 
 let folders = ((try? fm.contentsOfDirectory(atPath: path("Lines"))) ?? [])
     .filter { !$0.hasPrefix(".") }
     .sorted()
 
-for folder in folders {
-    let linePath = path("Lines", folder, "Line.json")
-    let badgePath = path("Lines", folder, "Badge.json")
-    let lineRaw = read(linePath)
-    let badgeRaw = read(badgePath)
+enum FolderResult {
+    case ok(line: JSONFormat.Value, stations: [JSONFormat.Value])
+    case error(String)
+}
 
-    guard let parsed = try? JSONFormat.read(lineRaw) else { die("\(folder): unreadable Line.json") }
-    let entries = parsed.items
-    guard entries.count == 1 else {
-        die("\(folder): expected one line per folder, found \(entries.count)")
+var results = [FolderResult?](repeating: nil, count: folders.count)
+results.withUnsafeMutableBufferPointer { buf in
+    DispatchQueue.concurrentPerform(iterations: folders.count) { i in
+        let folder = folders[i]
+        let linePath = path("Lines", folder, "Line.json")
+        let badgePath = path("Lines", folder, "Badge.json")
+        guard let lineRaw = try? Data(contentsOf: URL(fileURLWithPath: linePath)) else {
+            buf[i] = .error("missing \(linePath)"); return
+        }
+        guard let badgeRaw = try? Data(contentsOf: URL(fileURLWithPath: badgePath)) else {
+            buf[i] = .error("missing \(badgePath)"); return
+        }
+        guard let parsed = try? JSONFormat.read(lineRaw) else {
+            buf[i] = .error("\(folder): unreadable Line.json"); return
+        }
+        let entries = parsed.items
+        guard entries.count == 1 else {
+            buf[i] = .error("\(folder): expected one line per folder, found \(entries.count)"); return
+        }
+        let line = entries[0]
+        guard let id = line["id"]?.text else {
+            buf[i] = .error("\(folder): missing line id"); return
+        }
+        guard let badgeParsed = try? JSONFormat.read(badgeRaw) else {
+            buf[i] = .error("unreadable \(badgePath)"); return
+        }
+        let badge = badgeParsed["lines"]?[id]
+
+        let lineStations = line["stations"]?.items ?? []
+        var folderStations: [JSONFormat.Value] = []
+        folderStations.reserveCapacity(lineStations.count)
+        for (index, station) in lineStations.enumerated() {
+            folderStations.append(obj([
+                ("id", station["id"] ?? .string("")),
+                ("lineId", .string(id)),
+                ("index", .int(index)),
+                ("name", station["name"] ?? .object([])),
+                ("code", station["stationCode"] ?? .string("")),
+                ("lat", station["latitude"] ?? .null),
+                ("lon", station["longitude"] ?? .null),
+            ]))
+        }
+
+        let connects = Set((line["throughServices"]?.items ?? []).compactMap { service -> String? in
+            let value = service["connectingLineId"]?.text ?? ""
+            return value.isEmpty ? nil : value
+        }).sorted()
+
+        var entry: [(String, JSONFormat.Value)] = [
+            ("id", .string(id)),
+            ("folder", .string(folder)),
+            ("name", line["name"] ?? .object([])),
+            ("operatorId", line["operatorId"] ?? .string("")),
+            ("colorHex", line["colorHex"] ?? .string("")),
+            ("isLoop", .bool(line["isLoop"]?.flag ?? false)),
+            ("symbol", badge?["symbol"] ?? .string("")),
+            ("badgeStyle", badge?["style"] ?? .string("jr")),
+            ("stationCount", .int(lineStations.count)),
+            ("bytes", .int(lineRaw.count + badgeRaw.count)),
+            ("sha256", .string(digest(lineRaw))),
+            ("badgeSha256", .string(digest(badgeRaw))),
+            ("connects", .array(connects.map { .string($0) })),
+        ]
+        if let segment = line["segment"]?.text, !segment.isEmpty {
+            entry.append(("segment", .string(segment)))
+        }
+        buf[i] = .ok(line: obj(entry), stations: folderStations)
     }
-    let line = entries[0]
-    let id = line["id"]!.text
+}
 
-    let badges = json(badgePath)["lines"]
-    let badge = badges?[id]
-
-    let lineStations = line["stations"]?.items ?? []
-    for (index, station) in lineStations.enumerated() {
-        stations.append(obj([
-            ("id", station["id"] ?? .string("")),
-            ("lineId", .string(id)),
-            ("index", .int(index)),
-            ("name", station["name"] ?? .object([])),
-            ("code", station["stationCode"] ?? .string("")),
-            ("lat", station["latitude"] ?? .null),
-            ("lon", station["longitude"] ?? .null),
-        ]))
+var lines: [JSONFormat.Value] = []
+var stations: [JSONFormat.Value] = []
+lines.reserveCapacity(folders.count)
+for result in results {
+    switch result! {
+    case .ok(let line, let folderStations):
+        lines.append(line)
+        stations.append(contentsOf: folderStations)
+    case .error(let message):
+        die(message)
     }
-
-    let connects = Set((line["throughServices"]?.items ?? []).compactMap { service -> String? in
-        let value = service["connectingLineId"]?.text ?? ""
-        return value.isEmpty ? nil : value
-    }).sorted()
-
-    func digest(_ data: Data) -> String {
-        SHA256.hash(data: data).map { String(format: "%02x", $0) }.joined()
-    }
-
-    var entry: [(String, JSONFormat.Value)] = [
-        ("id", .string(id)),
-        ("folder", .string(folder)),
-        ("name", line["name"] ?? .object([])),
-        ("operatorId", line["operatorId"] ?? .string("")),
-        ("colorHex", line["colorHex"] ?? .string("")),
-        ("isLoop", .bool(line["isLoop"]?.flag ?? false)),
-        ("symbol", badge?["symbol"] ?? .string("")),
-        ("badgeStyle", badge?["style"] ?? .string("jr")),
-        ("stationCount", .int(lineStations.count)),
-        ("bytes", .int(lineRaw.count + badgeRaw.count)),
-        ("sha256", .string(digest(lineRaw))),
-        ("badgeSha256", .string(digest(badgeRaw))),
-        ("connects", .array(connects.map { .string($0) })),
-    ]
-    if let segment = line["segment"]?.text, !segment.isEmpty {
-        entry.append(("segment", .string(segment)))
-    }
-    lines.append(obj(entry))
 }
 
 // MARK: - Checks

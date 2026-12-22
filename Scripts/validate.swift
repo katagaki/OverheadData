@@ -2,10 +2,12 @@
 //usr/bin/true; SRC="$(cd "$(dirname "$0")/.." && pwd)"
 //usr/bin/true; APP="${OVERHEAD_REPO:-$SRC/../Overhead}"
 //usr/bin/true; if [ ! -d "$APP/Backbone" ]; then echo "Set OVERHEAD_REPO to the Overhead checkout"; exit 1; fi
-//usr/bin/true; WORK="${TMPDIR:-/tmp}/overhead-validate"; mkdir -p "$WORK"
-//usr/bin/true; cp "$0" "$WORK/main.swift"
-//usr/bin/true; swiftc -O -o "$WORK/validate" $(find "$APP/Backbone" -name "*.swift") "$WORK/main.swift" || exit 1
-//usr/bin/true; exec "$WORK/validate" "${1:-$SRC}"
+//usr/bin/true; WORK="${OVERHEAD_CACHE_DIR:-${TMPDIR:-/tmp}/overhead-scripts}/validate"; mkdir -p "$WORK"
+//usr/bin/true; FILES="$(find "$APP/Backbone" -name "*.swift" | LC_ALL=C sort)"
+//usr/bin/true; KEY="$( (swiftc --version 2>&1; shasum -a 256 "$0" $FILES | awk '{print $1}') | shasum -a 256 | awk '{print $1}' )"
+//usr/bin/true; BIN="$WORK/validate-$KEY"
+//usr/bin/true; if [ ! -x "$BIN" ]; then BUILD="$WORK/build.$$"; mkdir -p "$BUILD"; cp "$0" "$BUILD/main.swift"; swiftc -Onone -j "$(sysctl -n hw.ncpu 2>/dev/null || echo 4)" -o "$BUILD/bin" $FILES "$BUILD/main.swift" || { rm -rf "$BUILD"; exit 1; }; rm -f "$WORK"/validate-*; mv "$BUILD/bin" "$BIN"; rm -rf "$BUILD"; fi
+//usr/bin/true; exec "$BIN" "${1:-$SRC}"
 import Foundation
 
 // Decodes every line against Backbone's real models, so a data change that the
