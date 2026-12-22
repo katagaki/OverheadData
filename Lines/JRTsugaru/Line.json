@@ -3,8 +3,8 @@
         "colorHex": "#00B2E5",
         "delayInfo": {
             "checkMethod": {
-                "en": "Check the JR East Train Operation Information page or the JR East app. Between 04:00 and 02:00 the next day, delays or suspensions of 30 minutes or more are posted.",
-                "ja": "JR東日本「列車運行情報」ページまたはJR東日本アプリで確認できます。4時〜翌2時の間に30分以上の遅れ・運休が発生または見込まれる場合に掲載されます。"
+                "en": "Check the JR East Train Operation Information page or the JR East app. Between 04:00 and 02:00 the next day, delays or suspensions of 30 minutes or more are posted. Kanita–Minmaya is suspended because of track damage; replacement buses run and rail tickets are accepted on the Wantaku shared taxi.",
+                "ja": "JR東日本「列車運行情報」ページまたはJR東日本アプリで確認できます。4時〜翌2時の間に30分以上の遅れ・運休が発生または見込まれる場合に掲載されます。蟹田〜三厩は線路設備の被害のため終日運転を見合わせており、代行バスの運行と乗合タクシー「わんタク」への振替輸送を行っています。"
             },
             "statusPageURL": {
                 "en": "https://traininfo.jreast.co.jp/train_info/e/tohoku.aspx",
@@ -448,7 +448,14 @@
                 "startIndex": 10,
                 "startsHere": true,
                 "stops": [854, 858, 861, 864, 871, 874, 876, 879, 882, 886, 894],
-                "terminates": true,
+                "terminates": false,
+                "throughDest": {
+                    "en": "Tsugaru-Shinjo",
+                    "ja": "津軽新城",
+                    "ko": "쓰가루신조",
+                    "zh-Hans": "津轻新城",
+                    "zh-Hant": "津輕新城"
+                },
                 "type": "Local"
             },
             {
@@ -610,7 +617,14 @@
                 "startIndex": 10,
                 "startsHere": true,
                 "stops": [854, 858, 861, 864, 871, 874, 876, 879, 882, 886, 894],
-                "terminates": true,
+                "terminates": false,
+                "throughDest": {
+                    "en": "Tsugaru-Shinjo",
+                    "ja": "津軽新城",
+                    "ko": "쓰가루신조",
+                    "zh-Hans": "津轻新城",
+                    "zh-Hant": "津輕新城"
+                },
                 "type": "Local"
             },
             {
