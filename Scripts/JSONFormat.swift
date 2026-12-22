@@ -29,78 +29,138 @@ enum JSONFormat {
     // MARK: - Writing
 
     static func pretty(_ value: Value, indent: Int = 4) -> String {
-        write(value, indent: indent, level: 0)
+        var out = ""
+        out.reserveCapacity(4096)
+        var pads = [""]
+        writePretty(value, indent: indent, level: 0, pads: &pads, into: &out)
+        return out
     }
 
     /// One line, no spaces — how catalog.json is published.
     static func compact(_ value: Value) -> String {
-        switch value {
-        case .object(let pairs):
-            return "{" + pairs.map { "\(quote($0.0)):\(compact($0.1))" }.joined(separator: ",") + "}"
-        case .array(let items):
-            return "[" + items.map(compact).joined(separator: ",") + "]"
-        default:
-            return scalar(value)
-        }
+        var out = ""
+        out.reserveCapacity(4096)
+        writeCompact(value, into: &out)
+        return out
     }
 
-    private static func write(_ value: Value, indent: Int, level: Int) -> String {
-        let pad = String(repeating: " ", count: indent * level)
-        let inner = String(repeating: " ", count: indent * (level + 1))
+    private static func padString(_ level: Int, indent: Int, pads: inout [String]) -> String {
+        while pads.count <= level {
+            pads.append(String(repeating: " ", count: indent * pads.count))
+        }
+        return pads[level]
+    }
+
+    private static func writeCompact(_ value: Value, into out: inout String) {
         switch value {
         case .object(let pairs):
-            if pairs.isEmpty { return "{}" }
-            let body = pairs
-                .map { "\(inner)\(quote($0.0)): \(write($0.1, indent: indent, level: level + 1))" }
-                .joined(separator: ",\n")
-            return "{\n" + body + "\n" + pad + "}"
-        case .array(let items):
-            if items.isEmpty { return "[]" }
-            if items.allSatisfy(\.isScalar) {
-                return "[" + items.map(scalar).joined(separator: ", ") + "]"
+            out.append("{")
+            var first = true
+            for (k, v) in pairs {
+                if !first { out.append(",") }
+                first = false
+                appendQuoted(k, into: &out)
+                out.append(":")
+                writeCompact(v, into: &out)
             }
-            let body = items
-                .map { inner + write($0, indent: indent, level: level + 1) }
-                .joined(separator: ",\n")
-            return "[\n" + body + "\n" + pad + "]"
+            out.append("}")
+        case .array(let items):
+            out.append("[")
+            var first = true
+            for item in items {
+                if !first { out.append(",") }
+                first = false
+                writeCompact(item, into: &out)
+            }
+            out.append("]")
         default:
-            return scalar(value)
+            appendScalar(value, into: &out)
         }
     }
 
-    private static func scalar(_ value: Value) -> String {
+    private static func writePretty(_ value: Value, indent: Int, level: Int, pads: inout [String], into out: inout String) {
         switch value {
-        case .string(let s): return quote(s)
-        case .int(let i): return String(i)
+        case .object(let pairs):
+            if pairs.isEmpty { out.append("{}"); return }
+            let inner = padString(level + 1, indent: indent, pads: &pads)
+            out.append("{\n")
+            for (i, pair) in pairs.enumerated() {
+                if i > 0 { out.append(",\n") }
+                out.append(inner)
+                appendQuoted(pair.0, into: &out)
+                out.append(": ")
+                writePretty(pair.1, indent: indent, level: level + 1, pads: &pads, into: &out)
+            }
+            out.append("\n")
+            out.append(padString(level, indent: indent, pads: &pads))
+            out.append("}")
+        case .array(let items):
+            if items.isEmpty { out.append("[]"); return }
+            if items.allSatisfy(\.isScalar) {
+                out.append("[")
+                for (i, item) in items.enumerated() {
+                    if i > 0 { out.append(", ") }
+                    appendScalar(item, into: &out)
+                }
+                out.append("]")
+                return
+            }
+            let inner = padString(level + 1, indent: indent, pads: &pads)
+            out.append("[\n")
+            for (i, item) in items.enumerated() {
+                if i > 0 { out.append(",\n") }
+                out.append(inner)
+                writePretty(item, indent: indent, level: level + 1, pads: &pads, into: &out)
+            }
+            out.append("\n")
+            out.append(padString(level, indent: indent, pads: &pads))
+            out.append("]")
+        default:
+            appendScalar(value, into: &out)
+        }
+    }
+
+    private static func appendScalar(_ value: Value, into out: inout String) {
+        switch value {
+        case .string(let s): appendQuoted(s, into: &out)
+        case .int(let i): out.append(String(i))
         case .double(let d):
             // Whole doubles are written without the ".0" the data never had.
-            if d == d.rounded(), abs(d) < 1e15 { return String(Int(d)) }
-            return String(d)
-        case .bool(let b): return b ? "true" : "false"
-        case .null: return "null"
-        case .object, .array: return ""
+            if d == d.rounded(), abs(d) < 1e15 {
+                out.append(String(Int(d)))
+            } else {
+                out.append(String(d))
+            }
+        case .bool(let b): out.append(b ? "true" : "false")
+        case .null: out.append("null")
+        case .object, .array: break
         }
     }
 
     /// Non-ASCII stays as itself, the way the data files are written.
-    private static func quote(_ s: String) -> String {
-        var out = "\""
+    private static func appendQuoted(_ s: String, into out: inout String) {
+        out.append("\"")
+        if !s.utf8.contains(where: { $0 < 0x20 || $0 == 0x22 || $0 == 0x5C }) {
+            out.append(s)
+            out.append("\"")
+            return
+        }
         for c in s.unicodeScalars {
             switch c {
-            case "\"": out += "\\\""
-            case "\\": out += "\\\\"
-            case "\n": out += "\\n"
-            case "\r": out += "\\r"
-            case "\t": out += "\\t"
+            case "\"": out.append("\\\"")
+            case "\\": out.append("\\\\")
+            case "\n": out.append("\\n")
+            case "\r": out.append("\\r")
+            case "\t": out.append("\\t")
             default:
                 if c.value < 0x20 {
-                    out += String(format: "\\u%04x", c.value)
+                    out.append(String(format: "\\u%04x", c.value))
                 } else {
                     out.unicodeScalars.append(c)
                 }
             }
         }
-        return out + "\""
+        out.append("\"")
     }
 
     // MARK: - Reading

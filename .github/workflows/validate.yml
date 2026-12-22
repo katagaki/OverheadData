@@ -2,19 +2,34 @@ name: Validate
 
 on:
   push:
+    branches: [main]
+    paths-ignore:
+      - '**/*.md'
+      - '.gitignore'
+      - 'Scripts/Tohoku/**'
   pull_request:
+    branches: [main]
+    paths-ignore:
+      - '**/*.md'
+      - '.gitignore'
+      - 'Scripts/Tohoku/**'
   workflow_dispatch:
     inputs:
       overheadRef:
         description: Branch of katagaki/Overhead to validate against
         required: false
 
+concurrency:
+  group: validate-${{ github.event.pull_request.number || github.ref }}-${{ inputs.overheadRef || 'default' }}
+  cancel-in-progress: true
+
 jobs:
   validate:
-    runs-on: macos-latest
+    runs-on: xcode-27
+    timeout-minutes: 15
     steps:
       - name: Check out data
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
         with:
           path: OverheadData
 
@@ -22,11 +37,26 @@ jobs:
       # a ref that already has them. Override with the OVERHEAD_REF repo
       # variable while the data format is ahead of the app's main branch.
       - name: Check out app (for the data models)
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
         with:
           repository: katagaki/Overhead
           ref: ${{ inputs.overheadRef || vars.OVERHEAD_REF || 'main' }}
           path: Overhead
+          sparse-checkout: Backbone
+
+      - name: Identify Swift toolchain
+        id: swift
+        run: |
+          echo "key=$(swiftc --version 2>&1 | shasum -a 256 | awk '{print $1}')" >> "$GITHUB_OUTPUT"
+          echo "OVERHEAD_CACHE_DIR=$RUNNER_TEMP/overhead-scripts" >> "$GITHUB_ENV"
+
+      - name: Cache compiled scripts
+        uses: actions/cache@v6
+        with:
+          path: ${{ env.OVERHEAD_CACHE_DIR }}
+          key: scripts-${{ runner.os }}-${{ runner.arch }}-${{ steps.swift.outputs.key }}-${{ hashFiles('Overhead/Backbone/**/*.swift', 'OverheadData/Scripts/*.swift') }}
+          restore-keys: |
+            scripts-${{ runner.os }}-${{ runner.arch }}-${{ steps.swift.outputs.key }}-
 
       - name: Data is formatted
         working-directory: OverheadData
