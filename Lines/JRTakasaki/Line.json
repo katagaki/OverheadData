@@ -155,7 +155,6 @@
         "operatorId": "Operator:JR-East",
         "runCarCounts": {
             "SaturdayHoliday|A|Station:JR-East.Takasaki.Kagohara|05:35": [10],
-            "SaturdayHoliday|A|Station:JR-East.Takasaki.Oku|23:51": [15],
             "SaturdayHoliday|A|Station:JR-East.Takasaki.Omiya|07:30": [15, 15, 15, 15, 15, 15, 15, 15, 15, 15, 15, 10, 10, 10, 10, 10, 10, 10],
             "SaturdayHoliday|A|Station:JR-East.Takasaki.Omiya|08:09": [15],
             "SaturdayHoliday|A|Station:JR-East.Takasaki.Omiya|08:58": [15],
@@ -257,6 +256,7 @@
             "SaturdayHoliday|A|Station:JR-East.Takasaki.Ueno|20:18": [10],
             "SaturdayHoliday|A|Station:JR-East.Takasaki.Ueno|21:01": [10],
             "SaturdayHoliday|A|Station:JR-East.Takasaki.Ueno|23:07": [15],
+            "SaturdayHoliday|A|Station:JR-East.Takasaki.Ueno|23:46": [15],
             "SaturdayHoliday|D|Station:JR-East.Takasaki.Fukaya|07:07": [15],
             "SaturdayHoliday|D|Station:JR-East.Takasaki.Kagohara|05:06": [15],
             "SaturdayHoliday|D|Station:JR-East.Takasaki.Kagohara|05:23": [15],
@@ -363,7 +363,6 @@
             "SaturdayHoliday|D|Station:JR-East.Takasaki.Takasaki|22:33": [10],
             "SaturdayHoliday|D|Station:JR-East.Takasaki.Takasaki|23:06": [10],
             "Weekday|A|Station:JR-East.Takasaki.Kagohara|05:35": [10],
-            "Weekday|A|Station:JR-East.Takasaki.Oku|21:08": [10],
             "Weekday|A|Station:JR-East.Takasaki.Omiya|07:30": [15, 15, 15, 15, 15, 15, 15, 15, 15, 15, 15, 10, 10, 10, 10, 10, 10, 10],
             "Weekday|A|Station:JR-East.Takasaki.Omiya|08:11": [15],
             "Weekday|A|Station:JR-East.Takasaki.Omiya|08:42": [15, 15, 15, 15, 15, 15, 15, 15, 15, 15, 15, 10, 10, 10, 10, 10, 10, 10],
@@ -469,6 +468,7 @@
             "Weekday|A|Station:JR-East.Takasaki.Ueno|19:41": [15, 15, 15, 15, 15, 15, 15, 15, 15, 15, 15, 15, 15, 15, 15, 15, 10, 10, 10, 10, 10, 10, 10],
             "Weekday|A|Station:JR-East.Takasaki.Ueno|20:14": [15],
             "Weekday|A|Station:JR-East.Takasaki.Ueno|20:33": [10],
+            "Weekday|A|Station:JR-East.Takasaki.Ueno|21:03": [10],
             "Weekday|A|Station:JR-East.Takasaki.Ueno|23:07": [15],
             "Weekday|A|Station:JR-East.Takasaki.Ueno|23:46": [15],
             "Weekday|D|Station:JR-East.Takasaki.Fukaya|06:33": [15],
@@ -1131,7 +1131,7 @@
                 "calendar": "Weekday",
                 "startIndex": 0,
                 "startsHere": false,
-                "stops": [546, 552, 561, 566, 574, 578, 580, 586, 590, 592, 595, 599, 603, 607, 611, 614, 619, 625],
+                "stops": [546, 555, 561, 566, 574, 578, 581, 586, 590, 592, 595, 599, 603, 607, 611, 614, 619, 625],
                 "terminates": true,
                 "type": "Local"
             },
@@ -1525,9 +1525,9 @@
             {
                 "ascending": true,
                 "calendar": "Weekday",
-                "startIndex": 2,
-                "startsHere": false,
-                "stops": [1268, 1273, 1282, 1286, 1290, 1295, 1299, 1301, 1304, 1308, 1312, 1316, 1320, 1323, 1328, 1334],
+                "startIndex": 1,
+                "startsHere": true,
+                "stops": [1263, 1268, 1273, 1282, 1286, 1290, 1295, 1299, 1301, 1304, 1308, 1312, 1316, 1320, 1323, 1328, 1334],
                 "terminates": true,
                 "type": "Local"
             },
@@ -2185,7 +2185,7 @@
                 "calendar": "Weekday",
                 "startIndex": 24,
                 "startsHere": true,
-                "stops": [773, 777, 783, 787, 791, 796, 800, 808, 815, 819, 823, 826, 830, 834, 838, 841, 844, 848, 852, 856, 860, 869, 873, 881, 886],
+                "stops": [773, 777, 783, 787, 791, 796, 800, 808, 815, 819, 823, 826, 830, 834, 838, 841, 844, 848, 853, 856, 860, 869, 873, 881, 886],
                 "terminates": false,
                 "throughDest": {
                     "en": "Odawara",
@@ -3706,7 +3706,7 @@
                 "calendar": "SaturdayHoliday",
                 "startIndex": 0,
                 "startsHere": false,
-                "stops": [438, 444, 450, 455, 463, 467, 470, 477, 481, 484, 486, 491, 494, 499, 502, 505, 510, 525, 529, 533, 538, 542, 547, 552, 557],
+                "stops": [438, 444, 450, 455, 463, 467, 472, 477, 481, 484, 486, 491, 494, 499, 502, 505, 510, 525, 529, 533, 538, 542, 547, 552, 557],
                 "terminates": true,
                 "type": "Local"
             },
@@ -3812,7 +3812,7 @@
                 "calendar": "SaturdayHoliday",
                 "startIndex": 0,
                 "startsHere": false,
-                "stops": [659, 664, 672, 678, 687, 691, 694, 701, 706, 710, 714, 719, 724, 729, 732, 735, 740, 746],
+                "stops": [659, 666, 672, 678, 687, 691, 696, 701, 706, 710, 714, 719, 724, 729, 732, 735, 740, 746],
                 "terminates": true,
                 "type": "Local"
             },
@@ -4238,9 +4238,9 @@
             {
                 "ascending": true,
                 "calendar": "SaturdayHoliday",
-                "startIndex": 2,
-                "startsHere": false,
-                "stops": [1431, 1436, 1445, 1449, 1452, 1459, 1463, 1466, 1469, 1473, 1477, 1481, 1485, 1488, 1493, 1499],
+                "startIndex": 1,
+                "startsHere": true,
+                "stops": [1426, 1431, 1436, 1445, 1449, 1454, 1459, 1463, 1466, 1469, 1473, 1477, 1481, 1485, 1488, 1493, 1499],
                 "terminates": true,
                 "type": "Local"
             },
@@ -4884,7 +4884,7 @@
                 "calendar": "SaturdayHoliday",
                 "startIndex": 17,
                 "startsHere": true,
-                "stops": [959, 965, 969, 973, 976, 980, 984, 988, 991, 993, 997, 1001, 1005, 1009, 1018, 1023, 1031, 1036],
+                "stops": [959, 965, 969, 973, 976, 980, 984, 988, 991, 993, 997, 1002, 1005, 1009, 1018, 1023, 1031, 1036],
                 "terminates": false,
                 "throughDest": {
                     "en": "Atami",
