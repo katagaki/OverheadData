@@ -3,8 +3,8 @@
         "colorHex": "#3CB371",
         "delayInfo": {
             "checkMethod": {
-                "en": "Check the JR East Train Operation Information page or the JR East app. Between 04:00 and 02:00 the next day, delays or suspensions of 30 minutes or more are posted.",
-                "ja": "JR東日本「列車運行情報」ページまたはJR東日本アプリで確認できます。4時〜翌2時の間に30分以上の遅れ・運休が発生または見込まれる場合に掲載されます。"
+                "en": "Check the JR East Train Operation Information page or the JR East app. Between 04:00 and 02:00 the next day, delays or suspensions of 30 minutes or more are posted. Because of rockfall on the Kamaishi Line, trains running through to and from that line are cancelled until further notice if they arrive at or leave Morioka between about 08:30 and 14:10 or between about 18:30 and 20:00 (no replacement service).",
+                "ja": "JR東日本「列車運行情報」ページまたはJR東日本アプリで確認できます。4時〜翌2時の間に30分以上の遅れ・運休が発生または見込まれる場合に掲載されます。釜石線内での落石の影響で、釜石線と直通する列車のうち盛岡駅発着時刻が8時30分頃〜14時10分頃と18時30分頃〜20時頃の列車は、当面の間運休です（代行輸送なし）。"
             },
             "statusPageURL": {
                 "en": "https://traininfo.jreast.co.jp/train_info/e/tohoku.aspx",
@@ -674,7 +674,7 @@
                     "ja": "岩沼",
                     "ko": "이와누마",
                     "zh-Hans": "岩沼",
-                    "zh-Hant": "巖沼"
+                    "zh-Hant": "岩沼"
                 },
                 "stationCode": ""
             },
@@ -778,7 +778,7 @@
                     "ja": "岩切",
                     "ko": "이와키리",
                     "zh-Hans": "岩切",
-                    "zh-Hant": "巖切"
+                    "zh-Hant": "岩切"
                 },
                 "stationCode": ""
             },
@@ -1155,7 +1155,7 @@
                     "ja": "花巻",
                     "ko": "하나마키",
                     "zh-Hans": "花卷",
-                    "zh-Hant": "花捲"
+                    "zh-Hant": "花卷"
                 },
                 "stationCode": ""
             },
@@ -1168,7 +1168,7 @@
                     "ja": "花巻空港",
                     "ko": "하나마키쿠코",
                     "zh-Hans": "花卷机场",
-                    "zh-Hant": "花捲機場"
+                    "zh-Hant": "花卷機場"
                 },
                 "stationCode": ""
             },
@@ -1246,7 +1246,7 @@
                     "ja": "岩手飯岡",
                     "ko": "이와테이오카",
                     "zh-Hans": "岩手饭冈",
-                    "zh-Hant": "巖手飯岡"
+                    "zh-Hant": "岩手飯岡"
                 },
                 "stationCode": ""
             },
@@ -1642,6 +1642,15 @@
             {
                 "ascending": true,
                 "calendar": "SaturdayHoliday",
+                "startIndex": 71,
+                "startsHere": true,
+                "stops": [424, 429, 436, 441, 446, 451, 454, 459, 463, 468, 472, 477],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "SaturdayHoliday",
                 "startIndex": 30,
                 "startsHere": true,
                 "stops": [425, 429, 433, 438, 442, 446, 453, 457, 461, 465, 469, 471, 477],
@@ -1753,6 +1762,15 @@
                 "startIndex": 53,
                 "startsHere": true,
                 "stops": [460, 465, 471, 475, 479, 486, 490, 494, 498, 501, 507],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 63,
+                "startsHere": true,
+                "stops": [470, 474, 478, 484, 489, 493, 499, 503, 509, 513, 520, 525, 529, 534, 537, 541, 545, 550, 554, 558],
                 "terminates": true,
                 "type": "Local"
             },
@@ -2365,6 +2383,15 @@
                 "stops": [801, 806, 810, 815, 820, 824],
                 "terminates": true,
                 "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 73,
+                "startsHere": false,
+                "stops": [805, 811, 816, 822, 824, 828, 832, 837, 841, 845],
+                "terminates": true,
+                "type": "Rapid"
             },
             {
                 "ascending": true,
@@ -4147,6 +4174,15 @@
                 "startIndex": 42,
                 "startsHere": true,
                 "stops": [620, 625, 627, 630, 634, 637, 641, 647, 651, 655, 659, 663, 668],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": false,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 82,
+                "startsHere": true,
+                "stops": [620, 623, 627, 632, 636, 639, 642, 647, 652, 657, 663, 668],
                 "terminates": true,
                 "type": "Local"
             },
@@ -6816,6 +6852,15 @@
                 "stops": [801, 806, 810, 815, 820, 824],
                 "terminates": true,
                 "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 73,
+                "startsHere": false,
+                "stops": [805, 811, 816, 822, 824, 828, 832, 837, 841, 845],
+                "terminates": true,
+                "type": "Rapid"
             },
             {
                 "ascending": true,

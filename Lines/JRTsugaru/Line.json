@@ -3,8 +3,8 @@
         "colorHex": "#00B2E5",
         "delayInfo": {
             "checkMethod": {
-                "en": "Check the JR East Train Operation Information page or the JR East app. Between 04:00 and 02:00 the next day, delays or suspensions of 30 minutes or more are posted. Kanita–Minmaya is suspended because of track damage; replacement buses run and rail tickets are accepted on the Wantaku shared taxi.",
-                "ja": "JR東日本「列車運行情報」ページまたはJR東日本アプリで確認できます。4時〜翌2時の間に30分以上の遅れ・運休が発生または見込まれる場合に掲載されます。蟹田〜三厩は線路設備の被害のため終日運転を見合わせており、代行バスの運行と乗合タクシー「わんタク」への振替輸送を行っています。"
+                "en": "Check the JR East Train Operation Information page or the JR East app. Between 04:00 and 02:00 the next day, delays or suspensions of 30 minutes or more are posted. Kanita–Minmaya is suspended because of track damage; replacement buses run and rail tickets are accepted on the Wantaku shared taxi. Kanita–Minmaya is due to close on 1 April 2027.",
+                "ja": "JR東日本「列車運行情報」ページまたはJR東日本アプリで確認できます。4時〜翌2時の間に30分以上の遅れ・運休が発生または見込まれる場合に掲載されます。蟹田〜三厩は線路設備の被害のため終日運転を見合わせており、代行バスの運行と乗合タクシー「わんタク」への振替輸送を行っています。蟹田〜三厩は2027年4月1日に廃止予定です。"
             },
             "statusPageURL": {
                 "en": "https://traininfo.jreast.co.jp/train_info/e/tohoku.aspx",
@@ -314,7 +314,27 @@
             }
         ],
         "stopPatterns": [],
-        "throughServices": [],
+        "throughServices": [
+            {
+                "connectingLineId": "Railway:JR-East.Ou",
+                "end": "descending",
+                "junctionStationId": "Station:JR-East.Tsugaru.Aomori",
+                "lineName": {
+                    "en": "JR Ou Main Line (Shinjo–Aomori)",
+                    "ja": "奥羽本線（新庄～青森）",
+                    "ko": "오우 본선 (신조–아오모리)",
+                    "zh-Hans": "奥羽本线（新庄～青森）",
+                    "zh-Hant": "奧羽本線（新莊～青森）"
+                },
+                "toward": {
+                    "en": "For Tsugaru-Shinjo",
+                    "ja": "津軽新城方面",
+                    "ko": "쓰가루신조 방면",
+                    "zh-Hans": "津轻新城方向",
+                    "zh-Hant": "津輕新城方向"
+                }
+            }
+        ],
         "timetableRuns": [
             {
                 "ascending": true,
