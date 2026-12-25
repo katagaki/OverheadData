@@ -1863,6 +1863,196 @@
                 "url": "https://transit.yahoo.co.jp/diainfo/area/6"
             },
             "website": "https://www.knt-liner.co.jp/"
+        },
+        {
+            "brandColorHex": "#800000",
+            "id": "Operator:Hankyu",
+            "name": {
+                "en": "Hankyu Railway",
+                "ja": "阪急電鉄",
+                "ko": "한큐 전철",
+                "zh-Hans": "阪急电铁",
+                "zh-Hant": "阪急電鐵"
+            },
+            "order": 70,
+            "searchTerms": ["阪急", "はんきゅう", "Hankyu"],
+            "serviceRule": {
+                "end": "</tr>",
+                "fieldEnd": "</td>",
+                "fieldStart": "</a></td><td>",
+                "format": "html",
+                "interval": 300,
+                "lineKeys": {
+                    "Railway:Hankyu.Arashiyama": "314",
+                    "Railway:Hankyu.Imazu": "308",
+                    "Railway:Hankyu.Itami": "307",
+                    "Railway:Hankyu.Kobe": "310",
+                    "Railway:Hankyu.Koyo": "309",
+                    "Railway:Hankyu.Kyoto": "306",
+                    "Railway:Hankyu.Minoo": "312",
+                    "Railway:Hankyu.Senri": "313",
+                    "Railway:Hankyu.Takarazuka": "311"
+                },
+                "sourceName": "Yahoo!乗換案内",
+                "start": "<tr><td><a href=\"/diainfo/{line}/0\">",
+                "statuses": {
+                    "一部運休": "partial",
+                    "列車遅延": "delayed",
+                    "平常運転": "normal",
+                    "運転変更": "disrupted",
+                    "運転状況": "disrupted",
+                    "運転見合わせ": "suspended"
+                },
+                "url": "https://transit.yahoo.co.jp/diainfo/area/6"
+            },
+            "website": "https://www.hankyu.co.jp/"
+        },
+        {
+            "brandColorHex": "#0075C2",
+            "id": "Operator:Hanshin",
+            "name": {
+                "en": "Hanshin Electric Railway",
+                "ja": "阪神電鉄",
+                "ko": "한신 전철",
+                "zh-Hans": "阪神电铁",
+                "zh-Hant": "阪神電鐵"
+            },
+            "order": 71,
+            "searchTerms": ["阪神", "はんしん", "Hanshin"],
+            "serviceRule": {
+                "end": "</tr>",
+                "fieldEnd": "</td>",
+                "fieldStart": "</a></td><td>",
+                "format": "html",
+                "interval": 300,
+                "lineKeys": {
+                    "Railway:Hanshin.Main": "315",
+                    "Railway:Hanshin.Mukogawa": "317",
+                    "Railway:Hanshin.Namba": "316"
+                },
+                "sourceName": "Yahoo!乗換案内",
+                "start": "<tr><td><a href=\"/diainfo/{line}/0\">",
+                "statuses": {
+                    "一部運休": "partial",
+                    "列車遅延": "delayed",
+                    "平常運転": "normal",
+                    "運転変更": "disrupted",
+                    "運転状況": "disrupted",
+                    "運転見合わせ": "suspended"
+                },
+                "url": "https://transit.yahoo.co.jp/diainfo/area/6"
+            },
+            "website": "https://rail.hanshin.co.jp/"
+        },
+        {
+            "brandColorHex": "#E60012",
+            "id": "Operator:Sanyo",
+            "name": {
+                "en": "Sanyo Electric Railway",
+                "ja": "山陽電鉄",
+                "ko": "산요 전철",
+                "zh-Hans": "山阳电铁",
+                "zh-Hant": "山陽電鐵"
+            },
+            "order": 72,
+            "searchTerms": ["山陽電鉄", "さんようでんてつ", "Sanyo"],
+            "serviceRule": {
+                "end": "</tr>",
+                "fieldEnd": "</td>",
+                "fieldStart": "</a></td><td>",
+                "format": "html",
+                "interval": 300,
+                "lineKeys": {
+                    "Railway:Sanyo.Aboshi": "355",
+                    "Railway:Sanyo.Main": "354"
+                },
+                "sourceName": "Yahoo!乗換案内",
+                "start": "<tr><td><a href=\"/diainfo/{line}/0\">",
+                "statuses": {
+                    "一部運休": "partial",
+                    "列車遅延": "delayed",
+                    "平常運転": "normal",
+                    "運転変更": "disrupted",
+                    "運転状況": "disrupted",
+                    "運転見合わせ": "suspended"
+                },
+                "url": "https://transit.yahoo.co.jp/diainfo/area/6"
+            },
+            "website": "https://www.sanyo-railway.co.jp/"
+        },
+        {
+            "brandColorHex": "#D53924",
+            "id": "Operator:Shintetsu",
+            "name": {
+                "en": "Kobe Electric Railway",
+                "ja": "神戸電鉄",
+                "ko": "고베 전철",
+                "zh-Hans": "神户电铁",
+                "zh-Hant": "神戶電鐵"
+            },
+            "order": 73,
+            "searchTerms": ["神戸電鉄", "神鉄", "しんてつ", "Shintetsu"],
+            "serviceRule": {
+                "end": "</tr>",
+                "fieldEnd": "</td>",
+                "fieldStart": "</a></td><td>",
+                "format": "html",
+                "interval": 300,
+                "lineKeys": {
+                    "Railway:Shintetsu.Ao": "353",
+                    "Railway:Shintetsu.Arima": "350",
+                    "Railway:Shintetsu.KoenToshi": "352",
+                    "Railway:Shintetsu.Sanda": "350"
+                },
+                "sourceName": "Yahoo!乗換案内",
+                "start": "<tr><td><a href=\"/diainfo/{line}/0\">",
+                "statuses": {
+                    "一部運休": "partial",
+                    "列車遅延": "delayed",
+                    "平常運転": "normal",
+                    "運転変更": "disrupted",
+                    "運転状況": "disrupted",
+                    "運転見合わせ": "suspended"
+                },
+                "url": "https://transit.yahoo.co.jp/diainfo/area/6"
+            },
+            "website": "https://www.shintetsu.co.jp/"
+        },
+        {
+            "brandColorHex": "#B72142",
+            "id": "Operator:Nose",
+            "name": {
+                "en": "Nose Electric Railway",
+                "ja": "能勢電鉄",
+                "ko": "노세 전철",
+                "zh-Hans": "能势电铁",
+                "zh-Hant": "能勢電鐵"
+            },
+            "order": 74,
+            "searchTerms": ["能勢電鉄", "のせでん", "Nose"],
+            "serviceRule": {
+                "end": "</tr>",
+                "fieldEnd": "</td>",
+                "fieldStart": "</a></td><td>",
+                "format": "html",
+                "interval": 300,
+                "lineKeys": {
+                    "Railway:Nose.Myoken": "370",
+                    "Railway:Nose.Nissei": "370"
+                },
+                "sourceName": "Yahoo!乗換案内",
+                "start": "<tr><td><a href=\"/diainfo/{line}/0\">",
+                "statuses": {
+                    "一部運休": "partial",
+                    "列車遅延": "delayed",
+                    "平常運転": "normal",
+                    "運転変更": "disrupted",
+                    "運転状況": "disrupted",
+                    "運転見合わせ": "suspended"
+                },
+                "url": "https://transit.yahoo.co.jp/diainfo/area/6"
+            },
+            "website": "https://noseden.hankyu.co.jp/"
         }
     ]
 }
