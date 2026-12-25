@@ -2053,6 +2053,137 @@
                 "url": "https://transit.yahoo.co.jp/diainfo/area/6"
             },
             "website": "https://noseden.hankyu.co.jp/"
+        },
+        {
+            "brandColorHex": "#008B45",
+            "id": "Operator:Keihan",
+            "name": {
+                "en": "Keihan Electric Railway",
+                "ja": "京阪電鉄",
+                "ko": "게이한 전철",
+                "zh-Hans": "京阪电铁",
+                "zh-Hant": "京阪電鐵"
+            },
+            "order": 75,
+            "searchTerms": ["京阪", "けいはん", "Keihan"],
+            "serviceRule": {
+                "end": "</tr>",
+                "fieldEnd": "</td>",
+                "fieldStart": "</a></td><td>",
+                "format": "html",
+                "interval": 300,
+                "lineKeys": {
+                    "Railway:Keihan.IshiyamaSakamoto": "304",
+                    "Railway:Keihan.Katano": "301",
+                    "Railway:Keihan.Keishin": "303",
+                    "Railway:Keihan.Main": "300",
+                    "Railway:Keihan.Nakanoshima": "300",
+                    "Railway:Keihan.Uji": "302"
+                },
+                "sourceName": "Yahoo!乗換案内",
+                "start": "<tr><td><a href=\"/diainfo/{line}/0\">",
+                "statuses": {
+                    "一部運休": "partial",
+                    "列車遅延": "delayed",
+                    "平常運転": "normal",
+                    "運転変更": "disrupted",
+                    "運転状況": "disrupted",
+                    "運転見合わせ": "suspended"
+                },
+                "url": "https://transit.yahoo.co.jp/diainfo/area/6"
+            },
+            "website": "https://www.keihan.co.jp/"
+        },
+        {
+            "brandColorHex": "#005BAC",
+            "id": "Operator:Nankai",
+            "name": {
+                "en": "Nankai Electric Railway",
+                "ja": "南海電鉄",
+                "ko": "난카이 전철",
+                "zh-Hans": "南海电铁",
+                "zh-Hant": "南海電鐵"
+            },
+            "order": 76,
+            "searchTerms": ["南海", "なんかい", "Nankai", "泉北"],
+            "serviceRule": {
+                "end": "</tr>",
+                "fieldEnd": "</td>",
+                "fieldStart": "</a></td><td>",
+                "format": "html",
+                "interval": 300,
+                "lineKeys": {
+                    "Railway:Nankai.Airport": "340",
+                    "Railway:Nankai.Kada": "343",
+                    "Railway:Nankai.Koya": "346",
+                    "Railway:Nankai.Main": "339",
+                    "Railway:Nankai.Semboku": "348",
+                    "Railway:Nankai.Shiomibashi": "347",
+                    "Railway:Nankai.Takashinohama": "341",
+                    "Railway:Nankai.Tanagawa": "342",
+                    "Railway:Nankai.Wakayamako": "344"
+                },
+                "sourceName": "Yahoo!乗換案内",
+                "start": "<tr><td><a href=\"/diainfo/{line}/0\">",
+                "statuses": {
+                    "一部運休": "partial",
+                    "列車遅延": "delayed",
+                    "平常運転": "normal",
+                    "運転変更": "disrupted",
+                    "運転状況": "disrupted",
+                    "運転見合わせ": "suspended"
+                },
+                "url": "https://transit.yahoo.co.jp/diainfo/area/6"
+            },
+            "website": "https://www.nankai.co.jp/"
+        },
+        {
+            "brandColorHex": "#D9001B",
+            "id": "Operator:Kintetsu",
+            "name": {
+                "en": "Kintetsu Railway",
+                "ja": "近鉄",
+                "ko": "긴테쓰",
+                "zh-Hans": "近铁",
+                "zh-Hant": "近鐵"
+            },
+            "order": 77,
+            "searchTerms": ["近鉄", "近畿日本鉄道", "きんてつ", "Kintetsu"],
+            "serviceRule": {
+                "end": "</tr>",
+                "fieldEnd": "</td>",
+                "fieldStart": "</a></td><td>",
+                "format": "html",
+                "interval": 300,
+                "lineKeys": {
+                    "Railway:Kintetsu.Domyoji": "296",
+                    "Railway:Kintetsu.Gose": "297",
+                    "Railway:Kintetsu.Ikoma": "292",
+                    "Railway:Kintetsu.Kashihara": "289",
+                    "Railway:Kintetsu.Keihanna": "287",
+                    "Railway:Kintetsu.Kyoto": "288",
+                    "Railway:Kintetsu.MinamiOsaka": "295",
+                    "Railway:Kintetsu.Nagano": "299",
+                    "Railway:Kintetsu.Nara": "285",
+                    "Railway:Kintetsu.Osaka": "284",
+                    "Railway:Kintetsu.Shigi": "291",
+                    "Railway:Kintetsu.Tawaramoto": "293",
+                    "Railway:Kintetsu.Tenri": "290",
+                    "Railway:Kintetsu.Yoshino": "298"
+                },
+                "sourceName": "Yahoo!乗換案内",
+                "start": "<tr><td><a href=\"/diainfo/{line}/0\">",
+                "statuses": {
+                    "一部運休": "partial",
+                    "列車遅延": "delayed",
+                    "平常運転": "normal",
+                    "運転変更": "disrupted",
+                    "運転状況": "disrupted",
+                    "運転見合わせ": "suspended"
+                },
+                "url": "https://transit.yahoo.co.jp/diainfo/area/6"
+            },
+            "website": "https://www.kintetsu.co.jp/"
         }
     ]
 }

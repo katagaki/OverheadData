@@ -1,0 +1,687 @@
+[
+    {
+        "colorHex": "#005BAC",
+        "delayInfo": {
+            "checkMethod": {
+                "en": "Check the Nankai Electric Railway service information page.",
+                "ja": "南海電鉄の公式サイトで運行情報をご確認ください。"
+            },
+            "statusPageURL": {
+                "en": "https://www.traffic.nankai.co.jp/railinfo/01.html",
+                "ja": "https://www.traffic.nankai.co.jp/railinfo/01.html"
+            },
+            "xAccount": null
+        },
+        "directions": [
+            {
+                "expressSaturdayHolidayRuns": [],
+                "expressWeekdayRuns": [],
+                "id": "static.RailDirection:Nankai.Wakayamako.Wakayamako",
+                "intermediateOrigins": [],
+                "isAscending": true,
+                "name": {
+                    "en": "For Wakayamako",
+                    "ja": "和歌山港方面",
+                    "ko": "와카야마항 방면",
+                    "zh-Hans": "和歌山港方向",
+                    "zh-Hant": "和歌山港方向"
+                },
+                "saturdayHoliday": {
+                    "bands": [
+                        {
+                            "from": "05:35",
+                            "headwayMinutes": 60
+                        },
+                        {
+                            "from": "13:05",
+                            "headwayMinutes": 30
+                        },
+                        {
+                            "from": "15:41",
+                            "headwayMinutes": 60
+                        },
+                        {
+                            "from": "18:36",
+                            "headwayMinutes": 30
+                        }
+                    ],
+                    "firstDeparture": "05:35",
+                    "lastDeparture": "21:24",
+                    "trainType": "Local"
+                },
+                "weekday": {
+                    "bands": [
+                        {
+                            "from": "06:47",
+                            "headwayMinutes": 60
+                        },
+                        {
+                            "from": "13:05",
+                            "headwayMinutes": 30
+                        },
+                        {
+                            "from": "15:39",
+                            "headwayMinutes": 60
+                        }
+                    ],
+                    "firstDeparture": "06:47",
+                    "lastDeparture": "21:13",
+                    "trainType": "Local"
+                }
+            },
+            {
+                "expressSaturdayHolidayRuns": [],
+                "expressWeekdayRuns": [],
+                "id": "static.RailDirection:Nankai.Wakayamako.Wakayamashi",
+                "intermediateOrigins": [],
+                "isAscending": false,
+                "name": {
+                    "en": "For Wakayamashi",
+                    "ja": "和歌山市方面",
+                    "ko": "와카야마시 방면",
+                    "zh-Hans": "和歌山市方向",
+                    "zh-Hant": "和歌山市方向"
+                },
+                "saturdayHoliday": {
+                    "bands": [
+                        {
+                            "from": "05:45",
+                            "headwayMinutes": 60
+                        },
+                        {
+                            "from": "13:14",
+                            "headwayMinutes": 30
+                        },
+                        {
+                            "from": "15:50",
+                            "headwayMinutes": 60
+                        },
+                        {
+                            "from": "21:14",
+                            "headwayMinutes": 30
+                        }
+                    ],
+                    "firstDeparture": "05:45",
+                    "lastDeparture": "21:34",
+                    "trainType": "Local"
+                },
+                "weekday": {
+                    "bands": [
+                        {
+                            "from": "05:41",
+                            "headwayMinutes": 60
+                        },
+                        {
+                            "from": "08:00",
+                            "headwayMinutes": 30
+                        },
+                        {
+                            "from": "10:23",
+                            "headwayMinutes": 60
+                        },
+                        {
+                            "from": "13:14",
+                            "headwayMinutes": 30
+                        },
+                        {
+                            "from": "15:50",
+                            "headwayMinutes": 60
+                        }
+                    ],
+                    "firstDeparture": "05:41",
+                    "lastDeparture": "21:25",
+                    "trainType": "Local"
+                }
+            }
+        ],
+        "hopTimesMinutes": [4],
+        "id": "Railway:Nankai.Wakayamako",
+        "isLoop": false,
+        "name": {
+            "en": "Nankai Wakayamako Line",
+            "ja": "南海和歌山港線",
+            "ko": "난카이 와카야마코선",
+            "zh-Hans": "南海和歌山港线",
+            "zh-Hant": "南海和歌山港線"
+        },
+        "operatorId": "Operator:Nankai",
+        "scheduleRevisions": [],
+        "stations": [
+            {
+                "id": "Station:Nankai.Wakayamako.Wakayamashi",
+                "latitude": 34.236925,
+                "longitude": 135.166538,
+                "name": {
+                    "en": "Wakayamashi",
+                    "ja": "和歌山市",
+                    "ko": "와카야마시",
+                    "zh-Hans": "和歌山市",
+                    "zh-Hant": "和歌山市"
+                },
+                "stationCode": "NK45"
+            },
+            {
+                "id": "Station:Nankai.Wakayamako.Wakayamako",
+                "latitude": 34.217321,
+                "longitude": 135.146488,
+                "name": {
+                    "en": "Wakayamako",
+                    "ja": "和歌山港",
+                    "ko": "와카야마항",
+                    "zh-Hans": "和歌山港",
+                    "zh-Hant": "和歌山港"
+                },
+                "stationCode": "NK45-1"
+            }
+        ],
+        "stopPatterns": [],
+        "throughServices": [],
+        "timetableRuns": [
+            {
+                "ascending": true,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 0,
+                "startsHere": true,
+                "stops": [335, 339],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [490, 494],
+                "terminates": true,
+                "type": "LimitedExpress"
+            },
+            {
+                "ascending": true,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [611, 615],
+                "terminates": true,
+                "type": "LimitedExpress"
+            },
+            {
+                "ascending": true,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 0,
+                "startsHere": true,
+                "stops": [785, 789],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 0,
+                "startsHere": true,
+                "stops": [804, 808],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 0,
+                "startsHere": true,
+                "stops": [941, 945],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 0,
+                "startsHere": true,
+                "stops": [965, 969],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 0,
+                "startsHere": true,
+                "stops": [1116, 1120],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 0,
+                "startsHere": true,
+                "stops": [1139, 1143],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 0,
+                "startsHere": true,
+                "stops": [1265, 1269],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 0,
+                "startsHere": true,
+                "stops": [1284, 1288],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": false,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 1,
+                "startsHere": false,
+                "stops": [345, 350],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": false,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 1,
+                "startsHere": false,
+                "stops": [503, 508],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Namba",
+                    "ja": "難波",
+                    "ko": "난바",
+                    "zh-Hans": "难波",
+                    "zh-Hant": "難波"
+                },
+                "type": "LimitedExpress"
+            },
+            {
+                "ascending": false,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 1,
+                "startsHere": false,
+                "stops": [623, 628],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Namba",
+                    "ja": "難波",
+                    "ko": "난바",
+                    "zh-Hans": "难波",
+                    "zh-Hant": "難波"
+                },
+                "type": "LimitedExpress"
+            },
+            {
+                "ascending": false,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 1,
+                "startsHere": false,
+                "stops": [794, 799],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": false,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 1,
+                "startsHere": false,
+                "stops": [815, 820],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": false,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 1,
+                "startsHere": false,
+                "stops": [950, 955],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": false,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 1,
+                "startsHere": false,
+                "stops": [975, 980],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": false,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 1,
+                "startsHere": false,
+                "stops": [1125, 1130],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": false,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 1,
+                "startsHere": false,
+                "stops": [1149, 1154],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": false,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 1,
+                "startsHere": false,
+                "stops": [1274, 1279],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": false,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 1,
+                "startsHere": false,
+                "stops": [1294, 1299],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [407, 411],
+                "terminates": true,
+                "type": "Express"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": true,
+                "stops": [470, 474],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": true,
+                "stops": [493, 497],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [610, 614],
+                "terminates": true,
+                "type": "LimitedExpress"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": true,
+                "stops": [785, 789],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": true,
+                "stops": [804, 808],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": true,
+                "stops": [939, 943],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": true,
+                "stops": [963, 967],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": true,
+                "stops": [1050, 1054],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [1121, 1125],
+                "terminates": true,
+                "type": "LimitedExpress"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [1166, 1170],
+                "terminates": true,
+                "type": "Express"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [1225, 1229],
+                "terminates": true,
+                "type": "Express"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [1273, 1277],
+                "terminates": true,
+                "type": "LimitedExpress"
+            },
+            {
+                "ascending": false,
+                "calendar": "Weekday",
+                "startIndex": 1,
+                "startsHere": false,
+                "stops": [341, 346],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Namba",
+                    "ja": "難波",
+                    "ko": "난바",
+                    "zh-Hans": "难波",
+                    "zh-Hant": "難波"
+                },
+                "type": "Express"
+            },
+            {
+                "ascending": false,
+                "calendar": "Weekday",
+                "startIndex": 1,
+                "startsHere": false,
+                "stops": [423, 428],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Namba",
+                    "ja": "難波",
+                    "ko": "난바",
+                    "zh-Hans": "难波",
+                    "zh-Hant": "難波"
+                },
+                "type": "Express"
+            },
+            {
+                "ascending": false,
+                "calendar": "Weekday",
+                "startIndex": 1,
+                "startsHere": false,
+                "stops": [480, 485],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": false,
+                "calendar": "Weekday",
+                "startIndex": 1,
+                "startsHere": false,
+                "stops": [502, 507],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": false,
+                "calendar": "Weekday",
+                "startIndex": 1,
+                "startsHere": false,
+                "stops": [623, 628],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Namba",
+                    "ja": "難波",
+                    "ko": "난바",
+                    "zh-Hans": "难波",
+                    "zh-Hant": "難波"
+                },
+                "type": "LimitedExpress"
+            },
+            {
+                "ascending": false,
+                "calendar": "Weekday",
+                "startIndex": 1,
+                "startsHere": false,
+                "stops": [794, 799],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": false,
+                "calendar": "Weekday",
+                "startIndex": 1,
+                "startsHere": false,
+                "stops": [815, 820],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": false,
+                "calendar": "Weekday",
+                "startIndex": 1,
+                "startsHere": false,
+                "stops": [950, 955],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": false,
+                "calendar": "Weekday",
+                "startIndex": 1,
+                "startsHere": false,
+                "stops": [975, 980],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": false,
+                "calendar": "Weekday",
+                "startIndex": 1,
+                "startsHere": false,
+                "stops": [1062, 1067],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": false,
+                "calendar": "Weekday",
+                "startIndex": 1,
+                "startsHere": false,
+                "stops": [1133, 1138],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Namba",
+                    "ja": "難波",
+                    "ko": "난바",
+                    "zh-Hans": "难波",
+                    "zh-Hant": "難波"
+                },
+                "type": "LimitedExpress"
+            },
+            {
+                "ascending": false,
+                "calendar": "Weekday",
+                "startIndex": 1,
+                "startsHere": false,
+                "stops": [1175, 1180],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Namba",
+                    "ja": "難波",
+                    "ko": "난바",
+                    "zh-Hans": "难波",
+                    "zh-Hant": "難波"
+                },
+                "type": "Express"
+            },
+            {
+                "ascending": false,
+                "calendar": "Weekday",
+                "startIndex": 1,
+                "startsHere": false,
+                "stops": [1235, 1240],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Namba",
+                    "ja": "難波",
+                    "ko": "난바",
+                    "zh-Hans": "难波",
+                    "zh-Hant": "難波"
+                },
+                "type": "Express"
+            },
+            {
+                "ascending": false,
+                "calendar": "Weekday",
+                "startIndex": 1,
+                "startsHere": false,
+                "stops": [1285, 1290],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Namba",
+                    "ja": "難波",
+                    "ko": "난바",
+                    "zh-Hans": "难波",
+                    "zh-Hant": "難波"
+                },
+                "type": "LimitedExpress"
+            }
+        ],
+        "upHopTimesMinutes": [5]
+    }
+]
