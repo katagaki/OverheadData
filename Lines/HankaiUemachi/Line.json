@@ -1,0 +1,727 @@
+[
+    {
+        "colorHex": "#008B45",
+        "delayInfo": {
+            "checkMethod": {
+                "en": "Check the Hankai Tramway website for service updates.",
+                "ja": "阪堺電気軌道の公式サイトで運行情報をご確認ください。"
+            },
+            "statusPageURL": {
+                "en": "https://www.hankai.co.jp/",
+                "ja": "https://www.hankai.co.jp/"
+            },
+            "xAccount": null
+        },
+        "directions": [
+            {
+                "expressSaturdayHolidayRuns": [],
+                "expressWeekdayRuns": [],
+                "id": "static.RailDirection:Hankai.Uemachi.Sumiyoshi",
+                "intermediateOrigins": [],
+                "isAscending": true,
+                "name": {
+                    "en": "For Sumiyoshi",
+                    "ja": "住吉方面",
+                    "ko": "스미요시 방면",
+                    "zh-Hans": "住吉方向",
+                    "zh-Hant": "住吉方向"
+                },
+                "saturdayHoliday": {
+                    "bands": [
+                        {
+                            "from": "05:38",
+                            "headwayMinutes": 60
+                        },
+                        {
+                            "from": "21:05",
+                            "headwayMinutes": 12
+                        },
+                        {
+                            "from": "22:04",
+                            "headwayMinutes": 20
+                        }
+                    ],
+                    "firstDeparture": "05:38",
+                    "lastDeparture": "23:35",
+                    "trainType": "Local"
+                },
+                "weekday": {
+                    "bands": [
+                        {
+                            "from": "05:38",
+                            "headwayMinutes": 60
+                        },
+                        {
+                            "from": "21:05",
+                            "headwayMinutes": 12
+                        },
+                        {
+                            "from": "22:04",
+                            "headwayMinutes": 20
+                        }
+                    ],
+                    "firstDeparture": "05:38",
+                    "lastDeparture": "23:35",
+                    "trainType": "Local"
+                }
+            },
+            {
+                "expressSaturdayHolidayRuns": [],
+                "expressWeekdayRuns": [],
+                "id": "static.RailDirection:Hankai.Uemachi.TennojiEkimae",
+                "intermediateOrigins": [],
+                "isAscending": false,
+                "name": {
+                    "en": "For Tennoji-Ekimae",
+                    "ja": "天王寺駅前方面",
+                    "ko": "덴노지 역앞 방면",
+                    "zh-Hans": "天王寺站前方向",
+                    "zh-Hant": "天王寺站前方向"
+                },
+                "saturdayHoliday": {
+                    "bands": [
+                        {
+                            "from": "05:30",
+                            "headwayMinutes": 60
+                        },
+                        {
+                            "from": "06:26",
+                            "headwayMinutes": 30
+                        },
+                        {
+                            "from": "20:51",
+                            "headwayMinutes": 60
+                        },
+                        {
+                            "from": "21:02",
+                            "headwayMinutes": 30
+                        },
+                        {
+                            "from": "22:16",
+                            "headwayMinutes": 20
+                        },
+                        {
+                            "from": "23:01",
+                            "headwayMinutes": 30
+                        }
+                    ],
+                    "firstDeparture": "05:30",
+                    "lastDeparture": "23:25",
+                    "trainType": "Local"
+                },
+                "weekday": {
+                    "bands": [
+                        {
+                            "from": "05:30",
+                            "headwayMinutes": 60
+                        },
+                        {
+                            "from": "06:26",
+                            "headwayMinutes": 30
+                        },
+                        {
+                            "from": "20:51",
+                            "headwayMinutes": 60
+                        },
+                        {
+                            "from": "21:02",
+                            "headwayMinutes": 30
+                        },
+                        {
+                            "from": "22:16",
+                            "headwayMinutes": 20
+                        },
+                        {
+                            "from": "23:01",
+                            "headwayMinutes": 30
+                        }
+                    ],
+                    "firstDeparture": "05:30",
+                    "lastDeparture": "23:25",
+                    "trainType": "Local"
+                }
+            }
+        ],
+        "hopTimesMinutes": [1, 3, 1, 2, 1, 2, 1, 1, 3],
+        "id": "Railway:Hankai.Uemachi",
+        "isLoop": false,
+        "name": {
+            "en": "Hankai Tramway Uemachi Line",
+            "ja": "阪堺電気軌道上町線",
+            "ko": "한카이 전기 궤도 우에마치선",
+            "zh-Hans": "阪堺电气轨道上町线",
+            "zh-Hant": "阪堺電氣軌道上町線"
+        },
+        "operatorId": "Operator:Hankai",
+        "scheduleRevisions": [],
+        "stations": [
+            {
+                "id": "Station:Hankai.Uemachi.TennojiEkimae",
+                "latitude": 34.646202,
+                "longitude": 135.512929,
+                "name": {
+                    "en": "Tennoji-Ekimae",
+                    "ja": "天王寺駅前",
+                    "ko": "덴노지 역앞",
+                    "zh-Hans": "天王寺站前",
+                    "zh-Hant": "天王寺站前"
+                },
+                "stationCode": "HN1"
+            },
+            {
+                "id": "Station:Hankai.Uemachi.Abeno",
+                "latitude": 34.642374,
+                "longitude": 135.51198,
+                "name": {
+                    "en": "Abeno",
+                    "ja": "阿倍野",
+                    "ko": "아베노",
+                    "zh-Hans": "阿倍野",
+                    "zh-Hant": "阿倍野"
+                },
+                "stationCode": "HN2"
+            },
+            {
+                "id": "Station:Hankai.Uemachi.Matsumushi",
+                "latitude": 34.635458,
+                "longitude": 135.509852,
+                "name": {
+                    "en": "Matsumushi",
+                    "ja": "松虫",
+                    "ko": "마쓰무시",
+                    "zh-Hans": "松虫",
+                    "zh-Hant": "松虫"
+                },
+                "stationCode": "HN3"
+            },
+            {
+                "id": "Station:Hankai.Uemachi.HigashiTengachaya",
+                "latitude": 34.632539,
+                "longitude": 135.508475,
+                "name": {
+                    "en": "Higashi-Tengachaya",
+                    "ja": "東天下茶屋",
+                    "ko": "히가시텐가차야",
+                    "zh-Hans": "东天下茶屋",
+                    "zh-Hant": "東天下茶屋"
+                },
+                "stationCode": "HN4"
+            },
+            {
+                "id": "Station:Hankai.Uemachi.Kitabatake",
+                "latitude": 34.627245,
+                "longitude": 135.505408,
+                "name": {
+                    "en": "Kitabatake",
+                    "ja": "北畠",
+                    "ko": "기타바타케",
+                    "zh-Hans": "北畠",
+                    "zh-Hant": "北畠"
+                },
+                "stationCode": "HN5"
+            },
+            {
+                "id": "Station:Hankai.Uemachi.Himematsu",
+                "latitude": 34.624162,
+                "longitude": 135.503203,
+                "name": {
+                    "en": "Himematsu",
+                    "ja": "姫松",
+                    "ko": "히메마쓰",
+                    "zh-Hans": "姬松",
+                    "zh-Hant": "姬松"
+                },
+                "stationCode": "HN6"
+            },
+            {
+                "id": "Station:Hankai.Uemachi.Tezukayama3chome",
+                "latitude": 34.620568,
+                "longitude": 135.500709,
+                "name": {
+                    "en": "Tezukayama-3chome",
+                    "ja": "帝塚山三丁目",
+                    "ko": "데즈카야마 3초메",
+                    "zh-Hans": "帝冢山三丁目",
+                    "zh-Hant": "帝塚山三丁目"
+                },
+                "stationCode": "HN7"
+            },
+            {
+                "id": "Station:Hankai.Uemachi.Tezukayama4chome",
+                "latitude": 34.617649,
+                "longitude": 135.499051,
+                "name": {
+                    "en": "Tezukayama-4chome",
+                    "ja": "帝塚山四丁目",
+                    "ko": "데즈카야마 4초메",
+                    "zh-Hans": "帝冢山四丁目",
+                    "zh-Hant": "帝塚山四丁目"
+                },
+                "stationCode": "HN8"
+            },
+            {
+                "id": "Station:Hankai.Uemachi.Kaminoki",
+                "latitude": 34.615844,
+                "longitude": 135.496957,
+                "name": {
+                    "en": "Kaminoki",
+                    "ja": "神ノ木",
+                    "ko": "가미노키",
+                    "zh-Hans": "神之木",
+                    "zh-Hant": "神之木"
+                },
+                "stationCode": "HN9"
+            },
+            {
+                "id": "Station:Hankai.Uemachi.Sumiyoshi",
+                "latitude": 34.61448,
+                "longitude": 135.491846,
+                "name": {
+                    "en": "Sumiyoshi",
+                    "ja": "住吉",
+                    "ko": "스미요시",
+                    "zh-Hans": "住吉",
+                    "zh-Hant": "住吉"
+                },
+                "stationCode": "HN10"
+            }
+        ],
+        "stopPatterns": [],
+        "throughServices": [],
+        "timetableRuns": [
+            {
+                "ascending": true,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [338, 339, 342, 343, 345, 346, 348, 349, 350, 353],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [1255, 1256, 1259, 1260, 1262, 1263, 1265, 1266, 1267, 1270],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [1265, 1266, 1269, 1270, 1272, 1273, 1275, 1276, 1277, 1280],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [1276, 1277, 1280, 1281, 1283, 1284, 1286, 1287, 1288, 1291],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [1287, 1288, 1291, 1292, 1294, 1295, 1297, 1298, 1299, 1302],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [1299, 1300, 1303, 1304, 1306, 1307, 1309, 1310, 1311, 1314],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [1310, 1311, 1314, 1315, 1317, 1318, 1320, 1321, 1322, 1325],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [1324, 1325, 1328, 1329, 1331, 1332, 1334, 1335, 1336, 1339],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [1337, 1338, 1341, 1342, 1344, 1345, 1347, 1348, 1349, 1352],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [1350, 1351, 1354, 1355, 1357, 1358, 1360, 1361, 1362, 1365],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [1381, 1382, 1385, 1386, 1388, 1389, 1391, 1392, 1393, 1396],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [1398, 1399, 1402, 1403, 1405, 1406, 1408, 1409, 1410, 1413],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [1415, 1416, 1419, 1420, 1422, 1423, 1425, 1426, 1427, 1430],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": false,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 9,
+                "startsHere": false,
+                "stops": [330, 332, 333, 334, 336, 338, 340, 341, 343, 346],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": false,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 9,
+                "startsHere": false,
+                "stops": [386, 388, 389, 390, 392, 394, 396, 397, 399, 402],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": false,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 9,
+                "startsHere": false,
+                "stops": [399, 401, 402, 403, 405, 407, 409, 410, 412, 415],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": false,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 9,
+                "startsHere": false,
+                "stops": [1251, 1253, 1254, 1255, 1257, 1259, 1261, 1262, 1264, 1267],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": false,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 9,
+                "startsHere": false,
+                "stops": [1262, 1264, 1265, 1266, 1268, 1270, 1272, 1273, 1275, 1278],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": false,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 9,
+                "startsHere": false,
+                "stops": [1284, 1286, 1287, 1288, 1290, 1292, 1294, 1295, 1297, 1300],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": false,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 9,
+                "startsHere": false,
+                "stops": [1336, 1338, 1339, 1340, 1342, 1344, 1346, 1347, 1349, 1352],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": false,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 9,
+                "startsHere": false,
+                "stops": [1352, 1354, 1355, 1356, 1358, 1360, 1362, 1363, 1365, 1368],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": false,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 9,
+                "startsHere": false,
+                "stops": [1364, 1366, 1367, 1368, 1370, 1372, 1374, 1375, 1377, 1380],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": false,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 9,
+                "startsHere": false,
+                "stops": [1381, 1383, 1384, 1385, 1387, 1389, 1391, 1392, 1394, 1397],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": false,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 9,
+                "startsHere": false,
+                "stops": [1405, 1407, 1408, 1409, 1411, 1413, 1415, 1416, 1418, 1421],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [338, 339, 342, 343, 345, 346, 348, 349, 350, 353],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [1255, 1256, 1259, 1260, 1262, 1263, 1265, 1266, 1267, 1270],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [1265, 1266, 1269, 1270, 1272, 1273, 1275, 1276, 1277, 1280],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [1276, 1277, 1280, 1281, 1283, 1284, 1286, 1287, 1288, 1291],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [1287, 1288, 1291, 1292, 1294, 1295, 1297, 1298, 1299, 1302],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [1299, 1300, 1303, 1304, 1306, 1307, 1309, 1310, 1311, 1314],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [1310, 1311, 1314, 1315, 1317, 1318, 1320, 1321, 1322, 1325],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [1324, 1325, 1328, 1329, 1331, 1332, 1334, 1335, 1336, 1339],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [1337, 1338, 1341, 1342, 1344, 1345, 1347, 1348, 1349, 1352],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [1350, 1351, 1354, 1355, 1357, 1358, 1360, 1361, 1362, 1365],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [1381, 1382, 1385, 1386, 1388, 1389, 1391, 1392, 1393, 1396],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [1398, 1399, 1402, 1403, 1405, 1406, 1408, 1409, 1410, 1413],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [1415, 1416, 1419, 1420, 1422, 1423, 1425, 1426, 1427, 1430],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": false,
+                "calendar": "Weekday",
+                "startIndex": 9,
+                "startsHere": false,
+                "stops": [330, 332, 333, 334, 336, 338, 340, 341, 343, 346],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": false,
+                "calendar": "Weekday",
+                "startIndex": 9,
+                "startsHere": false,
+                "stops": [386, 388, 389, 390, 392, 394, 396, 397, 399, 402],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": false,
+                "calendar": "Weekday",
+                "startIndex": 9,
+                "startsHere": false,
+                "stops": [399, 401, 402, 403, 405, 407, 409, 410, 412, 415],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": false,
+                "calendar": "Weekday",
+                "startIndex": 9,
+                "startsHere": false,
+                "stops": [1251, 1253, 1254, 1255, 1257, 1259, 1261, 1262, 1264, 1267],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": false,
+                "calendar": "Weekday",
+                "startIndex": 9,
+                "startsHere": false,
+                "stops": [1262, 1264, 1265, 1266, 1268, 1270, 1272, 1273, 1275, 1278],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": false,
+                "calendar": "Weekday",
+                "startIndex": 9,
+                "startsHere": false,
+                "stops": [1284, 1286, 1287, 1288, 1290, 1292, 1294, 1295, 1297, 1300],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": false,
+                "calendar": "Weekday",
+                "startIndex": 9,
+                "startsHere": false,
+                "stops": [1336, 1338, 1339, 1340, 1342, 1344, 1346, 1347, 1349, 1352],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": false,
+                "calendar": "Weekday",
+                "startIndex": 9,
+                "startsHere": false,
+                "stops": [1352, 1354, 1355, 1356, 1358, 1360, 1362, 1363, 1365, 1368],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": false,
+                "calendar": "Weekday",
+                "startIndex": 9,
+                "startsHere": false,
+                "stops": [1364, 1366, 1367, 1368, 1370, 1372, 1374, 1375, 1377, 1380],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": false,
+                "calendar": "Weekday",
+                "startIndex": 9,
+                "startsHere": false,
+                "stops": [1381, 1383, 1384, 1385, 1387, 1389, 1391, 1392, 1394, 1397],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": false,
+                "calendar": "Weekday",
+                "startIndex": 9,
+                "startsHere": false,
+                "stops": [1405, 1407, 1408, 1409, 1411, 1413, 1415, 1416, 1418, 1421],
+                "terminates": true,
+                "type": "Local"
+            }
+        ],
+        "upHopTimesMinutes": [3, 2, 1, 2, 2, 2, 1, 1, 2]
+    }
+]
