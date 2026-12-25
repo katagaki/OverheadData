@@ -1,0 +1,760 @@
+[
+    {
+        "colorHex": "#008B45",
+        "delayInfo": {
+            "checkMethod": {
+                "en": "Check the Hankai Tramway website for service updates.",
+                "ja": "阪堺電気軌道の公式サイトで運行情報をご確認ください。"
+            },
+            "statusPageURL": {
+                "en": "https://www.hankai.co.jp/",
+                "ja": "https://www.hankai.co.jp/"
+            },
+            "xAccount": null
+        },
+        "directions": [
+            {
+                "expressSaturdayHolidayRuns": [],
+                "expressWeekdayRuns": [],
+                "id": "static.RailDirection:Hankai.Main.Hamaderaekimae",
+                "intermediateOrigins": [],
+                "isAscending": true,
+                "name": {
+                    "en": "For Hamaderaekimae",
+                    "ja": "浜寺駅前方面",
+                    "ko": "하마데라에키마에 방면",
+                    "zh-Hans": "滨寺站前方向",
+                    "zh-Hant": "濱寺站前方向"
+                },
+                "saturdayHoliday": {
+                    "bands": [
+                        {
+                            "from": "05:45",
+                            "headwayMinutes": 60
+                        }
+                    ],
+                    "firstDeparture": "05:45",
+                    "lastDeparture": "22:29",
+                    "trainType": "Local"
+                },
+                "weekday": {
+                    "bands": [
+                        {
+                            "from": "05:45",
+                            "headwayMinutes": 60
+                        }
+                    ],
+                    "firstDeparture": "05:45",
+                    "lastDeparture": "22:29",
+                    "trainType": "Local"
+                }
+            },
+            {
+                "expressSaturdayHolidayRuns": [],
+                "expressWeekdayRuns": [],
+                "id": "static.RailDirection:Hankai.Main.Ebisucho",
+                "intermediateOrigins": [],
+                "isAscending": false,
+                "name": {
+                    "en": "For Ebisucho",
+                    "ja": "恵美須町方面",
+                    "ko": "에비스초 방면",
+                    "zh-Hans": "惠美须町方向",
+                    "zh-Hant": "惠美須町方向"
+                },
+                "saturdayHoliday": {
+                    "bands": [
+                        {
+                            "from": "05:56",
+                            "headwayMinutes": 60
+                        },
+                        {
+                            "from": "20:08",
+                            "headwayMinutes": 20
+                        },
+                        {
+                            "from": "21:33",
+                            "headwayMinutes": 60
+                        },
+                        {
+                            "from": "22:01",
+                            "headwayMinutes": 20
+                        },
+                        {
+                            "from": "23:03",
+                            "headwayMinutes": 30
+                        }
+                    ],
+                    "firstDeparture": "05:56",
+                    "lastDeparture": "23:27",
+                    "trainType": "Local"
+                },
+                "weekday": {
+                    "bands": [
+                        {
+                            "from": "05:56",
+                            "headwayMinutes": 60
+                        },
+                        {
+                            "from": "20:08",
+                            "headwayMinutes": 20
+                        },
+                        {
+                            "from": "21:33",
+                            "headwayMinutes": 60
+                        },
+                        {
+                            "from": "22:01",
+                            "headwayMinutes": 20
+                        },
+                        {
+                            "from": "23:03",
+                            "headwayMinutes": 30
+                        }
+                    ],
+                    "firstDeparture": "05:56",
+                    "lastDeparture": "23:27",
+                    "trainType": "Local"
+                }
+            }
+        ],
+        "hopTimesMinutes": [1, 1, 1, 1, 1, 1, 1, 1, 2, 2, 3, 1, 1, 1, 2, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3],
+        "id": "Railway:Hankai.Main",
+        "isLoop": false,
+        "name": {
+            "en": "Hankai Tramway Hankai Line",
+            "ja": "阪堺電気軌道阪堺線",
+            "ko": "한카이 전기 궤도 한카이선",
+            "zh-Hans": "阪堺电气轨道阪堺线",
+            "zh-Hant": "阪堺電氣軌道阪堺線"
+        },
+        "operatorId": "Operator:Hankai",
+        "scheduleRevisions": [],
+        "stations": [
+            {
+                "id": "Station:Hankai.Main.Ebisucho",
+                "latitude": 34.654268,
+                "longitude": 135.505103,
+                "name": {
+                    "en": "Ebisucho",
+                    "ja": "恵美須町",
+                    "ko": "에비스초",
+                    "zh-Hans": "惠美须町",
+                    "zh-Hant": "惠美須町"
+                },
+                "stationCode": "HN51"
+            },
+            {
+                "id": "Station:Hankai.Main.ShinImamiyaEkimae",
+                "latitude": 34.649529,
+                "longitude": 135.503333,
+                "name": {
+                    "en": "Shin-Imamiya-Ekimae",
+                    "ja": "新今宮駅前",
+                    "ko": "신이마미야에키마에",
+                    "zh-Hans": "新今宫站前",
+                    "zh-Hant": "新今宮站前"
+                },
+                "stationCode": "HN52"
+            },
+            {
+                "id": "Station:Hankai.Main.Imaike",
+                "latitude": 34.645704,
+                "longitude": 135.502339,
+                "name": {
+                    "en": "Imaike",
+                    "ja": "今池",
+                    "ko": "이마이케",
+                    "zh-Hans": "今池",
+                    "zh-Hant": "今池"
+                },
+                "stationCode": "HN53"
+            },
+            {
+                "id": "Station:Hankai.Main.Imafune",
+                "latitude": 34.642702,
+                "longitude": 135.501611,
+                "name": {
+                    "en": "Imafune",
+                    "ja": "今船",
+                    "ko": "이마후네",
+                    "zh-Hans": "今船",
+                    "zh-Hant": "今船"
+                },
+                "stationCode": "HN54"
+            },
+            {
+                "id": "Station:Hankai.Main.Matsudacho",
+                "latitude": 34.639197,
+                "longitude": 135.500895,
+                "name": {
+                    "en": "Matsudacho",
+                    "ja": "松田町",
+                    "ko": "마쓰다초",
+                    "zh-Hans": "松田町",
+                    "zh-Hant": "松田町"
+                },
+                "stationCode": "HN55"
+            },
+            {
+                "id": "Station:Hankai.Main.KitaTengachaya",
+                "latitude": 34.636511,
+                "longitude": 135.500234,
+                "name": {
+                    "en": "Kita-Tengachaya",
+                    "ja": "北天下茶屋",
+                    "ko": "기타텐가차야",
+                    "zh-Hans": "北天下茶屋",
+                    "zh-Hant": "北天下茶屋"
+                },
+                "stationCode": "HN56"
+            },
+            {
+                "id": "Station:Hankai.Main.Shotenzaka",
+                "latitude": 34.632909,
+                "longitude": 135.499423,
+                "name": {
+                    "en": "Shotenzaka",
+                    "ja": "聖天坂",
+                    "ko": "쇼텐사카",
+                    "zh-Hans": "圣天坂",
+                    "zh-Hant": "聖天坂"
+                },
+                "stationCode": "HN57"
+            },
+            {
+                "id": "Station:Hankai.Main.Tenjinnomori",
+                "latitude": 34.629603,
+                "longitude": 135.49799,
+                "name": {
+                    "en": "Tenjinnomori",
+                    "ja": "天神ノ森",
+                    "ko": "덴진노모리",
+                    "zh-Hans": "天神之森",
+                    "zh-Hant": "天神之森"
+                },
+                "stationCode": "HN58"
+            },
+            {
+                "id": "Station:Hankai.Main.HigashiTamade",
+                "latitude": 34.626784,
+                "longitude": 135.495926,
+                "name": {
+                    "en": "Higashi-Tamade",
+                    "ja": "東玉出",
+                    "ko": "히가시타마데",
+                    "zh-Hans": "东玉出",
+                    "zh-Hant": "東玉出"
+                },
+                "stationCode": "HN59"
+            },
+            {
+                "id": "Station:Hankai.Main.Tsukanishi",
+                "latitude": 34.623524,
+                "longitude": 135.494651,
+                "name": {
+                    "en": "Tsukanishi",
+                    "ja": "塚西",
+                    "ko": "쓰카니시",
+                    "zh-Hans": "冢西",
+                    "zh-Hant": "塚西"
+                },
+                "stationCode": "HN60"
+            },
+            {
+                "id": "Station:Hankai.Main.HigashiKohama",
+                "latitude": 34.618133,
+                "longitude": 135.492588,
+                "name": {
+                    "en": "Higashi-Kohama",
+                    "ja": "東粉浜",
+                    "ko": "히가시코하마",
+                    "zh-Hans": "东粉滨",
+                    "zh-Hant": "東粉濱"
+                },
+                "stationCode": "HN61"
+            },
+            {
+                "id": "Station:Hankai.Main.Sumiyoshi",
+                "latitude": 34.61448,
+                "longitude": 135.491846,
+                "name": {
+                    "en": "Sumiyoshi",
+                    "ja": "住吉",
+                    "ko": "스미요시",
+                    "zh-Hans": "住吉",
+                    "zh-Hant": "住吉"
+                },
+                "stationCode": "HN10"
+            },
+            {
+                "id": "Station:Hankai.Main.Sumiyoshitoriimae",
+                "latitude": 34.612139,
+                "longitude": 135.491093,
+                "name": {
+                    "en": "Sumiyoshitoriimae",
+                    "ja": "住吉鳥居前",
+                    "ko": "스미요시토리이마에",
+                    "zh-Hans": "住吉鸟居前",
+                    "zh-Hant": "住吉鳥居前"
+                },
+                "stationCode": "HN12"
+            },
+            {
+                "id": "Station:Hankai.Main.Hosoigawa",
+                "latitude": 34.609978,
+                "longitude": 135.491221,
+                "name": {
+                    "en": "Hosoigawa",
+                    "ja": "細井川",
+                    "ko": "호소이가와",
+                    "zh-Hans": "细井川",
+                    "zh-Hant": "细井川"
+                },
+                "stationCode": "HN13"
+            },
+            {
+                "id": "Station:Hankai.Main.Anryumachi",
+                "latitude": 34.605706,
+                "longitude": 135.490188,
+                "name": {
+                    "en": "Anryumachi",
+                    "ja": "安立町",
+                    "ko": "안류마치",
+                    "zh-Hans": "安立町",
+                    "zh-Hant": "安立町"
+                },
+                "stationCode": "HN14"
+            },
+            {
+                "id": "Station:Hankai.Main.Abikomichi",
+                "latitude": 34.600379,
+                "longitude": 135.488833,
+                "name": {
+                    "en": "Abikomichi",
+                    "ja": "我孫子道",
+                    "ko": "아비코미치",
+                    "zh-Hans": "我孙子道",
+                    "zh-Hant": "我孙子道"
+                },
+                "stationCode": "HN15"
+            },
+            {
+                "id": "Station:Hankai.Main.Yamatogawa",
+                "latitude": 34.594721,
+                "longitude": 135.486764,
+                "name": {
+                    "en": "Yamatogawa",
+                    "ja": "大和川",
+                    "ko": "야마토가와",
+                    "zh-Hans": "大和川",
+                    "zh-Hant": "大和川"
+                },
+                "stationCode": "HN16"
+            },
+            {
+                "id": "Station:Hankai.Main.Takasujinsha",
+                "latitude": 34.590488,
+                "longitude": 135.485184,
+                "name": {
+                    "en": "Takasujinsha",
+                    "ja": "高須神社",
+                    "ko": "다카스진샤",
+                    "zh-Hans": "高须神社",
+                    "zh-Hant": "高須神社"
+                },
+                "stationCode": "HN17"
+            },
+            {
+                "id": "Station:Hankai.Main.Ayanocho",
+                "latitude": 34.587941,
+                "longitude": 135.48315,
+                "name": {
+                    "en": "Ayanocho",
+                    "ja": "綾ノ町",
+                    "ko": "아야노초",
+                    "zh-Hans": "绫之町",
+                    "zh-Hant": "绫之町"
+                },
+                "stationCode": "HN18"
+            },
+            {
+                "id": "Station:Hankai.Main.Shinmeicho",
+                "latitude": 34.585277,
+                "longitude": 135.48012,
+                "name": {
+                    "en": "Shinmeicho",
+                    "ja": "神明町",
+                    "ko": "신메이초",
+                    "zh-Hans": "神明町",
+                    "zh-Hant": "神明町"
+                },
+                "stationCode": "HN19"
+            },
+            {
+                "id": "Station:Hankai.Main.Myokokujimae",
+                "latitude": 34.583444,
+                "longitude": 135.478426,
+                "name": {
+                    "en": "Myokokujimae",
+                    "ja": "妙国寺前",
+                    "ko": "묘코쿠지마에",
+                    "zh-Hans": "妙国寺前",
+                    "zh-Hant": "妙國寺前"
+                },
+                "stationCode": "HN20"
+            },
+            {
+                "id": "Station:Hankai.Main.Hanataguchi",
+                "latitude": 34.581519,
+                "longitude": 135.476651,
+                "name": {
+                    "en": "Hanataguchi",
+                    "ja": "花田口",
+                    "ko": "하나타구치",
+                    "zh-Hans": "花田口",
+                    "zh-Hant": "花田口"
+                },
+                "stationCode": "HN21"
+            },
+            {
+                "id": "Station:Hankai.Main.Oshoji",
+                "latitude": 34.579158,
+                "longitude": 135.474448,
+                "name": {
+                    "en": "Oshoji",
+                    "ja": "大小路",
+                    "ko": "오쇼지",
+                    "zh-Hans": "大小路",
+                    "zh-Hant": "大小路"
+                },
+                "stationCode": "HN22"
+            },
+            {
+                "id": "Station:Hankai.Main.Shukuin",
+                "latitude": 34.576439,
+                "longitude": 135.47196,
+                "name": {
+                    "en": "Shukuin",
+                    "ja": "宿院",
+                    "ko": "슈쿠인",
+                    "zh-Hans": "宿院",
+                    "zh-Hant": "宿院"
+                },
+                "stationCode": "HN23"
+            },
+            {
+                "id": "Station:Hankai.Main.Terajicho",
+                "latitude": 34.573637,
+                "longitude": 135.469335,
+                "name": {
+                    "en": "Terajicho",
+                    "ja": "寺地町",
+                    "ko": "데라지초",
+                    "zh-Hans": "寺地町",
+                    "zh-Hant": "寺地町"
+                },
+                "stationCode": "HN24"
+            },
+            {
+                "id": "Station:Hankai.Main.Goryomae",
+                "latitude": 34.570639,
+                "longitude": 135.466605,
+                "name": {
+                    "en": "Goryomae",
+                    "ja": "御陵前",
+                    "ko": "고료마에",
+                    "zh-Hans": "御陵前",
+                    "zh-Hant": "御陵前"
+                },
+                "stationCode": "HN25"
+            },
+            {
+                "id": "Station:Hankai.Main.HigashiMinato",
+                "latitude": 34.564737,
+                "longitude": 135.462522,
+                "name": {
+                    "en": "Higashi-Minato",
+                    "ja": "東湊",
+                    "ko": "히가시미나토",
+                    "zh-Hans": "东凑",
+                    "zh-Hant": "東凑"
+                },
+                "stationCode": "HN26"
+            },
+            {
+                "id": "Station:Hankai.Main.IshizuKita",
+                "latitude": 34.560111,
+                "longitude": 135.458806,
+                "name": {
+                    "en": "Ishizu-Kita",
+                    "ja": "石津北",
+                    "ko": "이시즈키타",
+                    "zh-Hans": "石津北",
+                    "zh-Hant": "石津北"
+                },
+                "stationCode": "HN27"
+            },
+            {
+                "id": "Station:Hankai.Main.Ishizu",
+                "latitude": 34.555444,
+                "longitude": 135.455075,
+                "name": {
+                    "en": "Ishizu",
+                    "ja": "石津",
+                    "ko": "이시즈",
+                    "zh-Hans": "石津",
+                    "zh-Hant": "石津"
+                },
+                "stationCode": "HN28"
+            },
+            {
+                "id": "Station:Hankai.Main.Funao",
+                "latitude": 34.549914,
+                "longitude": 135.450565,
+                "name": {
+                    "en": "Funao",
+                    "ja": "船尾",
+                    "ko": "후나오",
+                    "zh-Hans": "船尾",
+                    "zh-Hant": "船尾"
+                },
+                "stationCode": "HN29"
+            },
+            {
+                "id": "Station:Hankai.Main.Hamaderaekimae",
+                "latitude": 34.541418,
+                "longitude": 135.44316,
+                "name": {
+                    "en": "Hamaderaekimae",
+                    "ja": "浜寺駅前",
+                    "ko": "하마데라에키마에",
+                    "zh-Hans": "滨寺站前",
+                    "zh-Hant": "濱寺站前"
+                },
+                "stationCode": "HN31"
+            }
+        ],
+        "stopPatterns": [],
+        "throughServices": [],
+        "timetableRuns": [
+            {
+                "ascending": true,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [345, 346, 347, 348, 349, 350, 351, 352, 353, 355, 357, 360, 361, 362, 363, 365],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [1349, 1350, 1351, 1352, 1353, 1354, 1355, 1356, 1357, 1359, 1361, 1364, 1365, 1366, 1367, 1369],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": false,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 30,
+                "startsHere": false,
+                "stops": [356, 358, 359, 360, 362, 363, 365, 368, 370, 372, 374, 376, 378, 379, 381, 384, 385, 386, 387, 388, 391, 394, 397, 400, 403, 406, 409, 412, 415, 418, 421],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": false,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 30,
+                "startsHere": false,
+                "stops": [1208, 1210, 1211, 1212, 1214, 1215, 1217, 1220, 1222, 1224, 1226, 1228, 1230, 1231, 1233, 1236, 1237, 1238, 1239, 1240, 1243, 1246, 1249, 1252, 1255, 1258, 1261, 1264, 1267, 1270, 1273],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": false,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 30,
+                "startsHere": false,
+                "stops": [1219, 1221, 1222, 1223, 1225, 1226, 1228, 1231, 1233, 1235, 1237, 1239, 1241, 1242, 1244, 1247, 1248, 1249, 1250, 1251, 1254, 1257, 1260, 1263, 1266, 1269, 1272, 1275, 1278, 1281, 1284],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": false,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 30,
+                "startsHere": false,
+                "stops": [1241, 1243, 1244, 1245, 1247, 1248, 1250, 1253, 1255, 1257, 1259, 1261, 1263, 1264, 1266, 1269, 1270, 1271, 1272, 1273, 1276, 1279, 1282, 1285, 1288, 1291, 1294, 1297, 1300, 1303, 1306],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": false,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 30,
+                "startsHere": false,
+                "stops": [1293, 1295, 1296, 1297, 1299, 1300, 1302, 1305, 1307, 1309, 1311, 1313, 1315, 1316, 1318, 1321, 1322, 1323, 1324, 1325, 1328, 1331, 1334, 1337, 1340, 1343, 1346, 1349, 1352, 1355, 1358],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": false,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 30,
+                "startsHere": false,
+                "stops": [1321, 1323, 1324, 1325, 1327, 1328, 1330, 1333, 1335, 1337, 1339, 1341, 1343, 1344, 1346, 1349, 1350, 1351, 1352, 1353, 1356, 1359, 1362, 1365, 1368, 1371, 1374, 1377, 1380, 1383, 1386],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": false,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 30,
+                "startsHere": false,
+                "stops": [1338, 1340, 1341, 1342, 1344, 1345, 1347, 1350, 1352, 1354, 1356, 1358, 1360, 1361, 1363, 1366, 1367, 1368, 1369, 1370, 1373, 1376, 1379, 1382, 1385, 1388, 1391, 1394, 1397, 1400, 1403],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": false,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 30,
+                "startsHere": false,
+                "stops": [1362, 1364, 1365, 1366, 1368, 1369, 1371, 1374, 1376, 1378, 1380, 1382, 1384, 1385, 1387, 1390, 1391, 1392, 1393, 1394, 1397, 1400, 1403, 1406, 1409, 1412, 1415, 1418, 1421, 1424, 1427],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": false,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 30,
+                "startsHere": false,
+                "stops": [1383, 1385, 1386, 1387, 1389, 1390, 1392, 1395, 1397, 1399, 1401, 1403, 1405, 1406, 1408, 1411],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": false,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 30,
+                "startsHere": false,
+                "stops": [1407, 1409, 1410, 1411, 1413, 1414, 1416, 1419, 1421, 1423, 1425, 1427, 1429, 1430, 1432, 1435],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [345, 346, 347, 348, 349, 350, 351, 352, 353, 355, 357, 360, 361, 362, 363, 365],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [1349, 1350, 1351, 1352, 1353, 1354, 1355, 1356, 1357, 1359, 1361, 1364, 1365, 1366, 1367, 1369],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": false,
+                "calendar": "Weekday",
+                "startIndex": 30,
+                "startsHere": false,
+                "stops": [356, 358, 359, 360, 362, 363, 365, 368, 370, 372, 374, 376, 378, 379, 381, 384, 385, 386, 387, 388, 391, 394, 397, 400, 403, 406, 409, 412, 415, 418, 421],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": false,
+                "calendar": "Weekday",
+                "startIndex": 30,
+                "startsHere": false,
+                "stops": [1208, 1210, 1211, 1212, 1214, 1215, 1217, 1220, 1222, 1224, 1226, 1228, 1230, 1231, 1233, 1236, 1237, 1238, 1239, 1240, 1243, 1246, 1249, 1252, 1255, 1258, 1261, 1264, 1267, 1270, 1273],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": false,
+                "calendar": "Weekday",
+                "startIndex": 30,
+                "startsHere": false,
+                "stops": [1219, 1221, 1222, 1223, 1225, 1226, 1228, 1231, 1233, 1235, 1237, 1239, 1241, 1242, 1244, 1247, 1248, 1249, 1250, 1251, 1254, 1257, 1260, 1263, 1266, 1269, 1272, 1275, 1278, 1281, 1284],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": false,
+                "calendar": "Weekday",
+                "startIndex": 30,
+                "startsHere": false,
+                "stops": [1241, 1243, 1244, 1245, 1247, 1248, 1250, 1253, 1255, 1257, 1259, 1261, 1263, 1264, 1266, 1269, 1270, 1271, 1272, 1273, 1276, 1279, 1282, 1285, 1288, 1291, 1294, 1297, 1300, 1303, 1306],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": false,
+                "calendar": "Weekday",
+                "startIndex": 30,
+                "startsHere": false,
+                "stops": [1293, 1295, 1296, 1297, 1299, 1300, 1302, 1305, 1307, 1309, 1311, 1313, 1315, 1316, 1318, 1321, 1322, 1323, 1324, 1325, 1328, 1331, 1334, 1337, 1340, 1343, 1346, 1349, 1352, 1355, 1358],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": false,
+                "calendar": "Weekday",
+                "startIndex": 30,
+                "startsHere": false,
+                "stops": [1321, 1323, 1324, 1325, 1327, 1328, 1330, 1333, 1335, 1337, 1339, 1341, 1343, 1344, 1346, 1349, 1350, 1351, 1352, 1353, 1356, 1359, 1362, 1365, 1368, 1371, 1374, 1377, 1380, 1383, 1386],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": false,
+                "calendar": "Weekday",
+                "startIndex": 30,
+                "startsHere": false,
+                "stops": [1338, 1340, 1341, 1342, 1344, 1345, 1347, 1350, 1352, 1354, 1356, 1358, 1360, 1361, 1363, 1366, 1367, 1368, 1369, 1370, 1373, 1376, 1379, 1382, 1385, 1388, 1391, 1394, 1397, 1400, 1403],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": false,
+                "calendar": "Weekday",
+                "startIndex": 30,
+                "startsHere": false,
+                "stops": [1362, 1364, 1365, 1366, 1368, 1369, 1371, 1374, 1376, 1378, 1380, 1382, 1384, 1385, 1387, 1390, 1391, 1392, 1393, 1394, 1397, 1400, 1403, 1406, 1409, 1412, 1415, 1418, 1421, 1424, 1427],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": false,
+                "calendar": "Weekday",
+                "startIndex": 30,
+                "startsHere": false,
+                "stops": [1383, 1385, 1386, 1387, 1389, 1390, 1392, 1395, 1397, 1399, 1401, 1403, 1405, 1406, 1408, 1411],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": false,
+                "calendar": "Weekday",
+                "startIndex": 30,
+                "startsHere": false,
+                "stops": [1407, 1409, 1410, 1411, 1413, 1414, 1416, 1419, 1421, 1423, 1425, 1427, 1429, 1430, 1432, 1435],
+                "terminates": true,
+                "type": "Local"
+            }
+        ],
+        "upHopTimesMinutes": [3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 1, 1, 1, 1, 3, 2, 1, 2, 2, 2, 2, 2, 3, 2, 1, 2, 1, 1, 2]
+    }
+]

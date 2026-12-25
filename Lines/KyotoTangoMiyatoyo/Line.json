@@ -1,0 +1,590 @@
+[
+    {
+        "colorHex": "#005BAC",
+        "delayInfo": {
+            "checkMethod": {
+                "en": "Check the Kyoto Tango Railway website for service updates.",
+                "ja": "京都丹後鉄道の公式サイトで運行情報をご確認ください。"
+            },
+            "statusPageURL": {
+                "en": "https://trains.willer.co.jp/",
+                "ja": "https://trains.willer.co.jp/"
+            },
+            "xAccount": null
+        },
+        "directions": [
+            {
+                "expressSaturdayHolidayRuns": [],
+                "expressWeekdayRuns": [],
+                "id": "static.RailDirection:KyotoTango.Miyatoyo.Toyooka",
+                "intermediateOrigins": [],
+                "isAscending": true,
+                "name": {
+                    "en": "For Toyooka",
+                    "ja": "豊岡方面",
+                    "ko": "토요오카 방면",
+                    "zh-Hans": "丰冈方向",
+                    "zh-Hant": "豐岡方向"
+                },
+                "saturdayHoliday": {
+                    "bands": [
+                        {
+                            "from": "06:00",
+                            "headwayMinutes": 60
+                        }
+                    ],
+                    "firstDeparture": "06:00",
+                    "lastDeparture": "23:00",
+                    "trainType": "Local"
+                },
+                "weekday": {
+                    "bands": [
+                        {
+                            "from": "06:00",
+                            "headwayMinutes": 60
+                        }
+                    ],
+                    "firstDeparture": "06:00",
+                    "lastDeparture": "23:00",
+                    "trainType": "Local"
+                }
+            },
+            {
+                "expressSaturdayHolidayRuns": [],
+                "expressWeekdayRuns": [],
+                "id": "static.RailDirection:KyotoTango.Miyatoyo.Miyazu",
+                "intermediateOrigins": [],
+                "isAscending": false,
+                "name": {
+                    "en": "For Miyazu",
+                    "ja": "宮津方面",
+                    "ko": "미야즈 방면",
+                    "zh-Hans": "宮津方向",
+                    "zh-Hant": "宮津方向"
+                },
+                "saturdayHoliday": {
+                    "bands": [
+                        {
+                            "from": "06:18",
+                            "headwayMinutes": 30
+                        },
+                        {
+                            "from": "07:29",
+                            "headwayMinutes": 60
+                        },
+                        {
+                            "from": "17:03",
+                            "headwayMinutes": 30
+                        },
+                        {
+                            "from": "18:59",
+                            "headwayMinutes": 60
+                        }
+                    ],
+                    "firstDeparture": "06:18",
+                    "lastDeparture": "22:21",
+                    "trainType": "Local"
+                },
+                "weekday": {
+                    "bands": [
+                        {
+                            "from": "06:18",
+                            "headwayMinutes": 30
+                        },
+                        {
+                            "from": "07:29",
+                            "headwayMinutes": 60
+                        },
+                        {
+                            "from": "17:03",
+                            "headwayMinutes": 30
+                        },
+                        {
+                            "from": "18:59",
+                            "headwayMinutes": 60
+                        }
+                    ],
+                    "firstDeparture": "06:18",
+                    "lastDeparture": "22:21",
+                    "trainType": "Local"
+                }
+            }
+        ],
+        "hopTimesMinutes": [3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3],
+        "id": "Railway:KyotoTango.Miyatoyo",
+        "isLoop": false,
+        "name": {
+            "en": "Kyoto Tango Railway Miyatoyo Line",
+            "ja": "京都丹後鉄道宮豊線",
+            "ko": "교토 탄고 철도 미야토요선",
+            "zh-Hans": "京都丹后铁道宫丰线",
+            "zh-Hant": "京都丹後鐵道宮豐線"
+        },
+        "operatorId": "Operator:KyotoTango",
+        "scheduleRevisions": [],
+        "stations": [
+            {
+                "id": "Station:KyotoTango.Miyatoyo.Miyazu",
+                "latitude": 35.53441,
+                "longitude": 135.199875,
+                "name": {
+                    "en": "Miyazu",
+                    "ja": "宮津",
+                    "ko": "미야즈",
+                    "zh-Hans": "宮津",
+                    "zh-Hant": "宮津"
+                },
+                "stationCode": ""
+            },
+            {
+                "id": "Station:KyotoTango.Miyatoyo.Amanohashidate",
+                "latitude": 35.557729,
+                "longitude": 135.182456,
+                "name": {
+                    "en": "Amanohashidate",
+                    "ja": "天橋立",
+                    "ko": "아마노하시다테",
+                    "zh-Hans": "天桥立",
+                    "zh-Hant": "天橋立"
+                },
+                "stationCode": "T15"
+            },
+            {
+                "id": "Station:KyotoTango.Miyatoyo.IwatakiGuchi",
+                "latitude": 35.55038,
+                "longitude": 135.151297,
+                "name": {
+                    "en": "Iwataki-guchi",
+                    "ja": "岩滝口",
+                    "ko": "이와타키구치",
+                    "zh-Hans": "岩泷口",
+                    "zh-Hant": "岩泷口"
+                },
+                "stationCode": "T16"
+            },
+            {
+                "id": "Station:KyotoTango.Miyatoyo.Yosano",
+                "latitude": 35.543516,
+                "longitude": 135.126469,
+                "name": {
+                    "en": "Yosano",
+                    "ja": "与謝野",
+                    "ko": "요사노",
+                    "zh-Hans": "与谢野",
+                    "zh-Hant": "與谢野"
+                },
+                "stationCode": "T17"
+            },
+            {
+                "id": "Station:KyotoTango.Miyatoyo.KyotangoOmiya",
+                "latitude": 35.579324,
+                "longitude": 135.093977,
+                "name": {
+                    "en": "Kyotango-omiya",
+                    "ja": "京丹後大宮",
+                    "ko": "쿄탄고오미야",
+                    "zh-Hans": "京丹后大宫",
+                    "zh-Hant": "京丹後大宮"
+                },
+                "stationCode": "T18"
+            },
+            {
+                "id": "Station:KyotoTango.Miyatoyo.Mineyama",
+                "latitude": 35.625928,
+                "longitude": 135.07214,
+                "name": {
+                    "en": "Mineyama",
+                    "ja": "峰山",
+                    "ko": "미네야마",
+                    "zh-Hans": "峰山",
+                    "zh-Hant": "峰山"
+                },
+                "stationCode": "T19"
+            },
+            {
+                "id": "Station:KyotoTango.Miyatoyo.Amino",
+                "latitude": 35.667342,
+                "longitude": 135.025599,
+                "name": {
+                    "en": "Amino",
+                    "ja": "網野",
+                    "ko": "아미노",
+                    "zh-Hans": "网野",
+                    "zh-Hant": "网野"
+                },
+                "stationCode": "T20"
+            },
+            {
+                "id": "Station:KyotoTango.Miyatoyo.YuhigauraKitsuOnsen",
+                "latitude": 35.650061,
+                "longitude": 134.972332,
+                "name": {
+                    "en": "Yuhigaura-kitsu-onsen",
+                    "ja": "夕日ヶ浦木津温泉",
+                    "ko": "유히가우라키츠온센",
+                    "zh-Hans": "夕日浦木津温泉",
+                    "zh-Hant": "夕日浦木津温泉"
+                },
+                "stationCode": "T21"
+            },
+            {
+                "id": "Station:KyotoTango.Miyatoyo.Shotenkyo",
+                "latitude": 35.630067,
+                "longitude": 134.928425,
+                "name": {
+                    "en": "Shotenkyo",
+                    "ja": "小天橋",
+                    "ko": "쇼텐쿄",
+                    "zh-Hans": "小天桥",
+                    "zh-Hant": "小天橋"
+                },
+                "stationCode": "T22"
+            },
+            {
+                "id": "Station:KyotoTango.Miyatoyo.Kabutoyama",
+                "latitude": 35.60685,
+                "longitude": 134.919769,
+                "name": {
+                    "en": "Kabutoyama",
+                    "ja": "かぶと山",
+                    "ko": "카부토야마",
+                    "zh-Hans": "兜山",
+                    "zh-Hant": "兜山"
+                },
+                "stationCode": "T23"
+            },
+            {
+                "id": "Station:KyotoTango.Miyatoyo.Kumihama",
+                "latitude": 35.60235,
+                "longitude": 134.894997,
+                "name": {
+                    "en": "Kumihama",
+                    "ja": "久美浜",
+                    "ko": "쿠미하마",
+                    "zh-Hans": "久美滨",
+                    "zh-Hant": "久美濱"
+                },
+                "stationCode": "T24"
+            },
+            {
+                "id": "Station:KyotoTango.Miyatoyo.KonotoriNoSato",
+                "latitude": 35.552816,
+                "longitude": 134.835391,
+                "name": {
+                    "en": "Konotori-no-sato",
+                    "ja": "コウノトリの郷",
+                    "ko": "코노토리노사토",
+                    "zh-Hans": "鹳之乡",
+                    "zh-Hant": "鹳之鄉"
+                },
+                "stationCode": "T25"
+            },
+            {
+                "id": "Station:KyotoTango.Miyatoyo.Toyooka",
+                "latitude": 35.544593,
+                "longitude": 134.813426,
+                "name": {
+                    "en": "Toyooka",
+                    "ja": "豊岡",
+                    "ko": "토요오카",
+                    "zh-Hans": "丰冈",
+                    "zh-Hant": "豐岡"
+                },
+                "stationCode": "T26"
+            }
+        ],
+        "stopPatterns": [],
+        "throughServices": [],
+        "timetableRuns": [
+            {
+                "ascending": false,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 12,
+                "startsHere": false,
+                "stops": [378, 383, 394, 398, 405, 412, 420, 428, 434, 443, 448, 453, 461],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": false,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 12,
+                "startsHere": false,
+                "stops": [402, 407, 418, 422, 429, 436, 444, 452, 458, 467, 472, 477, 485],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": false,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 12,
+                "startsHere": false,
+                "stops": [449, 454, 465, 469, 476, 483, 491, 499, 505, 514, 519, 524, 532],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": false,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 12,
+                "startsHere": false,
+                "stops": [523, 528, 539, 543, 550, 557, 565, 573, 579, 588, 593, 598, 606],
+                "terminates": true,
+                "type": "Rapid"
+            },
+            {
+                "ascending": false,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 12,
+                "startsHere": false,
+                "stops": [591, 596, 607, 611, 618, 625, 633, 641, 647, 656, 661, 666, 674],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": false,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 12,
+                "startsHere": false,
+                "stops": [654, 659, 670, 674, 681, 688, 696, 704, 710, 719, 724, 729, 737],
+                "terminates": true,
+                "type": "Rapid"
+            },
+            {
+                "ascending": false,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 12,
+                "startsHere": false,
+                "stops": [766, 771, 782, 786, 793, 800, 808, 816, 822, 831, 836, 841, 849],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": false,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 12,
+                "startsHere": false,
+                "stops": [891, 896, 907, 911, 918, 925, 933, 941, 947, 956, 961, 966, 974],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": false,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 12,
+                "startsHere": false,
+                "stops": [949, 954, 965, 969, 976, 983, 991, 999, 1005, 1014, 1019, 1024, 1032],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": false,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 12,
+                "startsHere": false,
+                "stops": [1006, 1011, 1022, 1026, 1033, 1040, 1048, 1056, 1062, 1071, 1076, 1081, 1089],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": false,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 12,
+                "startsHere": false,
+                "stops": [1023, 1028, 1039, 1043, 1050, 1057, 1065, 1073, 1079, 1088, 1093, 1098, 1106],
+                "terminates": true,
+                "type": "Rapid"
+            },
+            {
+                "ascending": false,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 12,
+                "startsHere": false,
+                "stops": [1076, 1081, 1092, 1096, 1103, 1110, 1118, 1126, 1132, 1141, 1146, 1151, 1159],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": false,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 12,
+                "startsHere": false,
+                "stops": [1139, 1144, 1155, 1159, 1166, 1173, 1181, 1189, 1195, 1204, 1209, 1214, 1222],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": false,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 12,
+                "startsHere": false,
+                "stops": [1216, 1221, 1232, 1236, 1243, 1250, 1258, 1266, 1272, 1281, 1286, 1291, 1299],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": false,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 12,
+                "startsHere": false,
+                "stops": [1272, 1277, 1288, 1292, 1299, 1306, 1314, 1322, 1328, 1337, 1342, 1347, 1355],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": false,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 12,
+                "startsHere": false,
+                "stops": [1341, 1346, 1357, 1361, 1368, 1375, 1383],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": false,
+                "calendar": "Weekday",
+                "startIndex": 12,
+                "startsHere": false,
+                "stops": [378, 383, 394, 398, 405, 412, 420, 428, 434, 443, 448, 453, 461],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": false,
+                "calendar": "Weekday",
+                "startIndex": 12,
+                "startsHere": false,
+                "stops": [402, 407, 418, 422, 429, 436, 444, 452, 458, 467, 472, 477, 485],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": false,
+                "calendar": "Weekday",
+                "startIndex": 12,
+                "startsHere": false,
+                "stops": [449, 454, 465, 469, 476, 483, 491, 499, 505, 514, 519, 524, 532],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": false,
+                "calendar": "Weekday",
+                "startIndex": 12,
+                "startsHere": false,
+                "stops": [523, 528, 539, 543, 550, 557, 565, 573, 579, 588, 593, 598, 606],
+                "terminates": true,
+                "type": "Rapid"
+            },
+            {
+                "ascending": false,
+                "calendar": "Weekday",
+                "startIndex": 12,
+                "startsHere": false,
+                "stops": [591, 596, 607, 611, 618, 625, 633, 641, 647, 656, 661, 666, 674],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": false,
+                "calendar": "Weekday",
+                "startIndex": 12,
+                "startsHere": false,
+                "stops": [654, 659, 670, 674, 681, 688, 696, 704, 710, 719, 724, 729, 737],
+                "terminates": true,
+                "type": "Rapid"
+            },
+            {
+                "ascending": false,
+                "calendar": "Weekday",
+                "startIndex": 12,
+                "startsHere": false,
+                "stops": [766, 771, 782, 786, 793, 800, 808, 816, 822, 831, 836, 841, 849],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": false,
+                "calendar": "Weekday",
+                "startIndex": 12,
+                "startsHere": false,
+                "stops": [891, 896, 907, 911, 918, 925, 933, 941, 947, 956, 961, 966, 974],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": false,
+                "calendar": "Weekday",
+                "startIndex": 12,
+                "startsHere": false,
+                "stops": [949, 954, 965, 969, 976, 983, 991, 999, 1005, 1014, 1019, 1024, 1032],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": false,
+                "calendar": "Weekday",
+                "startIndex": 12,
+                "startsHere": false,
+                "stops": [1006, 1011, 1022, 1026, 1033, 1040, 1048, 1056, 1062, 1071, 1076, 1081, 1089],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": false,
+                "calendar": "Weekday",
+                "startIndex": 12,
+                "startsHere": false,
+                "stops": [1023, 1028, 1039, 1043, 1050, 1057, 1065, 1073, 1079, 1088, 1093, 1098, 1106],
+                "terminates": true,
+                "type": "Rapid"
+            },
+            {
+                "ascending": false,
+                "calendar": "Weekday",
+                "startIndex": 12,
+                "startsHere": false,
+                "stops": [1076, 1081, 1092, 1096, 1103, 1110, 1118, 1126, 1132, 1141, 1146, 1151, 1159],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": false,
+                "calendar": "Weekday",
+                "startIndex": 12,
+                "startsHere": false,
+                "stops": [1139, 1144, 1155, 1159, 1166, 1173, 1181, 1189, 1195, 1204, 1209, 1214, 1222],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": false,
+                "calendar": "Weekday",
+                "startIndex": 12,
+                "startsHere": false,
+                "stops": [1216, 1221, 1232, 1236, 1243, 1250, 1258, 1266, 1272, 1281, 1286, 1291, 1299],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": false,
+                "calendar": "Weekday",
+                "startIndex": 12,
+                "startsHere": false,
+                "stops": [1272, 1277, 1288, 1292, 1299, 1306, 1314, 1322, 1328, 1337, 1342, 1347, 1355],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": false,
+                "calendar": "Weekday",
+                "startIndex": 12,
+                "startsHere": false,
+                "stops": [1341, 1346, 1357, 1361, 1368, 1375, 1383],
+                "terminates": true,
+                "type": "Local"
+            }
+        ],
+        "upHopTimesMinutes": [8, 5, 5, 9, 6, 8, 8, 7, 7, 4, 11, 5]
+    }
+]
