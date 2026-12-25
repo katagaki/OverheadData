@@ -1,0 +1,60 @@
+{
+    "id": "jrWest",
+    "nameJa": "JR西日本",
+    "nameEn": "JR West",
+    "colors": {
+        "letter": "#FFFFFF",
+        "plate": "lineColor"
+    },
+    "line": {
+        "layers": [
+            {
+                "shape": "rect",
+                "fill": "$plate"
+            }
+        ],
+        "color": "$letter",
+        "size": 21,
+        "minimumScaleFactor": 0.5,
+        "kerning": true,
+        "family": "Hind-Bold",
+        "sizeMulti": 18,
+        "insetH": 3.5,
+        "nudgeBase": 20,
+        "nudgeBaseMulti": 16.5
+    },
+    "station": {
+        "spacing": 0,
+        "rows": [
+            {
+                "kind": "prefix",
+                "sizeRatio": 0.56,
+                "family": "Hind-Bold",
+                "heightRatio": 0.42,
+                "offsetYRatio": 0.1,
+                "fullWidth": true
+            },
+            {
+                "kind": "number",
+                "sizeRatio": 0.8,
+                "family": "Hind-Bold",
+                "heightRatio": 0.58,
+                "offsetYRatio": -0.04,
+                "fullWidth": true
+            }
+        ],
+        "solo": {
+            "kind": "number",
+            "sizeRatio": 0.74,
+            "family": "Hind-Bold"
+        },
+        "layers": [
+            {
+                "shape": "rect",
+                "fill": "$plate"
+            }
+        ],
+        "color": "$letter",
+        "minimumScaleFactor": 0.6
+    }
+}

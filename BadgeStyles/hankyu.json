@@ -1,0 +1,71 @@
+{
+    "id": "hankyu",
+    "nameJa": "阪急電鉄",
+    "nameEn": "Hankyu",
+    "colors": {
+        "letter": "lineColor",
+        "core": "#FFFFFF",
+        "ring": "lineColor"
+    },
+    "line": {
+        "layers": [
+            {
+                "shape": "circle",
+                "fill": "$core"
+            }
+        ],
+        "overlays": [
+            {
+                "shape": "circle",
+                "stroke": "$ring",
+                "lineWidthRatio": 0.06
+            }
+        ],
+        "color": "$letter",
+        "size": 16,
+        "minimumScaleFactor": 0.5,
+        "kerning": true,
+        "family": "Hind",
+        "sizeMulti": 15.5,
+        "insetH": 4.5,
+        "nudgeBase": 14,
+        "nudgeBaseMulti": 14
+    },
+    "station": {
+        "spacing": 0,
+        "rows": [
+            {
+                "kind": "prefix",
+                "sizeRatio": 0.44,
+                "family": "Hind",
+                "heightRatio": 0.3,
+                "offsetYRatio": 0.05
+            },
+            {
+                "kind": "number",
+                "sizeRatio": 0.82,
+                "family": "Hind",
+                "heightRatio": 0.46,
+                "offsetYRatio": -0.02
+            }
+        ],
+        "layers": [
+            {
+                "shape": "rect",
+                "fill": "$core"
+            }
+        ],
+        "clip": {
+            "shape": "circle"
+        },
+        "overlays": [
+            {
+                "shape": "circle",
+                "stroke": "$ring",
+                "lineWidthRatio": 0.06
+            }
+        ],
+        "color": "$letter",
+        "minimumScaleFactor": 0.6
+    }
+}

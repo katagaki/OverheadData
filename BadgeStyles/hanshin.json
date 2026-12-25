@@ -1,0 +1,71 @@
+{
+    "id": "hanshin",
+    "nameJa": "阪神電鉄",
+    "nameEn": "Hanshin",
+    "colors": {
+        "letter": "lineColor",
+        "core": "#FFFFFF",
+        "ring": "lineColor"
+    },
+    "line": {
+        "layers": [
+            {
+                "shape": "circle",
+                "fill": "$core"
+            }
+        ],
+        "overlays": [
+            {
+                "shape": "circle",
+                "stroke": "$ring",
+                "lineWidthRatio": 0.075
+            }
+        ],
+        "color": "$letter",
+        "size": 16.5,
+        "minimumScaleFactor": 0.5,
+        "kerning": true,
+        "family": "Hind-Bold",
+        "sizeMulti": 16,
+        "insetH": 4.5,
+        "nudgeBase": 14,
+        "nudgeBaseMulti": 14
+    },
+    "station": {
+        "spacing": 0,
+        "rows": [
+            {
+                "kind": "prefix",
+                "sizeRatio": 0.46,
+                "family": "Hind-Bold",
+                "heightRatio": 0.31,
+                "offsetYRatio": 0.05
+            },
+            {
+                "kind": "number",
+                "sizeRatio": 0.82,
+                "family": "Hind-Bold",
+                "heightRatio": 0.46,
+                "offsetYRatio": -0.02
+            }
+        ],
+        "layers": [
+            {
+                "shape": "rect",
+                "fill": "$core"
+            }
+        ],
+        "clip": {
+            "shape": "circle"
+        },
+        "overlays": [
+            {
+                "shape": "circle",
+                "stroke": "$ring",
+                "lineWidthRatio": 0.075
+            }
+        ],
+        "color": "$letter",
+        "minimumScaleFactor": 0.6
+    }
+}
