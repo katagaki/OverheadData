@@ -14,9 +14,8 @@ Edit `Lines/<Line>/Line.json`, bump `VERSION` to name the release, then:
 
 `validate.swift` compiles the app's real models, so it needs an `Overhead`
 checkout beside this one (or `OVERHEAD_REPO` pointing at it). CI runs all three
-on pushes and pull requests to `main` (skipping Markdown, `.gitignore`, and
-`Scripts/Tohoku/**`-only changes), so a file the app could not read fails there
-rather than on a phone.
+on pushes and pull requests to `main` (skipping Markdown and `.gitignore`-only
+changes), so a file the app could not read fails there rather than on a phone.
 
 ## How the app reads it
 
