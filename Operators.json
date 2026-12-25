@@ -1640,6 +1640,229 @@
                 "url": "https://transit.yahoo.co.jp/diainfo/area/3"
             },
             "website": "https://www.senat.co.jp/"
+        },
+        {
+            "brandColorHex": "#0068B7",
+            "id": "Operator:OsakaMetro",
+            "name": {
+                "en": "Osaka Metro",
+                "ja": "Osaka Metro",
+                "ko": "오사카 메트로",
+                "zh-Hans": "大阪地铁",
+                "zh-Hant": "大阪地鐵"
+            },
+            "order": 64,
+            "searchTerms": ["Osaka Metro", "大阪メトロ", "おおさかめとろ", "大阪市営地下鉄"],
+            "serviceRule": {
+                "end": "</tr>",
+                "fieldEnd": "</td>",
+                "fieldStart": "</a></td><td>",
+                "format": "html",
+                "interval": 300,
+                "lineKeys": {
+                    "Railway:OsakaMetro.Chuo": "324",
+                    "Railway:OsakaMetro.Imazatosuji": "537",
+                    "Railway:OsakaMetro.Midosuji": "321",
+                    "Railway:OsakaMetro.NagahoriTsurumiRyokuchi": "327",
+                    "Railway:OsakaMetro.NankoPortTown": "320",
+                    "Railway:OsakaMetro.Sakaisuji": "326",
+                    "Railway:OsakaMetro.Sennichimae": "325",
+                    "Railway:OsakaMetro.Tanimachi": "322",
+                    "Railway:OsakaMetro.Yotsubashi": "323"
+                },
+                "sourceName": "Yahoo!乗換案内",
+                "start": "<tr><td><a href=\"/diainfo/{line}/0\">",
+                "statuses": {
+                    "一部運休": "partial",
+                    "列車遅延": "delayed",
+                    "平常運転": "normal",
+                    "運転変更": "disrupted",
+                    "運転状況": "disrupted",
+                    "運転見合わせ": "suspended"
+                },
+                "url": "https://transit.yahoo.co.jp/diainfo/area/6"
+            },
+            "website": "https://subway.osakametro.co.jp/"
+        },
+        {
+            "brandColorHex": "#E5171F",
+            "id": "Operator:KitaOsakaKyuko",
+            "name": {
+                "en": "Kita-Osaka Kyuko Railway",
+                "ja": "北大阪急行電鉄",
+                "ko": "기타오사카 급행 전철",
+                "zh-Hans": "北大阪急行电铁",
+                "zh-Hant": "北大阪急行電鐵"
+            },
+            "order": 65,
+            "searchTerms": ["北大阪急行", "きたおおさかきゅうこう", "きたきゅう", "Kita-Osaka Kyuko"],
+            "serviceRule": {
+                "end": "</tr>",
+                "fieldEnd": "</td>",
+                "fieldStart": "</a></td><td>",
+                "format": "html",
+                "interval": 300,
+                "lineKeys": {
+                    "Railway:KitaOsakaKyuko.Namboku": "349"
+                },
+                "sourceName": "Yahoo!乗換案内",
+                "start": "<tr><td><a href=\"/diainfo/{line}/0\">",
+                "statuses": {
+                    "一部運休": "partial",
+                    "列車遅延": "delayed",
+                    "平常運転": "normal",
+                    "運転変更": "disrupted",
+                    "運転状況": "disrupted",
+                    "運転見合わせ": "suspended"
+                },
+                "url": "https://transit.yahoo.co.jp/diainfo/area/6"
+            },
+            "website": "https://www.kita-kyu.co.jp/"
+        },
+        {
+            "brandColorHex": "#31A354",
+            "id": "Operator:KyotoSubway",
+            "name": {
+                "en": "Kyoto Municipal Subway",
+                "ja": "京都市営地下鉄",
+                "ko": "교토 시영 지하철",
+                "zh-Hans": "京都市营地铁",
+                "zh-Hant": "京都市營地鐵"
+            },
+            "order": 66,
+            "searchTerms": ["京都市営地下鉄", "京都市交通局", "きょうと", "Kyoto Subway"],
+            "serviceRule": {
+                "end": "</tr>",
+                "fieldEnd": "</td>",
+                "fieldStart": "</a></td><td>",
+                "format": "html",
+                "interval": 300,
+                "lineKeys": {
+                    "Railway:KyotoSubway.Karasuma": "318",
+                    "Railway:KyotoSubway.Tozai": "319"
+                },
+                "sourceName": "Yahoo!乗換案内",
+                "start": "<tr><td><a href=\"/diainfo/{line}/0\">",
+                "statuses": {
+                    "一部運休": "partial",
+                    "列車遅延": "delayed",
+                    "平常運転": "normal",
+                    "運転変更": "disrupted",
+                    "運転状況": "disrupted",
+                    "運転見合わせ": "suspended"
+                },
+                "url": "https://transit.yahoo.co.jp/diainfo/area/6"
+            },
+            "website": "https://www.city.kyoto.lg.jp/kotsu/"
+        },
+        {
+            "brandColorHex": "#009944",
+            "id": "Operator:KobeSubway",
+            "name": {
+                "en": "Kobe Municipal Subway",
+                "ja": "神戸市営地下鉄",
+                "ko": "고베 시영 지하철",
+                "zh-Hans": "神户市营地铁",
+                "zh-Hant": "神戶市營地鐵"
+            },
+            "order": 67,
+            "searchTerms": ["神戸市営地下鉄", "神戸市交通局", "こうべ", "Kobe Subway"],
+            "serviceRule": {
+                "end": "</tr>",
+                "fieldEnd": "</td>",
+                "fieldStart": "</a></td><td>",
+                "format": "html",
+                "interval": 300,
+                "lineKeys": {
+                    "Railway:KobeSubway.Kaigan": "329",
+                    "Railway:KobeSubway.SeishinYamate": "328"
+                },
+                "sourceName": "Yahoo!乗換案内",
+                "start": "<tr><td><a href=\"/diainfo/{line}/0\">",
+                "statuses": {
+                    "一部運休": "partial",
+                    "列車遅延": "delayed",
+                    "平常運転": "normal",
+                    "運転変更": "disrupted",
+                    "運転状況": "disrupted",
+                    "運転見合わせ": "suspended"
+                },
+                "url": "https://transit.yahoo.co.jp/diainfo/area/6"
+            },
+            "website": "https://kotsu.city.kobe.lg.jp/subway/"
+        },
+        {
+            "brandColorHex": "#005BAC",
+            "id": "Operator:OsakaMonorail",
+            "name": {
+                "en": "Osaka Monorail",
+                "ja": "大阪モノレール",
+                "ko": "오사카 모노레일",
+                "zh-Hans": "大阪单轨电车",
+                "zh-Hant": "大阪單軌電車"
+            },
+            "order": 68,
+            "searchTerms": ["大阪モノレール", "おおさかものれーる", "Osaka Monorail"],
+            "serviceRule": {
+                "end": "</tr>",
+                "fieldEnd": "</td>",
+                "fieldStart": "</a></td><td>",
+                "format": "html",
+                "interval": 300,
+                "lineKeys": {
+                    "Railway:OsakaMonorail.Main": "380",
+                    "Railway:OsakaMonorail.Saito": "380"
+                },
+                "sourceName": "Yahoo!乗換案内",
+                "start": "<tr><td><a href=\"/diainfo/{line}/0\">",
+                "statuses": {
+                    "一部運休": "partial",
+                    "列車遅延": "delayed",
+                    "平常運転": "normal",
+                    "運転変更": "disrupted",
+                    "運転状況": "disrupted",
+                    "運転見合わせ": "suspended"
+                },
+                "url": "https://transit.yahoo.co.jp/diainfo/area/6"
+            },
+            "website": "https://www.osaka-monorail.co.jp/"
+        },
+        {
+            "brandColorHex": "#009E60",
+            "id": "Operator:KobeNewTransit",
+            "name": {
+                "en": "Kobe New Transit",
+                "ja": "神戸新交通",
+                "ko": "고베 신교통",
+                "zh-Hans": "神户新交通",
+                "zh-Hant": "神戶新交通"
+            },
+            "order": 69,
+            "searchTerms": ["神戸新交通", "ポートライナー", "六甲ライナー", "Kobe New Transit"],
+            "serviceRule": {
+                "end": "</tr>",
+                "fieldEnd": "</td>",
+                "fieldStart": "</a></td><td>",
+                "format": "html",
+                "interval": 300,
+                "lineKeys": {
+                    "Railway:KobeNewTransit.PortLiner": "384",
+                    "Railway:KobeNewTransit.PortLinerKitafuto": "384",
+                    "Railway:KobeNewTransit.RokkoLiner": "385"
+                },
+                "sourceName": "Yahoo!乗換案内",
+                "start": "<tr><td><a href=\"/diainfo/{line}/0\">",
+                "statuses": {
+                    "一部運休": "partial",
+                    "列車遅延": "delayed",
+                    "平常運転": "normal",
+                    "運転変更": "disrupted",
+                    "運転状況": "disrupted",
+                    "運転見合わせ": "suspended"
+                },
+                "url": "https://transit.yahoo.co.jp/diainfo/area/6"
+            },
+            "website": "https://www.knt-liner.co.jp/"
         }
     ]
 }
