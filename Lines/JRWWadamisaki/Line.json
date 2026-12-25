@@ -1,0 +1,725 @@
+[
+    {
+        "colorHex": "#0072BC",
+        "delayInfo": {
+            "checkMethod": {
+                "en": "Check the JR-West Train Operation Information page.",
+                "ja": "JR西日本の列車運行情報ページで確認できます。"
+            },
+            "statusPageURL": {
+                "en": "https://trafficinfo.westjr.co.jp/en/kinki.html",
+                "ja": "https://trafficinfo.westjr.co.jp/kinki.html"
+            },
+            "xAccount": null
+        },
+        "directions": [
+            {
+                "expressSaturdayHolidayRuns": [],
+                "expressWeekdayRuns": [],
+                "id": "static.RailDirection:JR-West.Wadamisaki.Wadamisaki",
+                "intermediateOrigins": [],
+                "isAscending": true,
+                "name": {
+                    "en": "For Wadamisaki",
+                    "ja": "和田岬方面",
+                    "ko": "와다미사키 방면",
+                    "zh-Hans": "和田岬方向",
+                    "zh-Hant": "和田岬方向"
+                },
+                "saturdayHoliday": {
+                    "bands": [
+                        {
+                            "from": "07:03",
+                            "headwayMinutes": 15
+                        },
+                        {
+                            "from": "08:26",
+                            "headwayMinutes": 30
+                        },
+                        {
+                            "from": "19:20",
+                            "headwayMinutes": 60
+                        }
+                    ],
+                    "firstDeparture": "07:03",
+                    "lastDeparture": "20:05",
+                    "trainType": "Local"
+                },
+                "weekday": {
+                    "bands": [
+                        {
+                            "from": "06:45",
+                            "headwayMinutes": 60
+                        },
+                        {
+                            "from": "07:03",
+                            "headwayMinutes": 20
+                        },
+                        {
+                            "from": "08:02",
+                            "headwayMinutes": 30
+                        },
+                        {
+                            "from": "09:11",
+                            "headwayMinutes": 60
+                        },
+                        {
+                            "from": "17:16",
+                            "headwayMinutes": 20
+                        },
+                        {
+                            "from": "18:16",
+                            "headwayMinutes": 30
+                        },
+                        {
+                            "from": "19:22",
+                            "headwayMinutes": 60
+                        },
+                        {
+                            "from": "20:06",
+                            "headwayMinutes": 30
+                        },
+                        {
+                            "from": "21:55",
+                            "headwayMinutes": 60
+                        }
+                    ],
+                    "firstDeparture": "06:45",
+                    "lastDeparture": "21:55",
+                    "trainType": "Local"
+                }
+            },
+            {
+                "expressSaturdayHolidayRuns": [],
+                "expressWeekdayRuns": [],
+                "id": "static.RailDirection:JR-West.Wadamisaki.Hyogo",
+                "intermediateOrigins": [],
+                "isAscending": false,
+                "name": {
+                    "en": "For Hyogo",
+                    "ja": "兵庫方面",
+                    "ko": "효고 방면",
+                    "zh-Hans": "兵库方向",
+                    "zh-Hant": "兵庫方向"
+                },
+                "saturdayHoliday": {
+                    "bands": [
+                        {
+                            "from": "07:11",
+                            "headwayMinutes": 20
+                        },
+                        {
+                            "from": "17:26",
+                            "headwayMinutes": 30
+                        },
+                        {
+                            "from": "19:33",
+                            "headwayMinutes": 60
+                        }
+                    ],
+                    "firstDeparture": "07:11",
+                    "lastDeparture": "20:33",
+                    "trainType": "Local"
+                },
+                "weekday": {
+                    "bands": [
+                        {
+                            "from": "06:53",
+                            "headwayMinutes": 60
+                        },
+                        {
+                            "from": "07:11",
+                            "headwayMinutes": 20
+                        },
+                        {
+                            "from": "08:12",
+                            "headwayMinutes": 30
+                        },
+                        {
+                            "from": "09:25",
+                            "headwayMinutes": 60
+                        },
+                        {
+                            "from": "17:25",
+                            "headwayMinutes": 30
+                        },
+                        {
+                            "from": "20:31",
+                            "headwayMinutes": 60
+                        }
+                    ],
+                    "firstDeparture": "06:53",
+                    "lastDeparture": "22:04",
+                    "trainType": "Local"
+                }
+            }
+        ],
+        "hopTimesMinutes": [4],
+        "id": "Railway:JR-West.Wadamisaki",
+        "isLoop": false,
+        "name": {
+            "en": "JR Wadamisaki Line",
+            "ja": "和田岬線",
+            "ko": "와다미사키선",
+            "zh-Hans": "和田岬线",
+            "zh-Hant": "和田岬線"
+        },
+        "operatorId": "Operator:JR-West",
+        "scheduleRevisions": [],
+        "stations": [
+            {
+                "id": "Station:JR-West.Wadamisaki.Hyogo",
+                "latitude": 34.668343,
+                "longitude": 135.164706,
+                "name": {
+                    "en": "Hyogo",
+                    "ja": "兵庫",
+                    "ko": "효고",
+                    "zh-Hans": "兵库",
+                    "zh-Hant": "兵庫"
+                },
+                "stationCode": ""
+            },
+            {
+                "id": "Station:JR-West.Wadamisaki.Wadamisaki",
+                "latitude": 34.657278,
+                "longitude": 135.174268,
+                "name": {
+                    "en": "Wadamisaki",
+                    "ja": "和田岬",
+                    "ko": "와다미사키",
+                    "zh-Hans": "和田岬",
+                    "zh-Hant": "和田岬"
+                },
+                "stationCode": ""
+            }
+        ],
+        "stopPatterns": [],
+        "throughServices": [],
+        "timetableRuns": [
+            {
+                "ascending": true,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [423, 427],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [441, 445],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [459, 463],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [478, 482],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [506, 510],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [526, 530],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [1035, 1039],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [1055, 1059],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [1085, 1089],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [1115, 1119],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [1160, 1164],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [1205, 1209],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": false,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 1,
+                "startsHere": false,
+                "stops": [431, 436],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": false,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 1,
+                "startsHere": false,
+                "stops": [449, 454],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": false,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 1,
+                "startsHere": false,
+                "stops": [468, 473],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": false,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 1,
+                "startsHere": false,
+                "stops": [487, 492],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": false,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 1,
+                "startsHere": false,
+                "stops": [515, 520],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": false,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 1,
+                "startsHere": false,
+                "stops": [535, 540],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": false,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 1,
+                "startsHere": false,
+                "stops": [1046, 1051],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": false,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 1,
+                "startsHere": false,
+                "stops": [1068, 1073],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": false,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 1,
+                "startsHere": false,
+                "stops": [1098, 1103],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": false,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 1,
+                "startsHere": false,
+                "stops": [1128, 1133],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": false,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 1,
+                "startsHere": false,
+                "stops": [1173, 1178],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": false,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 1,
+                "startsHere": false,
+                "stops": [1233, 1238],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [405, 409],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [423, 427],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [441, 445],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [459, 463],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [482, 486],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [513, 517],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [551, 555],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [1000, 1004],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [1036, 1040],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [1054, 1058],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [1072, 1076],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [1096, 1100],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [1128, 1132],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [1162, 1166],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [1206, 1210],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [1246, 1250],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [1315, 1319],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": false,
+                "calendar": "Weekday",
+                "startIndex": 1,
+                "startsHere": false,
+                "stops": [413, 418],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": false,
+                "calendar": "Weekday",
+                "startIndex": 1,
+                "startsHere": false,
+                "stops": [431, 436],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": false,
+                "calendar": "Weekday",
+                "startIndex": 1,
+                "startsHere": false,
+                "stops": [449, 454],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": false,
+                "calendar": "Weekday",
+                "startIndex": 1,
+                "startsHere": false,
+                "stops": [467, 472],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": false,
+                "calendar": "Weekday",
+                "startIndex": 1,
+                "startsHere": false,
+                "stops": [492, 497],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": false,
+                "calendar": "Weekday",
+                "startIndex": 1,
+                "startsHere": false,
+                "stops": [523, 528],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": false,
+                "calendar": "Weekday",
+                "startIndex": 1,
+                "startsHere": false,
+                "stops": [565, 570],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": false,
+                "calendar": "Weekday",
+                "startIndex": 1,
+                "startsHere": false,
+                "stops": [1009, 1014],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": false,
+                "calendar": "Weekday",
+                "startIndex": 1,
+                "startsHere": false,
+                "stops": [1045, 1050],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": false,
+                "calendar": "Weekday",
+                "startIndex": 1,
+                "startsHere": false,
+                "stops": [1063, 1068],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": false,
+                "calendar": "Weekday",
+                "startIndex": 1,
+                "startsHere": false,
+                "stops": [1082, 1087],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": false,
+                "calendar": "Weekday",
+                "startIndex": 1,
+                "startsHere": false,
+                "stops": [1114, 1119],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": false,
+                "calendar": "Weekday",
+                "startIndex": 1,
+                "startsHere": false,
+                "stops": [1147, 1152],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": false,
+                "calendar": "Weekday",
+                "startIndex": 1,
+                "startsHere": false,
+                "stops": [1191, 1196],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": false,
+                "calendar": "Weekday",
+                "startIndex": 1,
+                "startsHere": false,
+                "stops": [1231, 1236],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": false,
+                "calendar": "Weekday",
+                "startIndex": 1,
+                "startsHere": false,
+                "stops": [1264, 1269],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": false,
+                "calendar": "Weekday",
+                "startIndex": 1,
+                "startsHere": false,
+                "stops": [1324, 1329],
+                "terminates": true,
+                "type": "Local"
+            }
+        ],
+        "upHopTimesMinutes": [5]
+    }
+]

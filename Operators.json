@@ -2184,6 +2184,61 @@
                 "url": "https://transit.yahoo.co.jp/diainfo/area/6"
             },
             "website": "https://www.kintetsu.co.jp/"
+        },
+        {
+            "brandColorHex": "#0072BC",
+            "id": "Operator:JR-West",
+            "name": {
+                "en": "JR West",
+                "ja": "JR西日本",
+                "ko": "JR서일본",
+                "zh-Hans": "JR西日本",
+                "zh-Hant": "JR西日本"
+            },
+            "order": 78,
+            "searchTerms": ["JR West", "JR西日本", "ジェイアール西日本", "アーバンネットワーク"],
+            "serviceRule": {
+                "end": "</tr>",
+                "fieldEnd": "</td>",
+                "fieldStart": "</a></td><td>",
+                "format": "html",
+                "interval": 300,
+                "lineKeys": {
+                    "Railway:JR-West.Bantan": "336",
+                    "Railway:JR-West.Biwako": "266",
+                    "Railway:JR-West.Gakkentoshi": "271",
+                    "Railway:JR-West.Hagoromo": "274",
+                    "Railway:JR-West.Hanwa": "274",
+                    "Railway:JR-West.Kakogawa": "334",
+                    "Railway:JR-West.KansaiAirport": "282",
+                    "Railway:JR-West.Kobe": "273",
+                    "Railway:JR-West.Kosai": "268",
+                    "Railway:JR-West.Kusatsu": "269",
+                    "Railway:JR-West.Kyoto": "267",
+                    "Railway:JR-West.Nara": "279",
+                    "Railway:JR-West.OsakaHigashi": "584",
+                    "Railway:JR-West.OsakaLoop": "263",
+                    "Railway:JR-West.Sagano": "270",
+                    "Railway:JR-West.Takarazuka": "265",
+                    "Railway:JR-West.Tozai": "272",
+                    "Railway:JR-West.Wadamisaki": "273",
+                    "Railway:JR-West.Wakayama": "281",
+                    "Railway:JR-West.Yamatoji": "277",
+                    "Railway:JR-West.Yumesaki": "264"
+                },
+                "sourceName": "Yahoo!乗換案内",
+                "start": "<tr><td><a href=\"/diainfo/{line}/0\">",
+                "statuses": {
+                    "一部運休": "partial",
+                    "列車遅延": "delayed",
+                    "平常運転": "normal",
+                    "運転変更": "disrupted",
+                    "運転状況": "disrupted",
+                    "運転見合わせ": "suspended"
+                },
+                "url": "https://transit.yahoo.co.jp/diainfo/area/6"
+            },
+            "website": "https://www.westjr.co.jp/"
         }
     ]
 }
