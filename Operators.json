@@ -2206,19 +2206,24 @@
                 "lineKeys": {
                     "Railway:JR-West.Bantan": "336",
                     "Railway:JR-West.Biwako": "266",
+                    "Railway:JR-West.Fukuchiyama": "490",
                     "Railway:JR-West.Gakkentoshi": "271",
                     "Railway:JR-West.Hagoromo": "274",
                     "Railway:JR-West.Hanwa": "274",
                     "Railway:JR-West.Kakogawa": "334",
                     "Railway:JR-West.KansaiAirport": "282",
+                    "Railway:JR-West.Kinokuni": "333",
+                    "Railway:JR-West.KiseiWakayama": "333",
                     "Railway:JR-West.Kobe": "273",
                     "Railway:JR-West.Kosai": "268",
                     "Railway:JR-West.Kusatsu": "269",
                     "Railway:JR-West.Kyoto": "267",
+                    "Railway:JR-West.Maizuru": "338",
                     "Railway:JR-West.Nara": "279",
                     "Railway:JR-West.OsakaHigashi": "584",
                     "Railway:JR-West.OsakaLoop": "263",
                     "Railway:JR-West.Sagano": "270",
+                    "Railway:JR-West.SaninSonobe": "547",
                     "Railway:JR-West.Takarazuka": "265",
                     "Railway:JR-West.Tozai": "272",
                     "Railway:JR-West.Wadamisaki": "273",
@@ -2239,6 +2244,363 @@
                 "url": "https://transit.yahoo.co.jp/diainfo/area/6"
             },
             "website": "https://www.westjr.co.jp/"
+        },
+        {
+            "brandColorHex": "#E60012",
+            "id": "Operator:Ohmi",
+            "name": {
+                "en": "Ohmi Railway",
+                "ja": "近江鉄道",
+                "ko": "오미 철도",
+                "zh-Hans": "近江铁道",
+                "zh-Hant": "近江鐵道"
+            },
+            "order": 79,
+            "searchTerms": ["近江鉄道", "おうみてつどう", "Ohmi"],
+            "serviceRule": {
+                "end": "</tr>",
+                "fieldEnd": "</td>",
+                "fieldStart": "</a></td><td>",
+                "format": "html",
+                "interval": 300,
+                "lineKeys": {
+                    "Railway:Ohmi.Main": "364",
+                    "Railway:Ohmi.Taga": "364",
+                    "Railway:Ohmi.Yokaichi": "364"
+                },
+                "sourceName": "Yahoo!乗換案内",
+                "start": "<tr><td><a href=\"/diainfo/{line}/0\">",
+                "statuses": {
+                    "一部運休": "partial",
+                    "列車遅延": "delayed",
+                    "平常運転": "normal",
+                    "運転変更": "disrupted",
+                    "運転状況": "disrupted",
+                    "運転見合わせ": "suspended"
+                },
+                "url": "https://transit.yahoo.co.jp/diainfo/area/6"
+            },
+            "website": "https://www.ohmitetudo.co.jp/"
+        },
+        {
+            "brandColorHex": "#008B45",
+            "id": "Operator:Shigaraki",
+            "name": {
+                "en": "Shigaraki Kogen Railway",
+                "ja": "信楽高原鐵道",
+                "ko": "시가라키 고원 철도",
+                "zh-Hans": "信乐高原铁道",
+                "zh-Hant": "信樂高原鐵道"
+            },
+            "order": 80,
+            "searchTerms": ["信楽高原鐵道", "しがらき", "Shigaraki"],
+            "serviceRule": {
+                "end": "</tr>",
+                "fieldEnd": "</td>",
+                "fieldStart": "</a></td><td>",
+                "format": "html",
+                "interval": 300,
+                "lineKeys": {
+                    "Railway:Shigaraki.Shigaraki": "376"
+                },
+                "sourceName": "Yahoo!乗換案内",
+                "start": "<tr><td><a href=\"/diainfo/{line}/0\">",
+                "statuses": {
+                    "一部運休": "partial",
+                    "列車遅延": "delayed",
+                    "平常運転": "normal",
+                    "運転変更": "disrupted",
+                    "運転状況": "disrupted",
+                    "運転見合わせ": "suspended"
+                },
+                "url": "https://transit.yahoo.co.jp/diainfo/area/6"
+            },
+            "website": "https://koka-skr.co.jp/"
+        },
+        {
+            "brandColorHex": "#008B45",
+            "id": "Operator:Eizan",
+            "name": {
+                "en": "Eizan Electric Railway",
+                "ja": "叡山電鉄",
+                "ko": "에이잔 전철",
+                "zh-Hans": "叡山电铁",
+                "zh-Hant": "叡山電鐵"
+            },
+            "order": 81,
+            "searchTerms": ["叡山電鉄", "叡電", "えいでん", "Eizan"],
+            "serviceRule": {
+                "end": "</tr>",
+                "fieldEnd": "</td>",
+                "fieldStart": "</a></td><td>",
+                "format": "html",
+                "interval": 300,
+                "lineKeys": {
+                    "Railway:Eizan.Kurama": "360",
+                    "Railway:Eizan.Main": "360"
+                },
+                "sourceName": "Yahoo!乗換案内",
+                "start": "<tr><td><a href=\"/diainfo/{line}/0\">",
+                "statuses": {
+                    "一部運休": "partial",
+                    "列車遅延": "delayed",
+                    "平常運転": "normal",
+                    "運転変更": "disrupted",
+                    "運転状況": "disrupted",
+                    "運転見合わせ": "suspended"
+                },
+                "url": "https://transit.yahoo.co.jp/diainfo/area/6"
+            },
+            "website": "https://eizandensha.co.jp/"
+        },
+        {
+            "brandColorHex": "#005BAC",
+            "id": "Operator:KyotoTango",
+            "name": {
+                "en": "Kyoto Tango Railway",
+                "ja": "京都丹後鉄道",
+                "ko": "교토 탄고 철도",
+                "zh-Hans": "京都丹后铁道",
+                "zh-Hant": "京都丹後鐵道"
+            },
+            "order": 82,
+            "searchTerms": ["京都丹後鉄道", "丹鉄", "たんてつ", "Kyoto Tango"],
+            "serviceRule": {
+                "end": "</tr>",
+                "fieldEnd": "</td>",
+                "fieldStart": "</a></td><td>",
+                "format": "html",
+                "interval": 300,
+                "lineKeys": {
+                    "Railway:KyotoTango.Miyafuku": "374",
+                    "Railway:KyotoTango.Miyamai": "375",
+                    "Railway:KyotoTango.Miyatoyo": "375"
+                },
+                "sourceName": "Yahoo!乗換案内",
+                "start": "<tr><td><a href=\"/diainfo/{line}/0\">",
+                "statuses": {
+                    "一部運休": "partial",
+                    "列車遅延": "delayed",
+                    "平常運転": "normal",
+                    "運転変更": "disrupted",
+                    "運転状況": "disrupted",
+                    "運転見合わせ": "suspended"
+                },
+                "url": "https://transit.yahoo.co.jp/diainfo/area/6"
+            },
+            "website": "https://trains.willer.co.jp/"
+        },
+        {
+            "brandColorHex": "#7B3F98",
+            "id": "Operator:Randen",
+            "name": {
+                "en": "Keifuku Electric Railroad (Randen)",
+                "ja": "嵐電",
+                "ko": "란덴",
+                "zh-Hans": "岚电",
+                "zh-Hant": "嵐電"
+            },
+            "order": 83,
+            "searchTerms": ["嵐電", "京福電気鉄道", "らんでん", "Randen"],
+            "serviceRule": {
+                "end": "</tr>",
+                "fieldEnd": "</td>",
+                "fieldStart": "</a></td><td>",
+                "format": "html",
+                "interval": 300,
+                "lineKeys": {
+                    "Railway:Randen.Arashiyama": "358",
+                    "Railway:Randen.Kitano": "358"
+                },
+                "sourceName": "Yahoo!乗換案内",
+                "start": "<tr><td><a href=\"/diainfo/{line}/0\">",
+                "statuses": {
+                    "一部運休": "partial",
+                    "列車遅延": "delayed",
+                    "平常運転": "normal",
+                    "運転変更": "disrupted",
+                    "運転状況": "disrupted",
+                    "運転見合わせ": "suspended"
+                },
+                "url": "https://transit.yahoo.co.jp/diainfo/area/6"
+            },
+            "website": "https://www.keifuku.co.jp/"
+        },
+        {
+            "brandColorHex": "#E60012",
+            "id": "Operator:Mizuma",
+            "name": {
+                "en": "Mizuma Railway",
+                "ja": "水間鉄道",
+                "ko": "미즈마 철도",
+                "zh-Hans": "水间铁道",
+                "zh-Hant": "水間鐵道"
+            },
+            "order": 84,
+            "searchTerms": ["水間鉄道", "みずま", "Mizuma"],
+            "serviceRule": {
+                "end": "</tr>",
+                "fieldEnd": "</td>",
+                "fieldStart": "</a></td><td>",
+                "format": "html",
+                "interval": 300,
+                "lineKeys": {
+                    "Railway:Mizuma.Mizuma": "367"
+                },
+                "sourceName": "Yahoo!乗換案内",
+                "start": "<tr><td><a href=\"/diainfo/{line}/0\">",
+                "statuses": {
+                    "一部運休": "partial",
+                    "列車遅延": "delayed",
+                    "平常運転": "normal",
+                    "運転変更": "disrupted",
+                    "運転状況": "disrupted",
+                    "運転見合わせ": "suspended"
+                },
+                "url": "https://transit.yahoo.co.jp/diainfo/area/6"
+            },
+            "website": "https://www.suitetsu.com/"
+        },
+        {
+            "brandColorHex": "#008B45",
+            "id": "Operator:Hankai",
+            "name": {
+                "en": "Hankai Tramway",
+                "ja": "阪堺電気軌道",
+                "ko": "한카이 전기 궤도",
+                "zh-Hans": "阪堺电气轨道",
+                "zh-Hant": "阪堺電氣軌道"
+            },
+            "order": 85,
+            "searchTerms": ["阪堺", "ちん電", "はんかい", "Hankai"],
+            "serviceRule": {
+                "end": "</tr>",
+                "fieldEnd": "</td>",
+                "fieldStart": "</a></td><td>",
+                "format": "html",
+                "interval": 300,
+                "lineKeys": {
+                    "Railway:Hankai.Main": "362",
+                    "Railway:Hankai.Uemachi": "362"
+                },
+                "sourceName": "Yahoo!乗換案内",
+                "start": "<tr><td><a href=\"/diainfo/{line}/0\">",
+                "statuses": {
+                    "一部運休": "partial",
+                    "列車遅延": "delayed",
+                    "平常運転": "normal",
+                    "運転変更": "disrupted",
+                    "運転状況": "disrupted",
+                    "運転見合わせ": "suspended"
+                },
+                "url": "https://transit.yahoo.co.jp/diainfo/area/6"
+            },
+            "website": "https://www.hankai.co.jp/"
+        },
+        {
+            "brandColorHex": "#008B45",
+            "id": "Operator:Hojo",
+            "name": {
+                "en": "Hojo Railway",
+                "ja": "北条鉄道",
+                "ko": "호조 철도",
+                "zh-Hans": "北条铁道",
+                "zh-Hant": "北條鐵道"
+            },
+            "order": 86,
+            "searchTerms": ["北条鉄道", "ほうじょう", "Hojo"],
+            "serviceRule": {
+                "end": "</tr>",
+                "fieldEnd": "</td>",
+                "fieldStart": "</a></td><td>",
+                "format": "html",
+                "interval": 300,
+                "lineKeys": {
+                    "Railway:Hojo.Hojo": "377"
+                },
+                "sourceName": "Yahoo!乗換案内",
+                "start": "<tr><td><a href=\"/diainfo/{line}/0\">",
+                "statuses": {
+                    "一部運休": "partial",
+                    "列車遅延": "delayed",
+                    "平常運転": "normal",
+                    "運転変更": "disrupted",
+                    "運転状況": "disrupted",
+                    "運転見合わせ": "suspended"
+                },
+                "url": "https://transit.yahoo.co.jp/diainfo/area/6"
+            },
+            "website": "http://www.hojorailway.jp/"
+        },
+        {
+            "brandColorHex": "#F39800",
+            "id": "Operator:Kishu",
+            "name": {
+                "en": "Kishu Railway",
+                "ja": "紀州鉄道",
+                "ko": "기슈 철도",
+                "zh-Hans": "纪州铁道",
+                "zh-Hant": "紀州鐵道"
+            },
+            "order": 87,
+            "searchTerms": ["紀州鉄道", "きしゅう", "Kishu"],
+            "serviceRule": {
+                "end": "</tr>",
+                "fieldEnd": "</td>",
+                "fieldStart": "</a></td><td>",
+                "format": "html",
+                "interval": 300,
+                "lineKeys": {
+                    "Railway:Kishu.Kishu": "369"
+                },
+                "sourceName": "Yahoo!乗換案内",
+                "start": "<tr><td><a href=\"/diainfo/{line}/0\">",
+                "statuses": {
+                    "一部運休": "partial",
+                    "列車遅延": "delayed",
+                    "平常運転": "normal",
+                    "運転変更": "disrupted",
+                    "運転状況": "disrupted",
+                    "運転見合わせ": "suspended"
+                },
+                "url": "https://transit.yahoo.co.jp/diainfo/area/6"
+            },
+            "website": "https://kishu-railway.com/"
+        },
+        {
+            "brandColorHex": "#E60012",
+            "id": "Operator:WakayamaElectric",
+            "name": {
+                "en": "Wakayama Electric Railway",
+                "ja": "和歌山電鐵",
+                "ko": "와카야마 전철",
+                "zh-Hans": "和歌山电铁",
+                "zh-Hant": "和歌山電鐵"
+            },
+            "order": 88,
+            "searchTerms": ["和歌山電鐵", "貴志川線", "わかやま", "Wakayama Electric"],
+            "serviceRule": {
+                "end": "</tr>",
+                "fieldEnd": "</td>",
+                "fieldStart": "</a></td><td>",
+                "format": "html",
+                "interval": 300,
+                "lineKeys": {
+                    "Railway:WakayamaElectric.Kishigawa": "583"
+                },
+                "sourceName": "Yahoo!乗換案内",
+                "start": "<tr><td><a href=\"/diainfo/{line}/0\">",
+                "statuses": {
+                    "一部運休": "partial",
+                    "列車遅延": "delayed",
+                    "平常運転": "normal",
+                    "運転変更": "disrupted",
+                    "運転状況": "disrupted",
+                    "運転見合わせ": "suspended"
+                },
+                "url": "https://transit.yahoo.co.jp/diainfo/area/6"
+            },
+            "website": "https://wakayama-dentetsu.co.jp/"
         }
     ]
 }
