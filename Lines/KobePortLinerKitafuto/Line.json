@@ -1,0 +1,3903 @@
+[
+    {
+        "colorHex": "#009E60",
+        "delayInfo": {
+            "checkMethod": {
+                "en": "Check the Kobe New Transit website for service updates on Port Liner and Rokko Liner.",
+                "ja": "神戸新交通の公式サイトでポートライナー・六甲ライナーの運行情報をご確認ください。"
+            },
+            "statusPageURL": {
+                "en": "https://www.knt-liner.co.jp/en/",
+                "ja": "https://www.knt-liner.co.jp/"
+            },
+            "xAccount": null
+        },
+        "directions": [
+            {
+                "expressSaturdayHolidayRuns": [],
+                "expressWeekdayRuns": [],
+                "id": "static.RailDirection:KobeNewTransit.PortLinerKitafuto.NakaKoen",
+                "intermediateOrigins": [],
+                "isAscending": true,
+                "name": {
+                    "en": "For Naka Koen",
+                    "ja": "中公園方面",
+                    "ko": "나카코엔 방면",
+                    "zh-Hans": "中公园方向",
+                    "zh-Hant": "中公園方向"
+                },
+                "saturdayHoliday": {
+                    "bands": [
+                        {
+                            "from": "05:59",
+                            "headwayMinutes": 60
+                        },
+                        {
+                            "from": "06:22",
+                            "headwayMinutes": 20
+                        },
+                        {
+                            "from": "07:05",
+                            "headwayMinutes": 10
+                        },
+                        {
+                            "from": "21:06",
+                            "headwayMinutes": 12
+                        },
+                        {
+                            "from": "23:02",
+                            "headwayMinutes": 10
+                        },
+                        {
+                            "from": "24:02",
+                            "headwayMinutes": 20
+                        }
+                    ],
+                    "firstDeparture": "05:59",
+                    "lastDeparture": "24:25",
+                    "trainType": "Local"
+                },
+                "weekday": {
+                    "bands": [
+                        {
+                            "from": "05:59",
+                            "headwayMinutes": 60
+                        },
+                        {
+                            "from": "06:22",
+                            "headwayMinutes": 20
+                        },
+                        {
+                            "from": "07:03",
+                            "headwayMinutes": 6
+                        },
+                        {
+                            "from": "10:00",
+                            "headwayMinutes": 7.5
+                        },
+                        {
+                            "from": "11:04",
+                            "headwayMinutes": 10
+                        },
+                        {
+                            "from": "17:09",
+                            "headwayMinutes": 7.5
+                        },
+                        {
+                            "from": "21:06",
+                            "headwayMinutes": 12
+                        },
+                        {
+                            "from": "23:02",
+                            "headwayMinutes": 10
+                        },
+                        {
+                            "from": "24:02",
+                            "headwayMinutes": 20
+                        }
+                    ],
+                    "firstDeparture": "05:59",
+                    "lastDeparture": "24:25",
+                    "trainType": "Local"
+                }
+            }
+        ],
+        "hopTimesMinutes": [2, 2, 2, 2],
+        "id": "Railway:KobeNewTransit.PortLinerKitafuto",
+        "isLoop": false,
+        "name": {
+            "en": "Port Liner Kitafuto Loop",
+            "ja": "ポートライナー（北埠頭方面）",
+            "ko": "포트라이너 (기타후토 방면)",
+            "zh-Hans": "港湾人工岛线（北埠头方向）",
+            "zh-Hant": "港灣人工島線（北埠頭方向）"
+        },
+        "operatorId": "Operator:KobeNewTransit",
+        "scheduleRevisions": [],
+        "stations": [
+            {
+                "id": "Station:KobeNewTransit.PortLinerKitafuto.ShiminHiroba",
+                "latitude": 34.664897,
+                "longitude": 135.212455,
+                "name": {
+                    "en": "Shimin Hiroba",
+                    "ja": "市民広場",
+                    "ko": "시민히로바",
+                    "zh-Hans": "市民广场",
+                    "zh-Hant": "市民廣場"
+                },
+                "stationCode": "P06"
+            },
+            {
+                "id": "Station:KobeNewTransit.PortLinerKitafuto.MinamiKoen",
+                "latitude": 34.664666,
+                "longitude": 135.217007,
+                "name": {
+                    "en": "Minami Koen",
+                    "ja": "南公園",
+                    "ko": "미나미코엔",
+                    "zh-Hans": "南公园",
+                    "zh-Hant": "南公園"
+                },
+                "stationCode": "PL07"
+            },
+            {
+                "id": "Station:KobeNewTransit.PortLinerKitafuto.NakaFuto",
+                "latitude": 34.669266,
+                "longitude": 135.217096,
+                "name": {
+                    "en": "Naka Futo",
+                    "ja": "中埠頭",
+                    "ko": "나카후토",
+                    "zh-Hans": "中埠头",
+                    "zh-Hant": "中埠頭"
+                },
+                "stationCode": "PL08"
+            },
+            {
+                "id": "Station:KobeNewTransit.PortLinerKitafuto.KitaFuto",
+                "latitude": 34.673566,
+                "longitude": 135.214632,
+                "name": {
+                    "en": "Kita Futo",
+                    "ja": "北埠頭",
+                    "ko": "키타후토",
+                    "zh-Hans": "北埠头",
+                    "zh-Hant": "北埠頭"
+                },
+                "stationCode": "PL09"
+            },
+            {
+                "id": "Station:KobeNewTransit.PortLinerKitafuto.NakaKoen",
+                "latitude": 34.673124,
+                "longitude": 135.207483,
+                "name": {
+                    "en": "Naka Koen",
+                    "ja": "中公園",
+                    "ko": "나카코엔",
+                    "zh-Hans": "中公园",
+                    "zh-Hant": "中公園"
+                },
+                "stationCode": "P04"
+            }
+        ],
+        "stopPatterns": [],
+        "throughServices": [
+            {
+                "connectingLineId": "Railway:KobeNewTransit.PortLiner",
+                "end": "ascending",
+                "junctionStationId": "Station:KobeNewTransit.PortLinerKitafuto.NakaKoen",
+                "lineName": {
+                    "en": "Kobe New Transit Port Liner",
+                    "ja": "神戸新交通ポートライナー",
+                    "ko": "고베 신교통 포트라이너",
+                    "zh-Hans": "神户新交通港湾人工岛线",
+                    "zh-Hant": "神戶新交通港灣人工島線"
+                },
+                "toward": {
+                    "en": "for Sannomiya",
+                    "ja": "三宮方面",
+                    "ko": "산노미야 방면",
+                    "zh-Hans": "三宫方向",
+                    "zh-Hant": "三宮方向"
+                }
+            }
+        ],
+        "timetableRuns": [
+            {
+                "ascending": true,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [359, 361, 363, 365, 367],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Sannomiya",
+                    "ja": "三宮",
+                    "ko": "산노미야",
+                    "zh-Hans": "三宫",
+                    "zh-Hant": "三宮"
+                },
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [382, 384, 386, 388, 390],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Sannomiya",
+                    "ja": "三宮",
+                    "ko": "산노미야",
+                    "zh-Hans": "三宫",
+                    "zh-Hant": "三宮"
+                },
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [403, 405, 407, 409, 411],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Sannomiya",
+                    "ja": "三宮",
+                    "ko": "산노미야",
+                    "zh-Hans": "三宫",
+                    "zh-Hant": "三宮"
+                },
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [415, 417, 419, 421, 423],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Sannomiya",
+                    "ja": "三宮",
+                    "ko": "산노미야",
+                    "zh-Hans": "三宫",
+                    "zh-Hant": "三宮"
+                },
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [425, 427, 429, 431, 433],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Sannomiya",
+                    "ja": "三宮",
+                    "ko": "산노미야",
+                    "zh-Hans": "三宫",
+                    "zh-Hant": "三宮"
+                },
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [436, 438, 440, 442, 444],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Sannomiya",
+                    "ja": "三宮",
+                    "ko": "산노미야",
+                    "zh-Hans": "三宫",
+                    "zh-Hant": "三宮"
+                },
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [446, 448, 450, 452, 454],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Sannomiya",
+                    "ja": "三宮",
+                    "ko": "산노미야",
+                    "zh-Hans": "三宫",
+                    "zh-Hant": "三宮"
+                },
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [456, 458, 460, 462, 464],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Sannomiya",
+                    "ja": "三宮",
+                    "ko": "산노미야",
+                    "zh-Hans": "三宫",
+                    "zh-Hant": "三宮"
+                },
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [466, 468, 470, 472, 474],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Sannomiya",
+                    "ja": "三宮",
+                    "ko": "산노미야",
+                    "zh-Hans": "三宫",
+                    "zh-Hant": "三宮"
+                },
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [476, 478, 480, 482, 484],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Sannomiya",
+                    "ja": "三宮",
+                    "ko": "산노미야",
+                    "zh-Hans": "三宫",
+                    "zh-Hant": "三宮"
+                },
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [486, 488, 490, 492, 494],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Sannomiya",
+                    "ja": "三宮",
+                    "ko": "산노미야",
+                    "zh-Hans": "三宫",
+                    "zh-Hant": "三宮"
+                },
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [496, 498, 500, 502, 504],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Sannomiya",
+                    "ja": "三宮",
+                    "ko": "산노미야",
+                    "zh-Hans": "三宫",
+                    "zh-Hant": "三宮"
+                },
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [506, 508, 510, 512, 514],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Sannomiya",
+                    "ja": "三宮",
+                    "ko": "산노미야",
+                    "zh-Hans": "三宫",
+                    "zh-Hant": "三宮"
+                },
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [516, 518, 520, 522, 524],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Sannomiya",
+                    "ja": "三宮",
+                    "ko": "산노미야",
+                    "zh-Hans": "三宫",
+                    "zh-Hant": "三宮"
+                },
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [526, 528, 530, 532, 534],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Sannomiya",
+                    "ja": "三宮",
+                    "ko": "산노미야",
+                    "zh-Hans": "三宫",
+                    "zh-Hant": "三宮"
+                },
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [536, 538, 540, 542, 544],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Sannomiya",
+                    "ja": "三宮",
+                    "ko": "산노미야",
+                    "zh-Hans": "三宫",
+                    "zh-Hant": "三宮"
+                },
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [546, 548, 550, 552, 554],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Sannomiya",
+                    "ja": "三宮",
+                    "ko": "산노미야",
+                    "zh-Hans": "三宫",
+                    "zh-Hant": "三宮"
+                },
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [556, 558, 560, 562, 564],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Sannomiya",
+                    "ja": "三宮",
+                    "ko": "산노미야",
+                    "zh-Hans": "三宫",
+                    "zh-Hant": "三宮"
+                },
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [566, 568, 570, 572, 574],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Sannomiya",
+                    "ja": "三宮",
+                    "ko": "산노미야",
+                    "zh-Hans": "三宫",
+                    "zh-Hant": "三宮"
+                },
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [576, 578, 580, 582, 584],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Sannomiya",
+                    "ja": "三宮",
+                    "ko": "산노미야",
+                    "zh-Hans": "三宫",
+                    "zh-Hant": "三宮"
+                },
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [586, 588, 590, 592, 594],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Sannomiya",
+                    "ja": "三宮",
+                    "ko": "산노미야",
+                    "zh-Hans": "三宫",
+                    "zh-Hant": "三宮"
+                },
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [596, 598, 600, 602, 604],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Sannomiya",
+                    "ja": "三宮",
+                    "ko": "산노미야",
+                    "zh-Hans": "三宫",
+                    "zh-Hant": "三宮"
+                },
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [606, 608, 610, 612, 614],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Sannomiya",
+                    "ja": "三宮",
+                    "ko": "산노미야",
+                    "zh-Hans": "三宫",
+                    "zh-Hant": "三宮"
+                },
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [616, 618, 620, 622, 624],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Sannomiya",
+                    "ja": "三宮",
+                    "ko": "산노미야",
+                    "zh-Hans": "三宫",
+                    "zh-Hant": "三宮"
+                },
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [626, 628, 630, 632, 634],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Sannomiya",
+                    "ja": "三宮",
+                    "ko": "산노미야",
+                    "zh-Hans": "三宫",
+                    "zh-Hant": "三宮"
+                },
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [636, 638, 640, 642, 644],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Sannomiya",
+                    "ja": "三宮",
+                    "ko": "산노미야",
+                    "zh-Hans": "三宫",
+                    "zh-Hant": "三宮"
+                },
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [646, 648, 650, 652, 654],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Sannomiya",
+                    "ja": "三宮",
+                    "ko": "산노미야",
+                    "zh-Hans": "三宫",
+                    "zh-Hant": "三宮"
+                },
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [656, 658, 660, 662, 664],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Sannomiya",
+                    "ja": "三宮",
+                    "ko": "산노미야",
+                    "zh-Hans": "三宫",
+                    "zh-Hant": "三宮"
+                },
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [666, 668, 670, 672, 674],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Sannomiya",
+                    "ja": "三宮",
+                    "ko": "산노미야",
+                    "zh-Hans": "三宫",
+                    "zh-Hant": "三宮"
+                },
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [676, 678, 680, 682, 684],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Sannomiya",
+                    "ja": "三宮",
+                    "ko": "산노미야",
+                    "zh-Hans": "三宫",
+                    "zh-Hant": "三宮"
+                },
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [686, 688, 690, 692, 694],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Sannomiya",
+                    "ja": "三宮",
+                    "ko": "산노미야",
+                    "zh-Hans": "三宫",
+                    "zh-Hant": "三宮"
+                },
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [696, 698, 700, 702, 704],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Sannomiya",
+                    "ja": "三宮",
+                    "ko": "산노미야",
+                    "zh-Hans": "三宫",
+                    "zh-Hant": "三宮"
+                },
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [706, 708, 710, 712, 714],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Sannomiya",
+                    "ja": "三宮",
+                    "ko": "산노미야",
+                    "zh-Hans": "三宫",
+                    "zh-Hant": "三宮"
+                },
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [716, 718, 720, 722, 724],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Sannomiya",
+                    "ja": "三宮",
+                    "ko": "산노미야",
+                    "zh-Hans": "三宫",
+                    "zh-Hant": "三宮"
+                },
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [726, 728, 730, 732, 734],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Sannomiya",
+                    "ja": "三宮",
+                    "ko": "산노미야",
+                    "zh-Hans": "三宫",
+                    "zh-Hant": "三宮"
+                },
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [736, 738, 740, 742, 744],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Sannomiya",
+                    "ja": "三宮",
+                    "ko": "산노미야",
+                    "zh-Hans": "三宫",
+                    "zh-Hant": "三宮"
+                },
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [746, 748, 750, 752, 754],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Sannomiya",
+                    "ja": "三宮",
+                    "ko": "산노미야",
+                    "zh-Hans": "三宫",
+                    "zh-Hant": "三宮"
+                },
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [756, 758, 760, 762, 764],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Sannomiya",
+                    "ja": "三宮",
+                    "ko": "산노미야",
+                    "zh-Hans": "三宫",
+                    "zh-Hant": "三宮"
+                },
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [766, 768, 770, 772, 774],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Sannomiya",
+                    "ja": "三宮",
+                    "ko": "산노미야",
+                    "zh-Hans": "三宫",
+                    "zh-Hant": "三宮"
+                },
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [776, 778, 780, 782, 784],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Sannomiya",
+                    "ja": "三宮",
+                    "ko": "산노미야",
+                    "zh-Hans": "三宫",
+                    "zh-Hant": "三宮"
+                },
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [786, 788, 790, 792, 794],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Sannomiya",
+                    "ja": "三宮",
+                    "ko": "산노미야",
+                    "zh-Hans": "三宫",
+                    "zh-Hant": "三宮"
+                },
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [796, 798, 800, 802, 804],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Sannomiya",
+                    "ja": "三宮",
+                    "ko": "산노미야",
+                    "zh-Hans": "三宫",
+                    "zh-Hant": "三宮"
+                },
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [806, 808, 810, 812, 814],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Sannomiya",
+                    "ja": "三宮",
+                    "ko": "산노미야",
+                    "zh-Hans": "三宫",
+                    "zh-Hant": "三宮"
+                },
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [816, 818, 820, 822, 824],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Sannomiya",
+                    "ja": "三宮",
+                    "ko": "산노미야",
+                    "zh-Hans": "三宫",
+                    "zh-Hant": "三宮"
+                },
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [826, 828, 830, 832, 834],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Sannomiya",
+                    "ja": "三宮",
+                    "ko": "산노미야",
+                    "zh-Hans": "三宫",
+                    "zh-Hant": "三宮"
+                },
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [836, 838, 840, 842, 844],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Sannomiya",
+                    "ja": "三宮",
+                    "ko": "산노미야",
+                    "zh-Hans": "三宫",
+                    "zh-Hant": "三宮"
+                },
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [846, 848, 850, 852, 854],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Sannomiya",
+                    "ja": "三宮",
+                    "ko": "산노미야",
+                    "zh-Hans": "三宫",
+                    "zh-Hant": "三宮"
+                },
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [856, 858, 860, 862, 864],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Sannomiya",
+                    "ja": "三宮",
+                    "ko": "산노미야",
+                    "zh-Hans": "三宫",
+                    "zh-Hant": "三宮"
+                },
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [866, 868, 870, 872, 874],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Sannomiya",
+                    "ja": "三宮",
+                    "ko": "산노미야",
+                    "zh-Hans": "三宫",
+                    "zh-Hant": "三宮"
+                },
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [876, 878, 880, 882, 884],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Sannomiya",
+                    "ja": "三宮",
+                    "ko": "산노미야",
+                    "zh-Hans": "三宫",
+                    "zh-Hant": "三宮"
+                },
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [886, 888, 890, 892, 894],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Sannomiya",
+                    "ja": "三宮",
+                    "ko": "산노미야",
+                    "zh-Hans": "三宫",
+                    "zh-Hant": "三宮"
+                },
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [896, 898, 900, 902, 904],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Sannomiya",
+                    "ja": "三宮",
+                    "ko": "산노미야",
+                    "zh-Hans": "三宫",
+                    "zh-Hant": "三宮"
+                },
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [906, 908, 910, 912, 914],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Sannomiya",
+                    "ja": "三宮",
+                    "ko": "산노미야",
+                    "zh-Hans": "三宫",
+                    "zh-Hant": "三宮"
+                },
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [916, 918, 920, 922, 924],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Sannomiya",
+                    "ja": "三宮",
+                    "ko": "산노미야",
+                    "zh-Hans": "三宫",
+                    "zh-Hant": "三宮"
+                },
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [926, 928, 930, 932, 934],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Sannomiya",
+                    "ja": "三宮",
+                    "ko": "산노미야",
+                    "zh-Hans": "三宫",
+                    "zh-Hant": "三宮"
+                },
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [936, 938, 940, 942, 944],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Sannomiya",
+                    "ja": "三宮",
+                    "ko": "산노미야",
+                    "zh-Hans": "三宫",
+                    "zh-Hant": "三宮"
+                },
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [946, 948, 950, 952, 954],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Sannomiya",
+                    "ja": "三宮",
+                    "ko": "산노미야",
+                    "zh-Hans": "三宫",
+                    "zh-Hant": "三宮"
+                },
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [956, 958, 960, 962, 964],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Sannomiya",
+                    "ja": "三宮",
+                    "ko": "산노미야",
+                    "zh-Hans": "三宫",
+                    "zh-Hant": "三宮"
+                },
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [966, 968, 970, 972, 974],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Sannomiya",
+                    "ja": "三宮",
+                    "ko": "산노미야",
+                    "zh-Hans": "三宫",
+                    "zh-Hant": "三宮"
+                },
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [976, 978, 980, 982, 984],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Sannomiya",
+                    "ja": "三宮",
+                    "ko": "산노미야",
+                    "zh-Hans": "三宫",
+                    "zh-Hant": "三宮"
+                },
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [986, 988, 990, 992, 994],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Sannomiya",
+                    "ja": "三宮",
+                    "ko": "산노미야",
+                    "zh-Hans": "三宫",
+                    "zh-Hant": "三宮"
+                },
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [996, 998, 1000, 1002, 1004],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Sannomiya",
+                    "ja": "三宮",
+                    "ko": "산노미야",
+                    "zh-Hans": "三宫",
+                    "zh-Hant": "三宮"
+                },
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [1006, 1008, 1010, 1012, 1014],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Sannomiya",
+                    "ja": "三宮",
+                    "ko": "산노미야",
+                    "zh-Hans": "三宫",
+                    "zh-Hant": "三宮"
+                },
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [1016, 1018, 1020, 1022, 1024],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Sannomiya",
+                    "ja": "三宮",
+                    "ko": "산노미야",
+                    "zh-Hans": "三宫",
+                    "zh-Hant": "三宮"
+                },
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [1026, 1028, 1030, 1032, 1034],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Sannomiya",
+                    "ja": "三宮",
+                    "ko": "산노미야",
+                    "zh-Hans": "三宫",
+                    "zh-Hant": "三宮"
+                },
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [1036, 1038, 1040, 1042, 1044],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Sannomiya",
+                    "ja": "三宮",
+                    "ko": "산노미야",
+                    "zh-Hans": "三宫",
+                    "zh-Hant": "三宮"
+                },
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [1046, 1048, 1050, 1052, 1054],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Sannomiya",
+                    "ja": "三宮",
+                    "ko": "산노미야",
+                    "zh-Hans": "三宫",
+                    "zh-Hant": "三宮"
+                },
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [1056, 1058, 1060, 1062, 1064],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Sannomiya",
+                    "ja": "三宮",
+                    "ko": "산노미야",
+                    "zh-Hans": "三宫",
+                    "zh-Hant": "三宮"
+                },
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [1066, 1068, 1070, 1072, 1074],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Sannomiya",
+                    "ja": "三宮",
+                    "ko": "산노미야",
+                    "zh-Hans": "三宫",
+                    "zh-Hant": "三宮"
+                },
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [1076, 1078, 1080, 1082, 1084],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Sannomiya",
+                    "ja": "三宮",
+                    "ko": "산노미야",
+                    "zh-Hans": "三宫",
+                    "zh-Hant": "三宮"
+                },
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [1086, 1088, 1090, 1092, 1094],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Sannomiya",
+                    "ja": "三宮",
+                    "ko": "산노미야",
+                    "zh-Hans": "三宫",
+                    "zh-Hant": "三宮"
+                },
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [1096, 1098, 1100, 1102, 1104],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Sannomiya",
+                    "ja": "三宮",
+                    "ko": "산노미야",
+                    "zh-Hans": "三宫",
+                    "zh-Hant": "三宮"
+                },
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [1106, 1108, 1110, 1112, 1114],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Sannomiya",
+                    "ja": "三宮",
+                    "ko": "산노미야",
+                    "zh-Hans": "三宫",
+                    "zh-Hant": "三宮"
+                },
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [1116, 1118, 1120, 1122, 1124],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Sannomiya",
+                    "ja": "三宮",
+                    "ko": "산노미야",
+                    "zh-Hans": "三宫",
+                    "zh-Hant": "三宮"
+                },
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [1126, 1128, 1130, 1132, 1134],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Sannomiya",
+                    "ja": "三宮",
+                    "ko": "산노미야",
+                    "zh-Hans": "三宫",
+                    "zh-Hant": "三宮"
+                },
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [1136, 1138, 1140, 1142, 1144],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Sannomiya",
+                    "ja": "三宮",
+                    "ko": "산노미야",
+                    "zh-Hans": "三宫",
+                    "zh-Hant": "三宮"
+                },
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [1146, 1148, 1150, 1152, 1154],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Sannomiya",
+                    "ja": "三宮",
+                    "ko": "산노미야",
+                    "zh-Hans": "三宫",
+                    "zh-Hant": "三宮"
+                },
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [1156, 1158, 1160, 1162, 1164],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Sannomiya",
+                    "ja": "三宮",
+                    "ko": "산노미야",
+                    "zh-Hans": "三宫",
+                    "zh-Hant": "三宮"
+                },
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [1166, 1168, 1170, 1172, 1174],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Sannomiya",
+                    "ja": "三宮",
+                    "ko": "산노미야",
+                    "zh-Hans": "三宫",
+                    "zh-Hant": "三宮"
+                },
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [1176, 1178, 1180, 1182, 1184],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Sannomiya",
+                    "ja": "三宮",
+                    "ko": "산노미야",
+                    "zh-Hans": "三宫",
+                    "zh-Hant": "三宮"
+                },
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [1186, 1188, 1190, 1192, 1194],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Sannomiya",
+                    "ja": "三宮",
+                    "ko": "산노미야",
+                    "zh-Hans": "三宫",
+                    "zh-Hant": "三宮"
+                },
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [1196, 1198, 1200, 1202, 1204],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Sannomiya",
+                    "ja": "三宮",
+                    "ko": "산노미야",
+                    "zh-Hans": "三宫",
+                    "zh-Hant": "三宮"
+                },
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [1206, 1208, 1210, 1212, 1214],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Sannomiya",
+                    "ja": "三宮",
+                    "ko": "산노미야",
+                    "zh-Hans": "三宫",
+                    "zh-Hant": "三宮"
+                },
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [1216, 1218, 1220, 1222, 1224],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Sannomiya",
+                    "ja": "三宮",
+                    "ko": "산노미야",
+                    "zh-Hans": "三宫",
+                    "zh-Hant": "三宮"
+                },
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [1226, 1228, 1230, 1232, 1234],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Sannomiya",
+                    "ja": "三宮",
+                    "ko": "산노미야",
+                    "zh-Hans": "三宫",
+                    "zh-Hant": "三宮"
+                },
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [1236, 1238, 1240, 1242, 1244],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Sannomiya",
+                    "ja": "三宮",
+                    "ko": "산노미야",
+                    "zh-Hans": "三宫",
+                    "zh-Hant": "三宮"
+                },
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [1246, 1248, 1250, 1252, 1254],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Sannomiya",
+                    "ja": "三宮",
+                    "ko": "산노미야",
+                    "zh-Hans": "三宫",
+                    "zh-Hant": "三宮"
+                },
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [1256, 1258, 1260, 1262, 1264],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Sannomiya",
+                    "ja": "三宮",
+                    "ko": "산노미야",
+                    "zh-Hans": "三宫",
+                    "zh-Hant": "三宮"
+                },
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [1266, 1268, 1270, 1272, 1274],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Sannomiya",
+                    "ja": "三宮",
+                    "ko": "산노미야",
+                    "zh-Hans": "三宫",
+                    "zh-Hant": "三宮"
+                },
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [1276, 1278, 1280, 1282, 1284],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Sannomiya",
+                    "ja": "三宮",
+                    "ko": "산노미야",
+                    "zh-Hans": "三宫",
+                    "zh-Hant": "三宮"
+                },
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [1286, 1288, 1290, 1292, 1294],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Sannomiya",
+                    "ja": "三宮",
+                    "ko": "산노미야",
+                    "zh-Hans": "三宫",
+                    "zh-Hant": "三宮"
+                },
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [1299, 1301, 1303, 1305, 1307],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Sannomiya",
+                    "ja": "三宮",
+                    "ko": "산노미야",
+                    "zh-Hans": "三宫",
+                    "zh-Hant": "三宮"
+                },
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [1309, 1311, 1313, 1315, 1317],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Sannomiya",
+                    "ja": "三宮",
+                    "ko": "산노미야",
+                    "zh-Hans": "三宫",
+                    "zh-Hant": "三宮"
+                },
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [1326, 1328, 1330, 1332, 1334],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Sannomiya",
+                    "ja": "三宮",
+                    "ko": "산노미야",
+                    "zh-Hans": "三宫",
+                    "zh-Hant": "三宮"
+                },
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [1338, 1340, 1342, 1344, 1346],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Sannomiya",
+                    "ja": "三宮",
+                    "ko": "산노미야",
+                    "zh-Hans": "三宫",
+                    "zh-Hant": "三宮"
+                },
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [1352, 1354, 1356, 1358, 1360],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Sannomiya",
+                    "ja": "三宮",
+                    "ko": "산노미야",
+                    "zh-Hans": "三宫",
+                    "zh-Hant": "三宮"
+                },
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [1363, 1365, 1367],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [1367, 1369, 1371, 1373, 1375],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Sannomiya",
+                    "ja": "三宮",
+                    "ko": "산노미야",
+                    "zh-Hans": "三宫",
+                    "zh-Hant": "三宮"
+                },
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [1382, 1384, 1386, 1388, 1390],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Sannomiya",
+                    "ja": "三宮",
+                    "ko": "산노미야",
+                    "zh-Hans": "三宫",
+                    "zh-Hant": "三宮"
+                },
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [1397, 1399, 1401, 1403, 1405],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Sannomiya",
+                    "ja": "三宮",
+                    "ko": "산노미야",
+                    "zh-Hans": "三宫",
+                    "zh-Hant": "三宮"
+                },
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [1412, 1414, 1416, 1418, 1420],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Sannomiya",
+                    "ja": "三宮",
+                    "ko": "산노미야",
+                    "zh-Hans": "三宫",
+                    "zh-Hant": "三宮"
+                },
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [1420, 1422, 1424],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [1427, 1429, 1431],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [1436, 1438, 1440, 1442, 1444],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Sannomiya",
+                    "ja": "三宮",
+                    "ko": "산노미야",
+                    "zh-Hans": "三宫",
+                    "zh-Hant": "三宮"
+                },
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [1442, 1444, 1446],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [1457, 1459, 1461],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [1465, 1467, 1469],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [359, 361, 363, 365, 367],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Sannomiya",
+                    "ja": "三宮",
+                    "ko": "산노미야",
+                    "zh-Hans": "三宫",
+                    "zh-Hant": "三宮"
+                },
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [382, 384, 386, 388, 390],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Sannomiya",
+                    "ja": "三宮",
+                    "ko": "산노미야",
+                    "zh-Hans": "三宫",
+                    "zh-Hant": "三宮"
+                },
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [404, 406, 408, 410, 412],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Sannomiya",
+                    "ja": "三宮",
+                    "ko": "산노미야",
+                    "zh-Hans": "三宫",
+                    "zh-Hant": "三宮"
+                },
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [416, 418, 420, 422, 424],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Sannomiya",
+                    "ja": "三宮",
+                    "ko": "산노미야",
+                    "zh-Hans": "三宫",
+                    "zh-Hant": "三宮"
+                },
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [423, 425, 427, 429, 431],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Sannomiya",
+                    "ja": "三宮",
+                    "ko": "산노미야",
+                    "zh-Hans": "三宫",
+                    "zh-Hant": "三宮"
+                },
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [427, 429, 431, 433, 435],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Sannomiya",
+                    "ja": "三宮",
+                    "ko": "산노미야",
+                    "zh-Hans": "三宫",
+                    "zh-Hant": "三宮"
+                },
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [433, 435, 437, 439, 441],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Sannomiya",
+                    "ja": "三宮",
+                    "ko": "산노미야",
+                    "zh-Hans": "三宫",
+                    "zh-Hant": "三宮"
+                },
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [440, 442, 444, 446, 448],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Sannomiya",
+                    "ja": "三宮",
+                    "ko": "산노미야",
+                    "zh-Hans": "三宫",
+                    "zh-Hant": "三宮"
+                },
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [449, 451, 453, 455, 457],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Sannomiya",
+                    "ja": "三宮",
+                    "ko": "산노미야",
+                    "zh-Hans": "三宫",
+                    "zh-Hant": "三宮"
+                },
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [458, 460, 462, 464, 466],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Sannomiya",
+                    "ja": "三宮",
+                    "ko": "산노미야",
+                    "zh-Hans": "三宫",
+                    "zh-Hant": "三宮"
+                },
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [463, 465, 467, 469, 471],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Sannomiya",
+                    "ja": "三宮",
+                    "ko": "산노미야",
+                    "zh-Hans": "三宫",
+                    "zh-Hant": "三宮"
+                },
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [467, 469, 471, 473, 475],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Sannomiya",
+                    "ja": "三宮",
+                    "ko": "산노미야",
+                    "zh-Hans": "三宫",
+                    "zh-Hant": "三宮"
+                },
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [471, 473, 475, 477, 479],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Sannomiya",
+                    "ja": "三宮",
+                    "ko": "산노미야",
+                    "zh-Hans": "三宫",
+                    "zh-Hant": "三宮"
+                },
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [476, 478, 480, 482, 484],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Sannomiya",
+                    "ja": "三宮",
+                    "ko": "산노미야",
+                    "zh-Hans": "三宫",
+                    "zh-Hant": "三宮"
+                },
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [480, 482, 484, 486, 488],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Sannomiya",
+                    "ja": "三宮",
+                    "ko": "산노미야",
+                    "zh-Hans": "三宫",
+                    "zh-Hant": "三宮"
+                },
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [484, 486, 488, 490, 492],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Sannomiya",
+                    "ja": "三宮",
+                    "ko": "산노미야",
+                    "zh-Hans": "三宫",
+                    "zh-Hant": "三宮"
+                },
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [491, 493, 495, 497, 499],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Sannomiya",
+                    "ja": "三宮",
+                    "ko": "산노미야",
+                    "zh-Hans": "三宫",
+                    "zh-Hant": "三宮"
+                },
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [498, 500, 502, 504, 506],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Sannomiya",
+                    "ja": "三宮",
+                    "ko": "산노미야",
+                    "zh-Hans": "三宫",
+                    "zh-Hant": "三宮"
+                },
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [505, 507, 509, 511, 513],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Sannomiya",
+                    "ja": "三宮",
+                    "ko": "산노미야",
+                    "zh-Hans": "三宫",
+                    "zh-Hant": "三宮"
+                },
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [511, 513, 515, 517, 519],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Sannomiya",
+                    "ja": "三宮",
+                    "ko": "산노미야",
+                    "zh-Hans": "三宫",
+                    "zh-Hant": "三宮"
+                },
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [518, 520, 522, 524, 526],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Sannomiya",
+                    "ja": "三宮",
+                    "ko": "산노미야",
+                    "zh-Hans": "三宫",
+                    "zh-Hant": "三宮"
+                },
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [524, 526, 528, 530, 532],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Sannomiya",
+                    "ja": "三宮",
+                    "ko": "산노미야",
+                    "zh-Hans": "三宫",
+                    "zh-Hant": "三宮"
+                },
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [531, 533, 535, 537, 539],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Sannomiya",
+                    "ja": "三宮",
+                    "ko": "산노미야",
+                    "zh-Hans": "三宫",
+                    "zh-Hant": "三宮"
+                },
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [537, 539, 541, 543, 545],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Sannomiya",
+                    "ja": "三宮",
+                    "ko": "산노미야",
+                    "zh-Hans": "三宫",
+                    "zh-Hant": "三宮"
+                },
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [544, 546, 548, 550, 552],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Sannomiya",
+                    "ja": "三宮",
+                    "ko": "산노미야",
+                    "zh-Hans": "三宫",
+                    "zh-Hant": "三宮"
+                },
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [550, 552, 554, 556, 558],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Sannomiya",
+                    "ja": "三宮",
+                    "ko": "산노미야",
+                    "zh-Hans": "三宫",
+                    "zh-Hant": "三宮"
+                },
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [558, 560, 562, 564, 566],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Sannomiya",
+                    "ja": "三宮",
+                    "ko": "산노미야",
+                    "zh-Hans": "三宫",
+                    "zh-Hant": "三宮"
+                },
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [564, 566, 568],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [566, 568, 570, 572, 574],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Sannomiya",
+                    "ja": "三宮",
+                    "ko": "산노미야",
+                    "zh-Hans": "三宫",
+                    "zh-Hant": "三宮"
+                },
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [570, 572, 574],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [573, 575, 577, 579, 581],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Sannomiya",
+                    "ja": "三宮",
+                    "ko": "산노미야",
+                    "zh-Hans": "三宫",
+                    "zh-Hant": "三宮"
+                },
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [577, 579, 581, 583, 585],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Sannomiya",
+                    "ja": "三宮",
+                    "ko": "산노미야",
+                    "zh-Hans": "三宫",
+                    "zh-Hant": "三宮"
+                },
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [584, 586, 588, 590, 592],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Sannomiya",
+                    "ja": "三宮",
+                    "ko": "산노미야",
+                    "zh-Hans": "三宫",
+                    "zh-Hant": "三宮"
+                },
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [589, 591, 593],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [593, 595, 597, 599, 601],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Sannomiya",
+                    "ja": "三宮",
+                    "ko": "산노미야",
+                    "zh-Hans": "三宫",
+                    "zh-Hant": "三宮"
+                },
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [596, 598, 600],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [600, 602, 604],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [603, 605, 607, 609, 611],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Sannomiya",
+                    "ja": "三宮",
+                    "ko": "산노미야",
+                    "zh-Hans": "三宫",
+                    "zh-Hant": "三宮"
+                },
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [608, 610, 612],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [614, 616, 618, 620, 622],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Sannomiya",
+                    "ja": "三宮",
+                    "ko": "산노미야",
+                    "zh-Hans": "三宫",
+                    "zh-Hant": "三宮"
+                },
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [624, 626, 628, 630, 632],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Sannomiya",
+                    "ja": "三宮",
+                    "ko": "산노미야",
+                    "zh-Hans": "三宫",
+                    "zh-Hant": "三宮"
+                },
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [634, 636, 638, 640, 642],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Sannomiya",
+                    "ja": "三宮",
+                    "ko": "산노미야",
+                    "zh-Hans": "三宫",
+                    "zh-Hant": "三宮"
+                },
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [644, 646, 648, 650, 652],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Sannomiya",
+                    "ja": "三宮",
+                    "ko": "산노미야",
+                    "zh-Hans": "三宫",
+                    "zh-Hant": "三宮"
+                },
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [654, 656, 658, 660, 662],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Sannomiya",
+                    "ja": "三宮",
+                    "ko": "산노미야",
+                    "zh-Hans": "三宫",
+                    "zh-Hant": "三宮"
+                },
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [664, 666, 668, 670, 672],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Sannomiya",
+                    "ja": "三宮",
+                    "ko": "산노미야",
+                    "zh-Hans": "三宫",
+                    "zh-Hant": "三宮"
+                },
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [674, 676, 678, 680, 682],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Sannomiya",
+                    "ja": "三宮",
+                    "ko": "산노미야",
+                    "zh-Hans": "三宫",
+                    "zh-Hant": "三宮"
+                },
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [684, 686, 688, 690, 692],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Sannomiya",
+                    "ja": "三宮",
+                    "ko": "산노미야",
+                    "zh-Hans": "三宫",
+                    "zh-Hant": "三宮"
+                },
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [694, 696, 698, 700, 702],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Sannomiya",
+                    "ja": "三宮",
+                    "ko": "산노미야",
+                    "zh-Hans": "三宫",
+                    "zh-Hant": "三宮"
+                },
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [704, 706, 708, 710, 712],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Sannomiya",
+                    "ja": "三宮",
+                    "ko": "산노미야",
+                    "zh-Hans": "三宫",
+                    "zh-Hant": "三宮"
+                },
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [714, 716, 718, 720, 722],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Sannomiya",
+                    "ja": "三宮",
+                    "ko": "산노미야",
+                    "zh-Hans": "三宫",
+                    "zh-Hant": "三宮"
+                },
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [724, 726, 728, 730, 732],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Sannomiya",
+                    "ja": "三宮",
+                    "ko": "산노미야",
+                    "zh-Hans": "三宫",
+                    "zh-Hant": "三宮"
+                },
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [734, 736, 738, 740, 742],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Sannomiya",
+                    "ja": "三宮",
+                    "ko": "산노미야",
+                    "zh-Hans": "三宫",
+                    "zh-Hant": "三宮"
+                },
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [744, 746, 748, 750, 752],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Sannomiya",
+                    "ja": "三宮",
+                    "ko": "산노미야",
+                    "zh-Hans": "三宫",
+                    "zh-Hant": "三宮"
+                },
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [754, 756, 758, 760, 762],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Sannomiya",
+                    "ja": "三宮",
+                    "ko": "산노미야",
+                    "zh-Hans": "三宫",
+                    "zh-Hant": "三宮"
+                },
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [764, 766, 768, 770, 772],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Sannomiya",
+                    "ja": "三宮",
+                    "ko": "산노미야",
+                    "zh-Hans": "三宫",
+                    "zh-Hant": "三宮"
+                },
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [774, 776, 778, 780, 782],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Sannomiya",
+                    "ja": "三宮",
+                    "ko": "산노미야",
+                    "zh-Hans": "三宫",
+                    "zh-Hant": "三宮"
+                },
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [784, 786, 788, 790, 792],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Sannomiya",
+                    "ja": "三宮",
+                    "ko": "산노미야",
+                    "zh-Hans": "三宫",
+                    "zh-Hant": "三宮"
+                },
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [794, 796, 798, 800, 802],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Sannomiya",
+                    "ja": "三宮",
+                    "ko": "산노미야",
+                    "zh-Hans": "三宫",
+                    "zh-Hant": "三宮"
+                },
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [804, 806, 808, 810, 812],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Sannomiya",
+                    "ja": "三宮",
+                    "ko": "산노미야",
+                    "zh-Hans": "三宫",
+                    "zh-Hant": "三宮"
+                },
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [814, 816, 818, 820, 822],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Sannomiya",
+                    "ja": "三宮",
+                    "ko": "산노미야",
+                    "zh-Hans": "三宫",
+                    "zh-Hant": "三宮"
+                },
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [824, 826, 828, 830, 832],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Sannomiya",
+                    "ja": "三宮",
+                    "ko": "산노미야",
+                    "zh-Hans": "三宫",
+                    "zh-Hant": "三宮"
+                },
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [834, 836, 838, 840, 842],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Sannomiya",
+                    "ja": "三宮",
+                    "ko": "산노미야",
+                    "zh-Hans": "三宫",
+                    "zh-Hant": "三宮"
+                },
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [844, 846, 848, 850, 852],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Sannomiya",
+                    "ja": "三宮",
+                    "ko": "산노미야",
+                    "zh-Hans": "三宫",
+                    "zh-Hant": "三宮"
+                },
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [854, 856, 858, 860, 862],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Sannomiya",
+                    "ja": "三宮",
+                    "ko": "산노미야",
+                    "zh-Hans": "三宫",
+                    "zh-Hant": "三宮"
+                },
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [864, 866, 868, 870, 872],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Sannomiya",
+                    "ja": "三宮",
+                    "ko": "산노미야",
+                    "zh-Hans": "三宫",
+                    "zh-Hant": "三宮"
+                },
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [874, 876, 878, 880, 882],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Sannomiya",
+                    "ja": "三宮",
+                    "ko": "산노미야",
+                    "zh-Hans": "三宫",
+                    "zh-Hant": "三宮"
+                },
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [884, 886, 888, 890, 892],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Sannomiya",
+                    "ja": "三宮",
+                    "ko": "산노미야",
+                    "zh-Hans": "三宫",
+                    "zh-Hant": "三宮"
+                },
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [894, 896, 898, 900, 902],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Sannomiya",
+                    "ja": "三宮",
+                    "ko": "산노미야",
+                    "zh-Hans": "三宫",
+                    "zh-Hant": "三宮"
+                },
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [904, 906, 908, 910, 912],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Sannomiya",
+                    "ja": "三宮",
+                    "ko": "산노미야",
+                    "zh-Hans": "三宫",
+                    "zh-Hant": "三宮"
+                },
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [914, 916, 918, 920, 922],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Sannomiya",
+                    "ja": "三宮",
+                    "ko": "산노미야",
+                    "zh-Hans": "三宫",
+                    "zh-Hant": "三宮"
+                },
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [924, 926, 928, 930, 932],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Sannomiya",
+                    "ja": "三宮",
+                    "ko": "산노미야",
+                    "zh-Hans": "三宫",
+                    "zh-Hant": "三宮"
+                },
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [934, 936, 938, 940, 942],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Sannomiya",
+                    "ja": "三宮",
+                    "ko": "산노미야",
+                    "zh-Hans": "三宫",
+                    "zh-Hant": "三宮"
+                },
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [944, 946, 948, 950, 952],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Sannomiya",
+                    "ja": "三宮",
+                    "ko": "산노미야",
+                    "zh-Hans": "三宫",
+                    "zh-Hant": "三宮"
+                },
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [954, 956, 958, 960, 962],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Sannomiya",
+                    "ja": "三宮",
+                    "ko": "산노미야",
+                    "zh-Hans": "三宫",
+                    "zh-Hant": "三宮"
+                },
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [964, 966, 968, 970, 972],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Sannomiya",
+                    "ja": "三宮",
+                    "ko": "산노미야",
+                    "zh-Hans": "三宫",
+                    "zh-Hant": "三宮"
+                },
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [974, 976, 978, 980, 982],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Sannomiya",
+                    "ja": "三宮",
+                    "ko": "산노미야",
+                    "zh-Hans": "三宫",
+                    "zh-Hant": "三宮"
+                },
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [984, 986, 988, 990, 992],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Sannomiya",
+                    "ja": "三宮",
+                    "ko": "산노미야",
+                    "zh-Hans": "三宫",
+                    "zh-Hant": "三宮"
+                },
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [994, 996, 998, 1000, 1002],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Sannomiya",
+                    "ja": "三宮",
+                    "ko": "산노미야",
+                    "zh-Hans": "三宫",
+                    "zh-Hant": "三宮"
+                },
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [1004, 1006, 1008, 1010, 1012],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Sannomiya",
+                    "ja": "三宮",
+                    "ko": "산노미야",
+                    "zh-Hans": "三宫",
+                    "zh-Hant": "三宮"
+                },
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [1014, 1016, 1018, 1020, 1022],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Sannomiya",
+                    "ja": "三宮",
+                    "ko": "산노미야",
+                    "zh-Hans": "三宫",
+                    "zh-Hant": "三宮"
+                },
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [1019, 1021, 1023, 1025, 1027],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Sannomiya",
+                    "ja": "三宮",
+                    "ko": "산노미야",
+                    "zh-Hans": "三宫",
+                    "zh-Hant": "三宮"
+                },
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [1029, 1031, 1033, 1035, 1037],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Sannomiya",
+                    "ja": "三宮",
+                    "ko": "산노미야",
+                    "zh-Hans": "三宫",
+                    "zh-Hant": "三宮"
+                },
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [1034, 1036, 1038, 1040, 1042],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Sannomiya",
+                    "ja": "三宮",
+                    "ko": "산노미야",
+                    "zh-Hans": "三宫",
+                    "zh-Hant": "三宮"
+                },
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [1044, 1046, 1048, 1050, 1052],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Sannomiya",
+                    "ja": "三宮",
+                    "ko": "산노미야",
+                    "zh-Hans": "三宫",
+                    "zh-Hant": "三宮"
+                },
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [1049, 1051, 1053, 1055, 1057],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Sannomiya",
+                    "ja": "三宮",
+                    "ko": "산노미야",
+                    "zh-Hans": "三宫",
+                    "zh-Hant": "三宮"
+                },
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [1059, 1061, 1063, 1065, 1067],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Sannomiya",
+                    "ja": "三宮",
+                    "ko": "산노미야",
+                    "zh-Hans": "三宫",
+                    "zh-Hant": "三宮"
+                },
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [1064, 1066, 1068, 1070, 1072],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Sannomiya",
+                    "ja": "三宮",
+                    "ko": "산노미야",
+                    "zh-Hans": "三宫",
+                    "zh-Hant": "三宮"
+                },
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [1074, 1076, 1078, 1080, 1082],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Sannomiya",
+                    "ja": "三宮",
+                    "ko": "산노미야",
+                    "zh-Hans": "三宫",
+                    "zh-Hant": "三宮"
+                },
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [1079, 1081, 1083, 1085, 1087],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Sannomiya",
+                    "ja": "三宮",
+                    "ko": "산노미야",
+                    "zh-Hans": "三宫",
+                    "zh-Hant": "三宮"
+                },
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [1089, 1091, 1093, 1095, 1097],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Sannomiya",
+                    "ja": "三宮",
+                    "ko": "산노미야",
+                    "zh-Hans": "三宫",
+                    "zh-Hant": "三宮"
+                },
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [1094, 1096, 1098, 1100, 1102],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Sannomiya",
+                    "ja": "三宮",
+                    "ko": "산노미야",
+                    "zh-Hans": "三宫",
+                    "zh-Hant": "三宮"
+                },
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [1104, 1106, 1108, 1110, 1112],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Sannomiya",
+                    "ja": "三宮",
+                    "ko": "산노미야",
+                    "zh-Hans": "三宫",
+                    "zh-Hant": "三宮"
+                },
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [1109, 1111, 1113, 1115, 1117],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Sannomiya",
+                    "ja": "三宮",
+                    "ko": "산노미야",
+                    "zh-Hans": "三宫",
+                    "zh-Hant": "三宮"
+                },
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [1119, 1121, 1123, 1125, 1127],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Sannomiya",
+                    "ja": "三宮",
+                    "ko": "산노미야",
+                    "zh-Hans": "三宫",
+                    "zh-Hant": "三宮"
+                },
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [1124, 1126, 1128, 1130, 1132],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Sannomiya",
+                    "ja": "三宮",
+                    "ko": "산노미야",
+                    "zh-Hans": "三宫",
+                    "zh-Hant": "三宮"
+                },
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [1134, 1136, 1138, 1140, 1142],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Sannomiya",
+                    "ja": "三宮",
+                    "ko": "산노미야",
+                    "zh-Hans": "三宫",
+                    "zh-Hant": "三宮"
+                },
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [1139, 1141, 1143, 1145, 1147],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Sannomiya",
+                    "ja": "三宮",
+                    "ko": "산노미야",
+                    "zh-Hans": "三宫",
+                    "zh-Hant": "三宮"
+                },
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [1149, 1151, 1153, 1155, 1157],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Sannomiya",
+                    "ja": "三宮",
+                    "ko": "산노미야",
+                    "zh-Hans": "三宫",
+                    "zh-Hant": "三宮"
+                },
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [1154, 1156, 1158, 1160, 1162],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Sannomiya",
+                    "ja": "三宮",
+                    "ko": "산노미야",
+                    "zh-Hans": "三宫",
+                    "zh-Hant": "三宮"
+                },
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [1164, 1166, 1168, 1170, 1172],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Sannomiya",
+                    "ja": "三宮",
+                    "ko": "산노미야",
+                    "zh-Hans": "三宫",
+                    "zh-Hant": "三宮"
+                },
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [1169, 1171, 1173, 1175, 1177],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Sannomiya",
+                    "ja": "三宮",
+                    "ko": "산노미야",
+                    "zh-Hans": "三宫",
+                    "zh-Hant": "三宮"
+                },
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [1179, 1181, 1183, 1185, 1187],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Sannomiya",
+                    "ja": "三宮",
+                    "ko": "산노미야",
+                    "zh-Hans": "三宫",
+                    "zh-Hant": "三宮"
+                },
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [1184, 1186, 1188, 1190, 1192],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Sannomiya",
+                    "ja": "三宮",
+                    "ko": "산노미야",
+                    "zh-Hans": "三宫",
+                    "zh-Hant": "三宮"
+                },
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [1194, 1196, 1198, 1200, 1202],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Sannomiya",
+                    "ja": "三宮",
+                    "ko": "산노미야",
+                    "zh-Hans": "三宫",
+                    "zh-Hant": "三宮"
+                },
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [1199, 1201, 1203, 1205, 1207],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Sannomiya",
+                    "ja": "三宮",
+                    "ko": "산노미야",
+                    "zh-Hans": "三宫",
+                    "zh-Hant": "三宮"
+                },
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [1209, 1211, 1213, 1215, 1217],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Sannomiya",
+                    "ja": "三宮",
+                    "ko": "산노미야",
+                    "zh-Hans": "三宫",
+                    "zh-Hant": "三宮"
+                },
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [1214, 1216, 1218, 1220, 1222],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Sannomiya",
+                    "ja": "三宮",
+                    "ko": "산노미야",
+                    "zh-Hans": "三宫",
+                    "zh-Hant": "三宮"
+                },
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [1216, 1218, 1220],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [1224, 1226, 1228],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [1226, 1228, 1230, 1232, 1234],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Sannomiya",
+                    "ja": "三宮",
+                    "ko": "산노미야",
+                    "zh-Hans": "三宫",
+                    "zh-Hant": "三宮"
+                },
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [1234, 1236, 1238],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [1236, 1238, 1240, 1242, 1244],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Sannomiya",
+                    "ja": "三宮",
+                    "ko": "산노미야",
+                    "zh-Hans": "三宫",
+                    "zh-Hant": "三宮"
+                },
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [1246, 1248, 1250, 1252, 1254],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Sannomiya",
+                    "ja": "三宮",
+                    "ko": "산노미야",
+                    "zh-Hans": "三宫",
+                    "zh-Hant": "三宮"
+                },
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [1256, 1258, 1260, 1262, 1264],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Sannomiya",
+                    "ja": "三宮",
+                    "ko": "산노미야",
+                    "zh-Hans": "三宫",
+                    "zh-Hant": "三宮"
+                },
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [1266, 1268, 1270, 1272, 1274],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Sannomiya",
+                    "ja": "三宮",
+                    "ko": "산노미야",
+                    "zh-Hans": "三宫",
+                    "zh-Hant": "三宮"
+                },
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [1276, 1278, 1280, 1282, 1284],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Sannomiya",
+                    "ja": "三宮",
+                    "ko": "산노미야",
+                    "zh-Hans": "三宫",
+                    "zh-Hant": "三宮"
+                },
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [1286, 1288, 1290, 1292, 1294],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Sannomiya",
+                    "ja": "三宮",
+                    "ko": "산노미야",
+                    "zh-Hans": "三宫",
+                    "zh-Hant": "三宮"
+                },
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [1299, 1301, 1303, 1305, 1307],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Sannomiya",
+                    "ja": "三宮",
+                    "ko": "산노미야",
+                    "zh-Hans": "三宫",
+                    "zh-Hant": "三宮"
+                },
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [1309, 1311, 1313, 1315, 1317],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Sannomiya",
+                    "ja": "三宮",
+                    "ko": "산노미야",
+                    "zh-Hans": "三宫",
+                    "zh-Hant": "三宮"
+                },
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [1326, 1328, 1330, 1332, 1334],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Sannomiya",
+                    "ja": "三宮",
+                    "ko": "산노미야",
+                    "zh-Hans": "三宫",
+                    "zh-Hant": "三宮"
+                },
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [1338, 1340, 1342, 1344, 1346],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Sannomiya",
+                    "ja": "三宮",
+                    "ko": "산노미야",
+                    "zh-Hans": "三宫",
+                    "zh-Hant": "三宮"
+                },
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [1352, 1354, 1356, 1358, 1360],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Sannomiya",
+                    "ja": "三宮",
+                    "ko": "산노미야",
+                    "zh-Hans": "三宫",
+                    "zh-Hant": "三宮"
+                },
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [1363, 1365, 1367],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [1367, 1369, 1371, 1373, 1375],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Sannomiya",
+                    "ja": "三宮",
+                    "ko": "산노미야",
+                    "zh-Hans": "三宫",
+                    "zh-Hant": "三宮"
+                },
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [1382, 1384, 1386, 1388, 1390],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Sannomiya",
+                    "ja": "三宮",
+                    "ko": "산노미야",
+                    "zh-Hans": "三宫",
+                    "zh-Hant": "三宮"
+                },
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [1397, 1399, 1401, 1403, 1405],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Sannomiya",
+                    "ja": "三宮",
+                    "ko": "산노미야",
+                    "zh-Hans": "三宫",
+                    "zh-Hant": "三宮"
+                },
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [1412, 1414, 1416, 1418, 1420],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Sannomiya",
+                    "ja": "三宮",
+                    "ko": "산노미야",
+                    "zh-Hans": "三宫",
+                    "zh-Hant": "三宮"
+                },
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [1420, 1422, 1424],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [1427, 1429, 1431],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [1436, 1438, 1440, 1442, 1444],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Sannomiya",
+                    "ja": "三宮",
+                    "ko": "산노미야",
+                    "zh-Hans": "三宫",
+                    "zh-Hant": "三宮"
+                },
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [1442, 1444, 1446],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [1457, 1459, 1461],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [1465, 1467, 1469],
+                "terminates": true,
+                "type": "Local"
+            }
+        ],
+        "upHopTimesMinutes": [2, 2, 2, 2]
+    }
+]
