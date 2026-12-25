@@ -14,15 +14,16 @@ Edit `Lines/<Line>/Line.json`, bump `VERSION` to name the release, then:
 
 `validate.swift` compiles the app's real models, so it needs an `Overhead`
 checkout beside this one (or `OVERHEAD_REPO` pointing at it). CI runs all three
-on every push, so a file the app could not read fails there rather than on a
-phone.
+on pushes and pull requests to `main` (skipping Markdown, `.gitignore`, and
+`Scripts/Tohoku/**`-only changes), so a file the app could not read fails there
+rather than on a phone.
 
 ## How the app reads it
 
 `catalog.json` is fetched with a conditional GET, so an unchanged check costs a
 304 and no body. Lines download individually and are verified against their
 `sha256` in the catalog — which is also what decides staleness, not `VERSION`.
-The corpus is ~1.2 MB gzipped, the catalog ~86 KB.
+The corpus is ~3.8 MB gzipped, the catalog ~230 KB.
 
 ## Schema changes
 
