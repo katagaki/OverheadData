@@ -1,0 +1,639 @@
+[
+    {
+        "colorHex": "#F6989D",
+        "delayInfo": {
+            "checkMethod": {
+                "en": "Check JR Hokkaido Train Operation Information for cancellations and delays by section.",
+                "ja": "JR北海道「列車運行情報」で各区間の運休・遅延をご確認ください。"
+            },
+            "statusPageURL": {
+                "en": "https://www3.jrhokkaido.co.jp/webunkou/index_en.html",
+                "ja": "https://www3.jrhokkaido.co.jp/webunkou/"
+            }
+        },
+        "directions": [
+            {
+                "expressSaturdayHolidayRuns": [],
+                "expressWeekdayRuns": [],
+                "id": "static.RailDirection:JR-Hokkaido.NemuroFurano.Furano",
+                "intermediateOrigins": [],
+                "isAscending": true,
+                "name": {
+                    "en": "For Furano",
+                    "ja": "富良野方面",
+                    "ko": "후라노 방면",
+                    "zh-Hans": "富良野方向",
+                    "zh-Hant": "富良野方向"
+                },
+                "saturdayHoliday": {
+                    "bands": [
+                        {
+                            "from": "06:10",
+                            "headwayMinutes": 81
+                        },
+                        {
+                            "from": "07:00",
+                            "headwayMinutes": 149
+                        },
+                        {
+                            "from": "10:00",
+                            "headwayMinutes": 207
+                        },
+                        {
+                            "from": "13:00",
+                            "headwayMinutes": 92
+                        },
+                        {
+                            "from": "14:00",
+                            "headwayMinutes": 84
+                        },
+                        {
+                            "from": "16:00",
+                            "headwayMinutes": 96
+                        },
+                        {
+                            "from": "17:00",
+                            "headwayMinutes": 98
+                        },
+                        {
+                            "from": "19:00",
+                            "headwayMinutes": 142
+                        }
+                    ],
+                    "firstDeparture": "06:10",
+                    "lastDeparture": "21:59",
+                    "trainType": "Local"
+                },
+                "weekday": {
+                    "bands": [
+                        {
+                            "from": "06:10",
+                            "headwayMinutes": 81
+                        },
+                        {
+                            "from": "07:00",
+                            "headwayMinutes": 149
+                        },
+                        {
+                            "from": "10:00",
+                            "headwayMinutes": 207
+                        },
+                        {
+                            "from": "13:00",
+                            "headwayMinutes": 92
+                        },
+                        {
+                            "from": "14:00",
+                            "headwayMinutes": 84
+                        },
+                        {
+                            "from": "16:00",
+                            "headwayMinutes": 96
+                        },
+                        {
+                            "from": "17:00",
+                            "headwayMinutes": 98
+                        },
+                        {
+                            "from": "19:00",
+                            "headwayMinutes": 142
+                        }
+                    ],
+                    "firstDeparture": "06:10",
+                    "lastDeparture": "21:59",
+                    "trainType": "Local"
+                }
+            },
+            {
+                "expressSaturdayHolidayRuns": [],
+                "expressWeekdayRuns": [],
+                "id": "static.RailDirection:JR-Hokkaido.NemuroFurano.Takikawa",
+                "intermediateOrigins": [],
+                "isAscending": false,
+                "name": {
+                    "en": "For Takikawa",
+                    "ja": "滝川方面",
+                    "ko": "다키카와 방면",
+                    "zh-Hans": "泷川方向",
+                    "zh-Hant": "瀧川方向"
+                },
+                "saturdayHoliday": {
+                    "bands": [
+                        {
+                            "from": "06:22",
+                            "headwayMinutes": 79
+                        },
+                        {
+                            "from": "07:00",
+                            "headwayMinutes": 109
+                        },
+                        {
+                            "from": "09:00",
+                            "headwayMinutes": 110
+                        },
+                        {
+                            "from": "11:00",
+                            "headwayMinutes": 224
+                        },
+                        {
+                            "from": "15:00",
+                            "headwayMinutes": 84
+                        },
+                        {
+                            "from": "16:00",
+                            "headwayMinutes": 94
+                        },
+                        {
+                            "from": "18:00",
+                            "headwayMinutes": 178
+                        }
+                    ],
+                    "firstDeparture": "06:22",
+                    "lastDeparture": "21:00",
+                    "trainType": "Local"
+                },
+                "weekday": {
+                    "bands": [
+                        {
+                            "from": "06:22",
+                            "headwayMinutes": 79
+                        },
+                        {
+                            "from": "07:00",
+                            "headwayMinutes": 109
+                        },
+                        {
+                            "from": "09:00",
+                            "headwayMinutes": 110
+                        },
+                        {
+                            "from": "11:00",
+                            "headwayMinutes": 224
+                        },
+                        {
+                            "from": "15:00",
+                            "headwayMinutes": 84
+                        },
+                        {
+                            "from": "16:00",
+                            "headwayMinutes": 94
+                        },
+                        {
+                            "from": "18:00",
+                            "headwayMinutes": 178
+                        }
+                    ],
+                    "firstDeparture": "06:22",
+                    "lastDeparture": "21:00",
+                    "trainType": "Local"
+                }
+            }
+        ],
+        "hopTimesMinutes": [13, 5, 5, 6, 5, 6, 19],
+        "id": "Railway:JR-Hokkaido.NemuroFurano",
+        "isLoop": false,
+        "name": {
+            "en": "Nemuro Main Line (Takikawa–Furano)",
+            "ja": "根室本線（滝川～富良野）",
+            "ko": "네무로 본선 (다키카와–후라노)",
+            "zh-Hans": "根室本线（泷川～富良野）",
+            "zh-Hant": "根室本線（瀧川～富良野）"
+        },
+        "operatorId": "Operator:JR-Hokkaido",
+        "stations": [
+            {
+                "id": "Station:JR-Hokkaido.NemuroFurano.Takikawa",
+                "latitude": 43.555278,
+                "longitude": 141.900807,
+                "name": {
+                    "en": "Takikawa",
+                    "ja": "滝川",
+                    "ko": "다키카와",
+                    "zh-Hans": "泷川",
+                    "zh-Hant": "瀧川"
+                },
+                "stationCode": "A21"
+            },
+            {
+                "id": "Station:JR-Hokkaido.NemuroFurano.Akabira",
+                "latitude": 43.555144,
+                "longitude": 142.048669,
+                "name": {
+                    "en": "Akabira",
+                    "ja": "赤平",
+                    "ko": "아카비라",
+                    "zh-Hans": "赤平",
+                    "zh-Hant": "赤平"
+                },
+                "stationCode": "T23"
+            },
+            {
+                "id": "Station:JR-Hokkaido.NemuroFurano.Moshiri",
+                "latitude": 43.537314,
+                "longitude": 142.082156,
+                "name": {
+                    "en": "Moshiri",
+                    "ja": "茂尻",
+                    "ko": "모시리",
+                    "zh-Hans": "茂尻",
+                    "zh-Hant": "茂尻"
+                },
+                "stationCode": "T24"
+            },
+            {
+                "id": "Station:JR-Hokkaido.NemuroFurano.Hiragishi",
+                "latitude": 43.541401,
+                "longitude": 142.123872,
+                "name": {
+                    "en": "Hiragishi",
+                    "ja": "平岸",
+                    "ko": "히라기시",
+                    "zh-Hans": "平岸",
+                    "zh-Hant": "平岸"
+                },
+                "stationCode": "T25"
+            },
+            {
+                "id": "Station:JR-Hokkaido.NemuroFurano.Ashibetsu",
+                "latitude": 43.516636,
+                "longitude": 142.184543,
+                "name": {
+                    "en": "Ashibetsu",
+                    "ja": "芦別",
+                    "ko": "아시베쓰",
+                    "zh-Hans": "芦别",
+                    "zh-Hant": "蘆別"
+                },
+                "stationCode": "T26"
+            },
+            {
+                "id": "Station:JR-Hokkaido.NemuroFurano.KamiAshibetsu",
+                "latitude": 43.48871,
+                "longitude": 142.210855,
+                "name": {
+                    "en": "Kami-Ashibetsu",
+                    "ja": "上芦別",
+                    "ko": "가미아시베쓰",
+                    "zh-Hans": "上芦别",
+                    "zh-Hant": "上蘆別"
+                },
+                "stationCode": "T27"
+            },
+            {
+                "id": "Station:JR-Hokkaido.NemuroFurano.Nokanan",
+                "latitude": 43.474418,
+                "longitude": 142.261772,
+                "name": {
+                    "en": "Nokanan",
+                    "ja": "野花南",
+                    "ko": "노카난",
+                    "zh-Hans": "野花南",
+                    "zh-Hant": "野花南"
+                },
+                "stationCode": "T28"
+            },
+            {
+                "id": "Station:JR-Hokkaido.NemuroFurano.Furano",
+                "latitude": 43.347114,
+                "longitude": 142.391374,
+                "name": {
+                    "en": "Furano",
+                    "ja": "富良野",
+                    "ko": "후라노",
+                    "zh-Hans": "富良野",
+                    "zh-Hant": "富良野"
+                },
+                "stationCode": "T30"
+            }
+        ],
+        "stopPatterns": [],
+        "throughServices": [],
+        "timetableRuns": [
+            {
+                "ascending": true,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 0,
+                "startsHere": true,
+                "stops": [370, 383, 388, 393, 399, 406, 411, 430],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 0,
+                "startsHere": true,
+                "stops": [451, 464, 468, 473, 480, 485, 491, 510],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 0,
+                "startsHere": true,
+                "stops": [600, 614, 618, 623, 629, 634, 640, 658],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 0,
+                "startsHere": true,
+                "stops": [807, 820, 825, 830, 836, 841, 847, 866],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 0,
+                "startsHere": true,
+                "stops": [899, 912, 917, 922, 932, 937, 943, 961],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 0,
+                "startsHere": true,
+                "stops": [983, 996, 1001, 1006, 1021, 1026, 1032, 1053],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 0,
+                "startsHere": true,
+                "stops": [1079, 1093, 1097, 1102, 1111, 1116, 1122, 1141],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 0,
+                "startsHere": true,
+                "stops": [1177, 1190, 1195, 1200, 1206, 1211, 1217, 1236],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 0,
+                "startsHere": true,
+                "stops": [1319, 1332, 1337, 1342, 1348, 1353, 1359, 1378],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": false,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 7,
+                "startsHere": true,
+                "stops": [382, 400, 406, 413, 420, 425, 432, 447],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": false,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 4,
+                "startsHere": true,
+                "stops": [386, 393, 397, 402, 418],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": false,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 7,
+                "startsHere": true,
+                "stops": [461, 479, 485, 491, 497, 502, 506, 520],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": false,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 7,
+                "startsHere": true,
+                "stops": [570, 587, 593, 598, 605, 609, 614, 626],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": false,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 7,
+                "startsHere": true,
+                "stops": [680, 698, 703, 708, 715, 719, 724, 738],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": false,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 7,
+                "startsHere": true,
+                "stops": [904, 922, 927, 932, 939, 944, 949, 963],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": false,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 7,
+                "startsHere": true,
+                "stops": [988, 1006, 1012, 1017, 1024, 1028, 1033, 1046],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": false,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 7,
+                "startsHere": true,
+                "stops": [1082, 1100, 1106, 1112, 1119, 1124, 1129, 1143],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": false,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 7,
+                "startsHere": true,
+                "stops": [1260, 1278, 1284, 1289, 1296, 1300, 1305, 1318],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": true,
+                "stops": [370, 383, 388, 393, 399, 406, 411, 430],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": true,
+                "stops": [451, 464, 468, 473, 480, 485, 491, 510],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": true,
+                "stops": [600, 614, 618, 623, 629, 634, 640, 658],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": true,
+                "stops": [807, 820, 825, 830, 836, 841, 847, 866],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": true,
+                "stops": [899, 912, 917, 922, 932, 937, 943, 961],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": true,
+                "stops": [983, 996, 1001, 1006, 1021, 1026, 1032, 1053],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": true,
+                "stops": [1079, 1093, 1097, 1102, 1111, 1116, 1122, 1141],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": true,
+                "stops": [1177, 1190, 1195, 1200, 1206, 1211, 1217, 1236],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": true,
+                "stops": [1319, 1332, 1337, 1342, 1348, 1353, 1359, 1378],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": false,
+                "calendar": "Weekday",
+                "startIndex": 7,
+                "startsHere": true,
+                "stops": [382, 400, 406, 413, 420, 425, 432, 447],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": false,
+                "calendar": "Weekday",
+                "startIndex": 4,
+                "startsHere": true,
+                "stops": [386, 393, 397, 402, 418],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": false,
+                "calendar": "Weekday",
+                "startIndex": 7,
+                "startsHere": true,
+                "stops": [461, 479, 485, 491, 497, 502, 506, 520],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": false,
+                "calendar": "Weekday",
+                "startIndex": 7,
+                "startsHere": true,
+                "stops": [570, 587, 593, 598, 605, 609, 614, 626],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": false,
+                "calendar": "Weekday",
+                "startIndex": 7,
+                "startsHere": true,
+                "stops": [680, 698, 703, 708, 715, 719, 724, 738],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": false,
+                "calendar": "Weekday",
+                "startIndex": 7,
+                "startsHere": true,
+                "stops": [904, 922, 927, 932, 939, 944, 949, 963],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": false,
+                "calendar": "Weekday",
+                "startIndex": 7,
+                "startsHere": true,
+                "stops": [988, 1006, 1012, 1017, 1024, 1028, 1033, 1046],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": false,
+                "calendar": "Weekday",
+                "startIndex": 7,
+                "startsHere": true,
+                "stops": [1082, 1100, 1106, 1112, 1119, 1124, 1129, 1143],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": false,
+                "calendar": "Weekday",
+                "startIndex": 7,
+                "startsHere": true,
+                "stops": [1260, 1278, 1284, 1289, 1296, 1300, 1305, 1318],
+                "terminates": true,
+                "type": "Local"
+            }
+        ],
+        "upHopTimesMinutes": [14, 5, 4, 7, 5, 6, 18]
+    }
+]
