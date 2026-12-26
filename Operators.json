@@ -1006,9 +1006,14 @@
             "searchTerms": ["こみなと", "kominato"],
             "serviceRule": {
                 "end": "★",
+                "fieldEnd": "。",
+                "fieldStart": "▼小湊鉄道線",
                 "format": "html",
                 "interval": 180,
-                "start": "<b>【運行情報】</b>"
+                "start": "<b>【運行情報】</b>",
+                "statuses": {
+                    "五井駅～高滝駅間で、平常通り列車を運行しています": "normal"
+                }
             },
             "website": "https://www.kominato.co.jp/"
         },
@@ -1111,6 +1116,27 @@
                 "interval": 180,
                 "start": "<div class=\"swiper-slide p-trafficinfo__text\">"
             },
+            "supplementalServiceRule": {
+                "end": "</tr>",
+                "fieldEnd": "</td>",
+                "fieldStart": "</a></td><td>",
+                "format": "html",
+                "interval": 300,
+                "lineKeys": {
+                    "Railway:Yagan.AizuKinugawa": "184"
+                },
+                "sourceName": "Yahoo!乗換案内",
+                "start": "<tr><td><a href=\"/diainfo/{line}/0\">",
+                "statuses": {
+                    "一部運休": "partial",
+                    "列車遅延": "delayed",
+                    "平常運転": "normal",
+                    "運転変更": "disrupted",
+                    "運転状況": "disrupted",
+                    "運転見合わせ": "suspended"
+                },
+                "url": "https://transit.yahoo.co.jp/diainfo/area/4"
+            },
             "website": "https://www.yagan.co.jp/"
         },
         {
@@ -1130,6 +1156,27 @@
                 "format": "html",
                 "interval": 180,
                 "start": "運行情報<p>"
+            },
+            "supplementalServiceRule": {
+                "end": "</tr>",
+                "fieldEnd": "</td>",
+                "fieldStart": "</a></td><td>",
+                "format": "html",
+                "interval": 300,
+                "lineKeys": {
+                    "Railway:KashimaRinkai.OaraiKashima": "186"
+                },
+                "sourceName": "Yahoo!乗換案内",
+                "start": "<tr><td><a href=\"/diainfo/{line}/0\">",
+                "statuses": {
+                    "一部運休": "partial",
+                    "列車遅延": "delayed",
+                    "平常運転": "normal",
+                    "運転変更": "disrupted",
+                    "運転状況": "disrupted",
+                    "運転見合わせ": "suspended"
+                },
+                "url": "https://transit.yahoo.co.jp/diainfo/area/4"
             },
             "website": "https://www.rintetsu.co.jp/"
         },
@@ -1235,6 +1282,26 @@
                 "format": "html",
                 "interval": 180,
                 "start": "<span id=\"alert_message\">",
+                "url": "https://www.takaotozan.co.jp/"
+            },
+            "supplementalServiceRule": {
+                "datedEntry": true,
+                "end": "<span id=\"lift\">",
+                "fieldEnd": "</span>",
+                "fieldStart": "ケーブルカー</span><br />",
+                "format": "html",
+                "interval": 180,
+                "lineKeys": {
+                    "Railway:TakaoTozan.Cable": "ケーブルカー"
+                },
+                "start": "本日の運行<br>（",
+                "statuses": {
+                    "終日運休": "suspended",
+                    "運休": "suspended",
+                    "運休中": "suspended",
+                    "運転中止": "suspended",
+                    "運転見合わせ": "suspended"
+                },
                 "url": "https://www.takaotozan.co.jp/"
             },
             "website": "https://www.takaotozan.co.jp/"
