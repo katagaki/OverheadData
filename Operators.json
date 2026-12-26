@@ -2835,6 +2835,98 @@
                 "url": "https://transit.yahoo.co.jp/diainfo/area/6"
             },
             "website": "https://wakayama-dentetsu.co.jp/"
+        },
+        {
+            "brandColorHex": "#45B035",
+            "id": "Operator:JR-Hokkaido",
+            "name": {
+                "en": "JR Hokkaido",
+                "ja": "JR北海道",
+                "ko": "JR 홋카이도",
+                "zh-Hans": "JR北海道",
+                "zh-Hant": "JR北海道"
+            },
+            "order": 89,
+            "searchTerms": ["北海道旅客鉄道", "JR北海道", "JR Hokkaido", "ほっかいどう"],
+            "serviceRule": {
+                "end": "</tr>",
+                "fieldEnd": "</td>",
+                "fieldStart": "</a></td><td>",
+                "format": "html",
+                "interval": 300,
+                "lineKeys": {
+                    "Railway:JR-Hokkaido.Chitose": "11/0",
+                    "Railway:JR-Hokkaido.ChitoseAirport": "11/0",
+                    "Railway:JR-Hokkaido.Furano": "429/0",
+                    "Railway:JR-Hokkaido.GakuenToshi": "12/0",
+                    "Railway:JR-Hokkaido.Hakodate": "9/434",
+                    "Railway:JR-Hokkaido.HakodateAsahikawa": "9/436",
+                    "Railway:JR-Hokkaido.HakodateIwamizawa": "9/10",
+                    "Railway:JR-Hokkaido.HakodateOtaru": "9/435",
+                    "Railway:JR-Hokkaido.HakodateSapporo": "9/9",
+                    "Railway:JR-Hokkaido.Hanasaki": "439/0",
+                    "Railway:JR-Hokkaido.Hidaka": "431/0",
+                    "Railway:JR-Hokkaido.Muroran": "432/432",
+                    "Railway:JR-Hokkaido.MuroranEast": "432/433",
+                    "Railway:JR-Hokkaido.MuroranWest": "432/432",
+                    "Railway:JR-Hokkaido.Nemuro": "428/0",
+                    "Railway:JR-Hokkaido.NemuroFurano": "427/0",
+                    "Railway:JR-Hokkaido.Sawara": "9/434",
+                    "Railway:JR-Hokkaido.Sekihoku": "424/0",
+                    "Railway:JR-Hokkaido.Sekisho": "430/0",
+                    "Railway:JR-Hokkaido.Senmo": "425/0",
+                    "Railway:JR-Hokkaido.Soya": "423/0"
+                },
+                "sourceName": "Yahoo!乗換案内",
+                "start": "<tr><td><a href=\"/diainfo/{line}\">",
+                "statuses": {
+                    "一部運休": "partial",
+                    "列車遅延": "delayed",
+                    "平常運転": "normal",
+                    "運転変更": "disrupted",
+                    "運転状況": "disrupted",
+                    "運転見合わせ": "suspended"
+                },
+                "url": "https://transit.yahoo.co.jp/diainfo/area/2"
+            },
+            "website": "https://www.jrhokkaido.co.jp/"
+        },
+        {
+            "brandColorHex": "#0072BC",
+            "id": "Operator:SapporoMunicipal",
+            "name": {
+                "en": "Sapporo Municipal Subway",
+                "ja": "札幌市営地下鉄",
+                "ko": "삿포로 시영 지하철",
+                "zh-Hans": "札幌市营地铁",
+                "zh-Hant": "札幌市營地鐵"
+            },
+            "order": 90,
+            "searchTerms": ["札幌市交通局", "札幌市営地下鉄", "さっぽろ", "Sapporo Subway"],
+            "serviceRule": {
+                "end": "</tr>",
+                "fieldEnd": "</td>",
+                "fieldStart": "</a></td><td>",
+                "format": "html",
+                "interval": 300,
+                "lineKeys": {
+                    "Railway:SapporoMunicipal.Namboku": "14/0",
+                    "Railway:SapporoMunicipal.Toho": "15/0",
+                    "Railway:SapporoMunicipal.Tozai": "13/0"
+                },
+                "sourceName": "Yahoo!乗換案内",
+                "start": "<tr><td><a href=\"/diainfo/{line}\">",
+                "statuses": {
+                    "一部運休": "partial",
+                    "列車遅延": "delayed",
+                    "平常運転": "normal",
+                    "運転変更": "disrupted",
+                    "運転状況": "disrupted",
+                    "運転見合わせ": "suspended"
+                },
+                "url": "https://transit.yahoo.co.jp/diainfo/area/2"
+            },
+            "website": "https://www.city.sapporo.jp/st/"
         }
     ]
 }

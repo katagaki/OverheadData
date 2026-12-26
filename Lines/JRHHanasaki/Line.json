@@ -1,0 +1,642 @@
+[
+    {
+        "colorHex": "#808080",
+        "delayInfo": {
+            "checkMethod": {
+                "en": "Check JR Hokkaido Train Operation Information for cancellations and delays by section.",
+                "ja": "JR北海道「列車運行情報」で各区間の運休・遅延をご確認ください。"
+            },
+            "statusPageURL": {
+                "en": "https://www3.jrhokkaido.co.jp/webunkou/index_en.html",
+                "ja": "https://www3.jrhokkaido.co.jp/webunkou/"
+            }
+        },
+        "directions": [
+            {
+                "expressSaturdayHolidayRuns": [],
+                "expressWeekdayRuns": [],
+                "id": "static.RailDirection:JR-Hokkaido.Hanasaki.Nemuro",
+                "intermediateOrigins": [],
+                "isAscending": true,
+                "name": {
+                    "en": "For Nemuro",
+                    "ja": "根室方面",
+                    "ko": "네무로 방면",
+                    "zh-Hans": "根室方向",
+                    "zh-Hant": "根室方向"
+                },
+                "saturdayHoliday": {
+                    "bands": [
+                        {
+                            "from": "08:21",
+                            "headwayMinutes": 172
+                        },
+                        {
+                            "from": "11:00",
+                            "headwayMinutes": 147
+                        },
+                        {
+                            "from": "13:00",
+                            "headwayMinutes": 144
+                        },
+                        {
+                            "from": "16:00",
+                            "headwayMinutes": 216
+                        },
+                        {
+                            "from": "19:00",
+                            "headwayMinutes": 139
+                        }
+                    ],
+                    "firstDeparture": "08:21",
+                    "lastDeparture": "21:59",
+                    "trainType": "Local"
+                },
+                "weekday": {
+                    "bands": [
+                        {
+                            "from": "08:21",
+                            "headwayMinutes": 172
+                        },
+                        {
+                            "from": "11:00",
+                            "headwayMinutes": 147
+                        },
+                        {
+                            "from": "13:00",
+                            "headwayMinutes": 144
+                        },
+                        {
+                            "from": "16:00",
+                            "headwayMinutes": 216
+                        },
+                        {
+                            "from": "19:00",
+                            "headwayMinutes": 139
+                        }
+                    ],
+                    "firstDeparture": "08:21",
+                    "lastDeparture": "21:59",
+                    "trainType": "Local"
+                }
+            },
+            {
+                "expressSaturdayHolidayRuns": [],
+                "expressWeekdayRuns": [],
+                "id": "static.RailDirection:JR-Hokkaido.Hanasaki.Kushiro",
+                "intermediateOrigins": [],
+                "isAscending": false,
+                "name": {
+                    "en": "For Kushiro",
+                    "ja": "釧路方面",
+                    "ko": "구시로 방면",
+                    "zh-Hans": "钏路方向",
+                    "zh-Hant": "釧路方向"
+                },
+                "saturdayHoliday": {
+                    "bands": [
+                        {
+                            "from": "08:27",
+                            "headwayMinutes": 165
+                        },
+                        {
+                            "from": "11:00",
+                            "headwayMinutes": 144
+                        },
+                        {
+                            "from": "13:00",
+                            "headwayMinutes": 152
+                        },
+                        {
+                            "from": "16:00",
+                            "headwayMinutes": 171
+                        }
+                    ],
+                    "firstDeparture": "08:27",
+                    "lastDeparture": "18:59",
+                    "trainType": "Local"
+                },
+                "weekday": {
+                    "bands": [
+                        {
+                            "from": "08:27",
+                            "headwayMinutes": 165
+                        },
+                        {
+                            "from": "11:00",
+                            "headwayMinutes": 144
+                        },
+                        {
+                            "from": "13:00",
+                            "headwayMinutes": 152
+                        },
+                        {
+                            "from": "16:00",
+                            "headwayMinutes": 171
+                        }
+                    ],
+                    "firstDeparture": "08:27",
+                    "lastDeparture": "18:59",
+                    "trainType": "Local"
+                }
+            }
+        ],
+        "hopTimesMinutes": [4.5, 2, 5.5, 17, 10, 8.5, 7.5, 22, 7, 9, 7, 15, 13, 5, 7, 11],
+        "id": "Railway:JR-Hokkaido.Hanasaki",
+        "isLoop": false,
+        "name": {
+            "en": "Hanasaki Line",
+            "ja": "花咲線",
+            "ko": "하나사키선",
+            "zh-Hans": "花咲线",
+            "zh-Hant": "花咲線"
+        },
+        "operatorId": "Operator:JR-Hokkaido",
+        "platforms": {
+            "Station:JR-Hokkaido.Hanasaki.Akkeshi|A": "1・2",
+            "Station:JR-Hokkaido.Hanasaki.Akkeshi|D": "1",
+            "Station:JR-Hokkaido.Hanasaki.Chanai|A": "1",
+            "Station:JR-Hokkaido.Hanasaki.Chanai|D": "2",
+            "Station:JR-Hokkaido.Hanasaki.HigashiKushiro|A": "2",
+            "Station:JR-Hokkaido.Hanasaki.HigashiKushiro|D": "2",
+            "Station:JR-Hokkaido.Hanasaki.KamiOboro|A": "2",
+            "Station:JR-Hokkaido.Hanasaki.KamiOboro|D": "1",
+            "Station:JR-Hokkaido.Hanasaki.Ochiishi|A": "2",
+            "Station:JR-Hokkaido.Hanasaki.Ochiishi|D": "1"
+        },
+        "runPlatforms": {
+            "SaturdayHoliday|A|Station:JR-Hokkaido.Hanasaki.Akkeshi": {
+                "09:15": "2",
+                "12:01": "1",
+                "14:31": "1",
+                "17:03": "1"
+            },
+            "SaturdayHoliday|A|Station:JR-Hokkaido.Hanasaki.Kushiro": {
+                "08:21": "4",
+                "11:13": "2",
+                "13:40": "2",
+                "16:04": "4",
+                "19:40": "1",
+                "21:59": "2"
+            },
+            "Weekday|A|Station:JR-Hokkaido.Hanasaki.Akkeshi": {
+                "09:15": "2",
+                "12:01": "1",
+                "14:31": "1",
+                "17:03": "1"
+            },
+            "Weekday|A|Station:JR-Hokkaido.Hanasaki.Kushiro": {
+                "08:21": "4",
+                "11:13": "2",
+                "13:40": "2",
+                "16:04": "4",
+                "19:40": "1",
+                "21:59": "2"
+            }
+        },
+        "stations": [
+            {
+                "id": "Station:JR-Hokkaido.Hanasaki.Kushiro",
+                "latitude": 42.990584,
+                "longitude": 144.381983,
+                "name": {
+                    "en": "Kushiro",
+                    "ja": "釧路",
+                    "ko": "구시로",
+                    "zh-Hans": "钏路",
+                    "zh-Hant": "釧路"
+                },
+                "stationCode": "K53"
+            },
+            {
+                "id": "Station:JR-Hokkaido.Hanasaki.HigashiKushiro",
+                "latitude": 42.995207,
+                "longitude": 144.411307,
+                "name": {
+                    "en": "Higashi-Kushiro",
+                    "ja": "東釧路",
+                    "ko": "히가시쿠시로",
+                    "zh-Hans": "东钏路",
+                    "zh-Hant": "東釧路"
+                },
+                "stationCode": "B54"
+            },
+            {
+                "id": "Station:JR-Hokkaido.Hanasaki.Musa",
+                "latitude": 42.991364,
+                "longitude": 144.426681,
+                "name": {
+                    "en": "Musa",
+                    "ja": "武佐",
+                    "ko": "무사",
+                    "zh-Hans": "武佐",
+                    "zh-Hant": "武佐"
+                },
+                "stationCode": ""
+            },
+            {
+                "id": "Station:JR-Hokkaido.Hanasaki.Beppo",
+                "latitude": 42.994384,
+                "longitude": 144.469596,
+                "name": {
+                    "en": "Beppo",
+                    "ja": "別保",
+                    "ko": "벳포",
+                    "zh-Hans": "别保",
+                    "zh-Hant": "別保"
+                },
+                "stationCode": ""
+            },
+            {
+                "id": "Station:JR-Hokkaido.Hanasaki.KamiOboro",
+                "latitude": 43.032893,
+                "longitude": 144.61239,
+                "name": {
+                    "en": "Kami-Oboro",
+                    "ja": "上尾幌",
+                    "ko": "가미오보로",
+                    "zh-Hans": "上尾幌",
+                    "zh-Hant": "上尾幌"
+                },
+                "stationCode": ""
+            },
+            {
+                "id": "Station:JR-Hokkaido.Hanasaki.Oboro",
+                "latitude": 43.018463,
+                "longitude": 144.703758,
+                "name": {
+                    "en": "Oboro",
+                    "ja": "尾幌",
+                    "ko": "오보로",
+                    "zh-Hans": "尾幌",
+                    "zh-Hant": "尾幌"
+                },
+                "stationCode": ""
+            },
+            {
+                "id": "Station:JR-Hokkaido.Hanasaki.Monshizu",
+                "latitude": 43.057581,
+                "longitude": 144.782638,
+                "name": {
+                    "en": "Monshizu",
+                    "ja": "門静",
+                    "ko": "몬시즈",
+                    "zh-Hans": "门静",
+                    "zh-Hant": "門靜"
+                },
+                "stationCode": ""
+            },
+            {
+                "id": "Station:JR-Hokkaido.Hanasaki.Akkeshi",
+                "latitude": 43.056248,
+                "longitude": 144.841355,
+                "name": {
+                    "en": "Akkeshi",
+                    "ja": "厚岸",
+                    "ko": "앗케시",
+                    "zh-Hans": "厚岸",
+                    "zh-Hant": "厚岸"
+                },
+                "stationCode": ""
+            },
+            {
+                "id": "Station:JR-Hokkaido.Hanasaki.Chanai",
+                "latitude": 43.129266,
+                "longitude": 145.02801,
+                "name": {
+                    "en": "Chanai",
+                    "ja": "茶内",
+                    "ko": "자나이",
+                    "zh-Hans": "茶内",
+                    "zh-Hant": "茶內"
+                },
+                "stationCode": ""
+            },
+            {
+                "id": "Station:JR-Hokkaido.Hanasaki.Hamanaka",
+                "latitude": 43.15754,
+                "longitude": 145.099657,
+                "name": {
+                    "en": "Hamanaka",
+                    "ja": "浜中",
+                    "ko": "하마나카",
+                    "zh-Hans": "滨中",
+                    "zh-Hant": "濱中"
+                },
+                "stationCode": ""
+            },
+            {
+                "id": "Station:JR-Hokkaido.Hanasaki.Anebetsu",
+                "latitude": 43.196201,
+                "longitude": 145.194716,
+                "name": {
+                    "en": "Anebetsu",
+                    "ja": "姉別",
+                    "ko": "아네베쓰",
+                    "zh-Hans": "姊别",
+                    "zh-Hant": "姊別"
+                },
+                "stationCode": ""
+            },
+            {
+                "id": "Station:JR-Hokkaido.Hanasaki.Attoko",
+                "latitude": 43.228224,
+                "longitude": 145.252096,
+                "name": {
+                    "en": "Attoko",
+                    "ja": "厚床",
+                    "ko": "앗토코",
+                    "zh-Hans": "厚床",
+                    "zh-Hant": "厚牀"
+                },
+                "stationCode": ""
+            },
+            {
+                "id": "Station:JR-Hokkaido.Hanasaki.Bettoga",
+                "latitude": 43.218427,
+                "longitude": 145.423593,
+                "name": {
+                    "en": "Bettoga",
+                    "ja": "別当賀",
+                    "ko": "벳토가",
+                    "zh-Hans": "别当贺",
+                    "zh-Hant": "別當賀"
+                },
+                "stationCode": ""
+            },
+            {
+                "id": "Station:JR-Hokkaido.Hanasaki.Ochiishi",
+                "latitude": 43.198335,
+                "longitude": 145.519449,
+                "name": {
+                    "en": "Ochiishi",
+                    "ja": "落石",
+                    "ko": "오치이시",
+                    "zh-Hans": "落石",
+                    "zh-Hant": "落石"
+                },
+                "stationCode": ""
+            },
+            {
+                "id": "Station:JR-Hokkaido.Hanasaki.Kombumori",
+                "latitude": 43.228593,
+                "longitude": 145.542444,
+                "name": {
+                    "en": "Kombumori",
+                    "ja": "昆布盛",
+                    "ko": "곤부모리",
+                    "zh-Hans": "昆布盛",
+                    "zh-Hant": "昆布盛"
+                },
+                "stationCode": ""
+            },
+            {
+                "id": "Station:JR-Hokkaido.Hanasaki.NishiWada",
+                "latitude": 43.268043,
+                "longitude": 145.541817,
+                "name": {
+                    "en": "Nishi-Wada",
+                    "ja": "西和田",
+                    "ko": "니시와다",
+                    "zh-Hans": "西和田",
+                    "zh-Hant": "西和田"
+                },
+                "stationCode": ""
+            },
+            {
+                "id": "Station:JR-Hokkaido.Hanasaki.Nemuro",
+                "latitude": 43.326923,
+                "longitude": 145.582707,
+                "name": {
+                    "en": "Nemuro",
+                    "ja": "根室",
+                    "ko": "네무로",
+                    "zh-Hans": "根室",
+                    "zh-Hant": "根室"
+                },
+                "stationCode": ""
+            }
+        ],
+        "stopPatterns": [],
+        "throughServices": [],
+        "timetableRuns": [
+            {
+                "ascending": true,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 0,
+                "startsHere": true,
+                "stops": [501, 505, 508, 513, 528, 537, 545, 555, 581, 588, 597, 604, 619, 632, 637, 642, 653],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 0,
+                "startsHere": true,
+                "stops": [673, 677, 679, 684, 700, -1, -1, 721, 743, 750, -1, 765, -1, 789, -1, -1, 806],
+                "terminates": true,
+                "type": "Rapid"
+            },
+            {
+                "ascending": true,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 0,
+                "startsHere": true,
+                "stops": [820, 824, 827, 832, 848, 857, 865, 871, 890, 897, 906, 913, 927, 938, 943, -1, 958],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 0,
+                "startsHere": true,
+                "stops": [964, 969, 971, 977, 995, 1006, 1015, 1023, 1048, 1057, 1067, 1074, -1, 1104, 1109, 1116, 1128],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 0,
+                "startsHere": true,
+                "stops": [1180, 1185, 1187, 1193, 1211, 1222, 1231, 1242, 1264, 1273, 1283, 1291, 1307, 1321, 1326, 1333, 1345],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 0,
+                "startsHere": true,
+                "stops": [1319, 1324, 1326, 1332, 1350, 1361, 1370, 1376],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": false,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 7,
+                "startsHere": true,
+                "stops": [404, 410, 419, 429, 445, 451, 455, 460],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": false,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 16,
+                "startsHere": true,
+                "stops": [507, 518, 523, 528, 542, 557, 563, 574, 581, 604, 613, 621, 630, 645, 650, 653, 658],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": false,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 16,
+                "startsHere": true,
+                "stops": [672, 683, 688, 693, 704, 720, -1, 735, 743, 761, -1, -1, -1, -1, -1, -1, 803],
+                "terminates": true,
+                "type": "Rapid"
+            },
+            {
+                "ascending": false,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 16,
+                "startsHere": true,
+                "stops": [816, 826, 832, 836, 848, 863, 870, 880, 890, 910, 916, 925, 935, 951, 956, 959, 963],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": false,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 16,
+                "startsHere": true,
+                "stops": [968, 980, 986, 992, 1006, 1022, 1030, 1041, 1048, 1071, 1076, 1087, 1098, 1116, 1122, 1126, 1130],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": false,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 16,
+                "startsHere": true,
+                "stops": [1139, 1151, 1157, 1163, 1177, 1193, 1201, 1212, 1219, 1242, 1247, 1258, 1269, 1287, 1293, 1296, 1300],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": true,
+                "stops": [501, 505, 508, 513, 528, 537, 545, 555, 581, 588, 597, 604, 619, 632, 637, 642, 653],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": true,
+                "stops": [673, 677, 679, 684, 700, -1, -1, 721, 743, 750, -1, 765, -1, 789, -1, -1, 806],
+                "terminates": true,
+                "type": "Rapid"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": true,
+                "stops": [820, 824, 827, 832, 848, 857, 865, 871, 890, 897, 906, 913, 927, 938, 943, -1, 958],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": true,
+                "stops": [964, 969, 971, 977, 995, 1006, 1015, 1023, 1048, 1057, 1067, 1074, -1, 1104, 1109, 1116, 1128],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": true,
+                "stops": [1180, 1185, 1187, 1193, 1211, 1222, 1231, 1242, 1264, 1273, 1283, 1291, 1307, 1321, 1326, 1333, 1345],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": true,
+                "stops": [1319, 1324, 1326, 1332, 1350, 1361, 1370, 1376],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": false,
+                "calendar": "Weekday",
+                "startIndex": 7,
+                "startsHere": true,
+                "stops": [404, 410, 419, 429, 445, 451, 455, 460],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": false,
+                "calendar": "Weekday",
+                "startIndex": 16,
+                "startsHere": true,
+                "stops": [507, 518, 523, 528, 542, 557, 563, 574, 581, 604, 613, 621, 630, 645, 650, 653, 658],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": false,
+                "calendar": "Weekday",
+                "startIndex": 16,
+                "startsHere": true,
+                "stops": [672, 683, 688, 693, 704, 720, -1, 735, 743, 761, -1, -1, -1, -1, -1, -1, 803],
+                "terminates": true,
+                "type": "Rapid"
+            },
+            {
+                "ascending": false,
+                "calendar": "Weekday",
+                "startIndex": 16,
+                "startsHere": true,
+                "stops": [816, 826, 832, 836, 848, 863, 870, 880, 890, 910, 916, 925, 935, 951, 956, 959, 963],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": false,
+                "calendar": "Weekday",
+                "startIndex": 16,
+                "startsHere": true,
+                "stops": [968, 980, 986, 992, 1006, 1022, 1030, 1041, 1048, 1071, 1076, 1087, 1098, 1116, 1122, 1126, 1130],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": false,
+                "calendar": "Weekday",
+                "startIndex": 16,
+                "startsHere": true,
+                "stops": [1139, 1151, 1157, 1163, 1177, 1193, 1201, 1212, 1219, 1242, 1247, 1258, 1269, 1287, 1293, 1296, 1300],
+                "terminates": true,
+                "type": "Local"
+            }
+        ],
+        "upHopTimesMinutes": [4.5, 3.5, 6, 16, 10, 9, 6, 23, 7, 11, 7.5, 16, 14, 5, 6, 11]
+    }
+]
