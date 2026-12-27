@@ -29,23 +29,87 @@
                 "saturdayHoliday": {
                     "bands": [
                         {
-                            "from": "06:00",
+                            "from": "05:43",
+                            "headwayMinutes": 60
+                        },
+                        {
+                            "from": "09:20",
+                            "headwayMinutes": 30
+                        },
+                        {
+                            "from": "11:18",
+                            "headwayMinutes": 60
+                        },
+                        {
+                            "from": "12:22",
+                            "headwayMinutes": 30
+                        },
+                        {
+                            "from": "15:12",
+                            "headwayMinutes": 60
+                        },
+                        {
+                            "from": "16:13",
+                            "headwayMinutes": 30
+                        },
+                        {
+                            "from": "17:14",
+                            "headwayMinutes": 60
+                        },
+                        {
+                            "from": "19:23",
+                            "headwayMinutes": 30
+                        },
+                        {
+                            "from": "20:19",
                             "headwayMinutes": 60
                         }
                     ],
-                    "firstDeparture": "06:00",
-                    "lastDeparture": "23:00",
+                    "firstDeparture": "05:43",
+                    "lastDeparture": "22:34",
                     "trainType": "Local"
                 },
                 "weekday": {
                     "bands": [
                         {
-                            "from": "06:00",
+                            "from": "05:43",
+                            "headwayMinutes": 60
+                        },
+                        {
+                            "from": "09:20",
+                            "headwayMinutes": 30
+                        },
+                        {
+                            "from": "11:18",
+                            "headwayMinutes": 60
+                        },
+                        {
+                            "from": "12:22",
+                            "headwayMinutes": 30
+                        },
+                        {
+                            "from": "15:12",
+                            "headwayMinutes": 60
+                        },
+                        {
+                            "from": "16:13",
+                            "headwayMinutes": 30
+                        },
+                        {
+                            "from": "17:14",
+                            "headwayMinutes": 60
+                        },
+                        {
+                            "from": "19:23",
+                            "headwayMinutes": 30
+                        },
+                        {
+                            "from": "20:19",
                             "headwayMinutes": 60
                         }
                     ],
-                    "firstDeparture": "06:00",
-                    "lastDeparture": "23:00",
+                    "firstDeparture": "05:43",
+                    "lastDeparture": "22:34",
                     "trainType": "Local"
                 }
             },
@@ -53,7 +117,23 @@
                 "expressSaturdayHolidayRuns": [],
                 "expressWeekdayRuns": [],
                 "id": "static.RailDirection:KyotoTango.Miyatoyo.Miyazu",
-                "intermediateOrigins": [],
+                "intermediateOrigins": [
+                    {
+                        "saturdayHolidayDepartures": ["05:55", "06:39", "09:33", "11:34", "12:40", "16:21", "20:32"],
+                        "stationId": "Station:KyotoTango.Miyatoyo.Amino",
+                        "weekdayDepartures": ["05:55", "06:39", "09:33", "11:34", "12:40", "16:21", "20:32"]
+                    },
+                    {
+                        "saturdayHolidayDepartures": ["13:47", "15:51"],
+                        "stationId": "Station:KyotoTango.Miyatoyo.Amanohashidate",
+                        "weekdayDepartures": ["13:47", "15:51"]
+                    },
+                    {
+                        "saturdayHolidayDepartures": ["14:56"],
+                        "stationId": "Station:KyotoTango.Miyatoyo.Mineyama",
+                        "weekdayDepartures": ["14:56"]
+                    }
+                ],
                 "isAscending": false,
                 "name": {
                     "en": "For Miyazu",
@@ -110,7 +190,7 @@
                 }
             }
         ],
-        "hopTimesMinutes": [3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3],
+        "hopTimesMinutes": [7, 5, 5, 10, 6, 9, 8, 8, 5, 4, 11, 4],
         "id": "Railway:KyotoTango.Miyatoyo",
         "isLoop": false,
         "name": {
@@ -294,68 +374,662 @@
             }
         ],
         "stopPatterns": [],
-        "throughServices": [],
+        "throughServices": [
+            {
+                "connectingLineId": "Railway:KyotoTango.Miyamai",
+                "end": "descending",
+                "junctionStationId": "Station:KyotoTango.Miyatoyo.Miyazu",
+                "lineName": {
+                    "en": "Kyoto Tango Railway Miyamai Line",
+                    "ja": "京都丹後鉄道宮舞線",
+                    "ko": "교토 탄고 철도 미야마이선",
+                    "zh-Hans": "京都丹后铁道宫舞线",
+                    "zh-Hant": "京都丹後鐵道宮舞線"
+                },
+                "toward": {
+                    "en": "for Nishimaizuru",
+                    "ja": "西舞鶴方面",
+                    "ko": "니시마이즈루 방면",
+                    "zh-Hans": "西舞鹤方向",
+                    "zh-Hant": "西舞鶴方向"
+                }
+            },
+            {
+                "connectingLineId": "Railway:KyotoTango.Miyafuku",
+                "end": "descending",
+                "junctionStationId": "Station:KyotoTango.Miyatoyo.Miyazu",
+                "lineName": {
+                    "en": "Kyoto Tango Railway Miyafuku Line",
+                    "ja": "京都丹後鉄道宮福線",
+                    "ko": "교토 탄고 철도 미야후쿠선",
+                    "zh-Hans": "京都丹后铁道宫福线",
+                    "zh-Hant": "京都丹後鐵道宮福線"
+                },
+                "toward": {
+                    "en": "for Fukuchiyama",
+                    "ja": "福知山方面",
+                    "ko": "후쿠치야마 방면",
+                    "zh-Hans": "福知山方向",
+                    "zh-Hant": "福知山方向"
+                }
+            }
+        ],
         "timetableRuns": [
             {
-                "ascending": false,
+                "ascending": true,
                 "calendar": "SaturdayHoliday",
-                "startIndex": 12,
+                "startIndex": 0,
+                "startsHere": true,
+                "stops": [343, 349, 354, 359, 370, 376, 385, 393, 402, 407, 417, 428, 433],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 0,
                 "startsHere": false,
-                "stops": [378, 383, 394, 398, 405, 412, 420, 428, 434, 443, 448, 453, 461],
+                "stops": [409, 416, 420, 425, 434, 449, 458, 465, 474, 478, 482, 492, 497],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [458, 465, 470, 476, 485, 497, 510, 517, 525, 529, 537, 547, 552],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [500, 507, 512, 517, 526, 532, 540],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [560, 592, 597, 602, 611, 618, 625],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [567, 574, -1, 582, 590, 596, 605, 611, 618, -1, 625, -1, 638],
+                "terminates": true,
+                "type": "LimitedExpress"
+            },
+            {
+                "ascending": true,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [623, 644, 649, 656, 666, 672, 686, 694, 701, 706, 710, 720, 725],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [634, 639],
+                "terminates": true,
+                "type": "LimitedExpress"
+            },
+            {
+                "ascending": true,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [678, 696, 701, 718, 728, 734, 742],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [742, 758, 763, 768, 777, 784, 805, 812, 820, 824, 828, 839, 843],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [751, 756],
+                "terminates": true,
+                "type": "LimitedExpress"
+            },
+            {
+                "ascending": true,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [792, 798, 803, 807, 819, 825, 843, 851, 858, 862, 866, 877, 881],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [804, 812, -1, 819, 827, 834, 841],
+                "terminates": true,
+                "type": "LimitedExpress"
+            },
+            {
+                "ascending": true,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [850, 857, 861, 866, 875, 881],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [866, 874, -1, 881, 890, 896, 905, 912, -1, -1, 923, -1, 936],
+                "terminates": true,
+                "type": "LimitedExpress"
+            },
+            {
+                "ascending": true,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [912, 921, 926, 931, 941, 947, 956, 963, 973, 978, 982, 992, 996],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [973, 979, 984, 988, 998, 1004, 1013, 1020, 1030, 1035, 1039, 1050, 1054],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [989, 994],
+                "terminates": true,
+                "type": "LimitedExpress"
+            },
+            {
+                "ascending": true,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [1034, 1041, 1046, 1052, 1073, 1079, 1088, 1096, 1103, 1108, 1112, 1123, 1127],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [1095, 1101, 1107, 1112, 1122, 1129, 1140, 1148, 1164, 1169, 1173, 1184, 1188],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [1163, 1169, 1175, 1181, 1194, 1201, 1210, 1218, 1226, 1231, 1236, 1247, 1251],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [1188, 1194, -1, 1204, 1212, 1218, 1226],
+                "terminates": true,
+                "type": "LimitedExpress"
+            },
+            {
+                "ascending": true,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [1219, 1226, 1230, 1235, 1247, 1253, 1262, 1270, 1278, 1283, 1289, 1300, 1305],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [1271, 1277, 1282, 1288, 1299, 1305, 1316, 1324, 1334, 1339, 1358, 1369, 1373],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [1354, 1360, 1365, 1370, 1381, 1387, 1396],
                 "terminates": true,
                 "type": "Local"
             },
             {
                 "ascending": false,
                 "calendar": "SaturdayHoliday",
-                "startIndex": 12,
-                "startsHere": false,
-                "stops": [402, 407, 418, 422, 429, 436, 444, 452, 458, 467, 472, 477, 485],
-                "terminates": true,
+                "startIndex": 6,
+                "startsHere": true,
+                "stops": [355, 364, 370, 379, 384, 389, 395],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Nishimaizuru",
+                    "ja": "西舞鶴",
+                    "ko": "니시마이즈루",
+                    "zh-Hans": "西舞鹤",
+                    "zh-Hant": "西舞鶴"
+                },
                 "type": "Local"
             },
             {
                 "ascending": false,
                 "calendar": "SaturdayHoliday",
                 "startIndex": 12,
-                "startsHere": false,
-                "stops": [449, 454, 465, 469, 476, 483, 491, 499, 505, 514, 519, 524, 532],
-                "terminates": true,
+                "startsHere": true,
+                "stops": [378, 383, 394, 398, 402, 409, 417, 425, 434, 443, 447, 452, 466],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Nishimaizuru",
+                    "ja": "西舞鶴",
+                    "ko": "니시마이즈루",
+                    "zh-Hans": "西舞鹤",
+                    "zh-Hant": "西舞鶴"
+                },
+                "type": "Local"
+            },
+            {
+                "ascending": false,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 6,
+                "startsHere": true,
+                "stops": [399, 408, 414, 425, 429, 434, 441],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Nishimaizuru",
+                    "ja": "西舞鶴",
+                    "ko": "니시마이즈루",
+                    "zh-Hans": "西舞鹤",
+                    "zh-Hant": "西舞鶴"
+                },
                 "type": "Local"
             },
             {
                 "ascending": false,
                 "calendar": "SaturdayHoliday",
                 "startIndex": 12,
-                "startsHere": false,
-                "stops": [523, 528, 539, 543, 550, 557, 565, 573, 579, 588, 593, 598, 606],
-                "terminates": true,
+                "startsHere": true,
+                "stops": [402, 406, 417, 421, 426, 433, 441, 450, 456, 474, 479, 484, 500],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Nishimaizuru",
+                    "ja": "西舞鶴",
+                    "ko": "니시마이즈루",
+                    "zh-Hans": "西舞鹤",
+                    "zh-Hant": "西舞鶴"
+                },
+                "type": "Local"
+            },
+            {
+                "ascending": false,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 12,
+                "startsHere": true,
+                "stops": [449, 454, 465, 469, 474, 481, 489, 498, 504, 516, 521, 526, 533],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Nishimaizuru",
+                    "ja": "西舞鶴",
+                    "ko": "니시마이즈루",
+                    "zh-Hans": "西舞鹤",
+                    "zh-Hant": "西舞鶴"
+                },
+                "type": "Local"
+            },
+            {
+                "ascending": false,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 12,
+                "startsHere": true,
+                "stops": [523, -1, 537, -1, -1, 549, 556, 565, 571, 582, -1, 590, 605],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Kyoto",
+                    "ja": "京都",
+                    "ko": "교토",
+                    "zh-Hans": "京都",
+                    "zh-Hant": "京都"
+                },
                 "type": "Rapid"
             },
             {
                 "ascending": false,
                 "calendar": "SaturdayHoliday",
+                "startIndex": 6,
+                "startsHere": true,
+                "stops": [573, 581, 590, 601, 606, 611, 618],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Nishimaizuru",
+                    "ja": "西舞鶴",
+                    "ko": "니시마이즈루",
+                    "zh-Hans": "西舞鹤",
+                    "zh-Hant": "西舞鶴"
+                },
+                "type": "Local"
+            },
+            {
+                "ascending": false,
+                "calendar": "SaturdayHoliday",
                 "startIndex": 12,
-                "startsHere": false,
+                "startsHere": true,
                 "stops": [591, 596, 607, 611, 618, 625, 633, 641, 647, 656, 661, 666, 674],
-                "terminates": true,
+                "terminates": false,
+                "throughDest": {
+                    "en": "Nishimaizuru",
+                    "ja": "西舞鶴",
+                    "ko": "니시마이즈루",
+                    "zh-Hans": "西舞鹤",
+                    "zh-Hant": "西舞鶴"
+                },
                 "type": "Local"
             },
             {
                 "ascending": false,
                 "calendar": "SaturdayHoliday",
                 "startIndex": 12,
-                "startsHere": false,
-                "stops": [654, 659, 670, 674, 681, 688, 696, 704, 710, 719, 724, 729, 737],
-                "terminates": true,
+                "startsHere": true,
+                "stops": [654, -1, 667, -1, 673, 679, 686, 694, 700, 708, -1, 715, 725],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Fukuchiyama",
+                    "ja": "福知山",
+                    "ko": "후쿠치야마",
+                    "zh-Hans": "福知山",
+                    "zh-Hant": "福知山"
+                },
+                "type": "Rapid"
+            },
+            {
+                "ascending": false,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 6,
+                "startsHere": true,
+                "stops": [694, 703, 710, 718, 723, 728, 735],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Nishimaizuru",
+                    "ja": "西舞鶴",
+                    "ko": "니시마이즈루",
+                    "zh-Hans": "西舞鹤",
+                    "zh-Hant": "西舞鶴"
+                },
+                "type": "Local"
+            },
+            {
+                "ascending": false,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 6,
+                "startsHere": true,
+                "stops": [760, 769, 777, 786, 790, 798, 804],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Nishimaizuru",
+                    "ja": "西舞鶴",
+                    "ko": "니시마이즈루",
+                    "zh-Hans": "西舞鹤",
+                    "zh-Hant": "西舞鶴"
+                },
+                "type": "Local"
+            },
+            {
+                "ascending": false,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 12,
+                "startsHere": true,
+                "stops": [766, 770, 781, 785, 790, 797, 805, 813, 827, 836, 840, 856, 865],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Nishimaizuru",
+                    "ja": "西舞鶴",
+                    "ko": "니시마이즈루",
+                    "zh-Hans": "西舞鹤",
+                    "zh-Hant": "西舞鶴"
+                },
+                "type": "Local"
+            },
+            {
+                "ascending": false,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 1,
+                "startsHere": true,
+                "stops": [827, 837],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Kyoto",
+                    "ja": "京都",
+                    "ko": "교토",
+                    "zh-Hans": "京都",
+                    "zh-Hant": "京都"
+                },
+                "type": "LimitedExpress"
+            },
+            {
+                "ascending": false,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 12,
+                "startsHere": true,
+                "stops": [891, 896, 907, 911, 918, 925, 934, 948, 954, 965, 969, 979, 987],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Nishimaizuru",
+                    "ja": "西舞鶴",
+                    "ko": "니시마이즈루",
+                    "zh-Hans": "西舞鹤",
+                    "zh-Hant": "西舞鶴"
+                },
+                "type": "Local"
+            },
+            {
+                "ascending": false,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 5,
+                "startsHere": true,
+                "stops": [896, 903, 912, 916, 922, 928],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Nishimaizuru",
+                    "ja": "西舞鶴",
+                    "ko": "니시마이즈루",
+                    "zh-Hans": "西舞鹤",
+                    "zh-Hant": "西舞鶴"
+                },
+                "type": "Local"
+            },
+            {
+                "ascending": false,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 12,
+                "startsHere": true,
+                "stops": [949, 953, 965, 968, 973, 980, 990, 1004, 1010, 1019, 1023, 1028, 1034],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Nishimaizuru",
+                    "ja": "西舞鶴",
+                    "ko": "니시마이즈루",
+                    "zh-Hans": "西舞鹤",
+                    "zh-Hant": "西舞鶴"
+                },
+                "type": "Local"
+            },
+            {
+                "ascending": false,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 1,
+                "startsHere": true,
+                "stops": [951, 962],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Kyoto",
+                    "ja": "京都",
+                    "ko": "교토",
+                    "zh-Hans": "京都",
+                    "zh-Hant": "京都"
+                },
+                "type": "LimitedExpress"
+            },
+            {
+                "ascending": false,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 6,
+                "startsHere": true,
+                "stops": [981, 989, 998, 1006, -1, 1013, 1024],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Fukuchiyama",
+                    "ja": "福知山",
+                    "ko": "후쿠치야마",
+                    "zh-Hans": "福知山",
+                    "zh-Hant": "福知山"
+                },
+                "type": "LimitedExpress"
+            },
+            {
+                "ascending": false,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 12,
+                "startsHere": true,
+                "stops": [1006, 1010, 1021, 1025, 1030, 1036, 1044, 1053, 1061, 1070, 1075, 1080, 1091],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Nishimaizuru",
+                    "ja": "西舞鶴",
+                    "ko": "니시마이즈루",
+                    "zh-Hans": "西舞鹤",
+                    "zh-Hant": "西舞鶴"
+                },
+                "type": "Local"
+            },
+            {
+                "ascending": false,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 12,
+                "startsHere": true,
+                "stops": [1023, -1, 1039, -1, -1, 1051, 1058, 1066, 1073, 1081, -1, 1089, 1100],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Kyoto",
+                    "ja": "京都",
+                    "ko": "교토",
+                    "zh-Hans": "京都",
+                    "zh-Hant": "京都"
+                },
                 "type": "Rapid"
             },
             {
                 "ascending": false,
                 "calendar": "SaturdayHoliday",
                 "startIndex": 12,
-                "startsHere": false,
-                "stops": [766, 771, 782, 786, 793, 800, 808, 816, 822, 831, 836, 841, 849],
+                "startsHere": true,
+                "stops": [1076, 1081, 1092, 1096, 1103, 1110, 1118, 1128, 1134, 1144, 1148, 1153, 1159],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Nishimaizuru",
+                    "ja": "西舞鶴",
+                    "ko": "니시마이즈루",
+                    "zh-Hans": "西舞鹤",
+                    "zh-Hant": "西舞鶴"
+                },
+                "type": "Local"
+            },
+            {
+                "ascending": false,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 12,
+                "startsHere": true,
+                "stops": [1139, 1143, 1155, 1159, 1164, 1171, 1179, 1188, 1195, 1204, 1208, 1213, 1220],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Nishimaizuru",
+                    "ja": "西舞鶴",
+                    "ko": "니시마이즈루",
+                    "zh-Hans": "西舞鹤",
+                    "zh-Hant": "西舞鶴"
+                },
+                "type": "Local"
+            },
+            {
+                "ascending": false,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 12,
+                "startsHere": true,
+                "stops": [1216, 1221, 1235, 1239, 1245, 1252, 1263, 1272, 1278, 1288, 1293, 1298, 1304],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Nishimaizuru",
+                    "ja": "西舞鶴",
+                    "ko": "니시마이즈루",
+                    "zh-Hans": "西舞鹤",
+                    "zh-Hant": "西舞鶴"
+                },
+                "type": "Local"
+            },
+            {
+                "ascending": false,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 6,
+                "startsHere": true,
+                "stops": [1232, 1241, 1247, 1256, 1260, 1265, 1271],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Nishimaizuru",
+                    "ja": "西舞鶴",
+                    "ko": "니시마이즈루",
+                    "zh-Hans": "西舞鹤",
+                    "zh-Hant": "西舞鶴"
+                },
+                "type": "Local"
+            },
+            {
+                "ascending": false,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 12,
+                "startsHere": true,
+                "stops": [1272, 1277, 1289, 1293, 1299, 1306, 1314, 1323, 1329, 1338, 1342, 1348, 1353],
                 "terminates": true,
                 "type": "Local"
             },
@@ -363,143 +1037,626 @@
                 "ascending": false,
                 "calendar": "SaturdayHoliday",
                 "startIndex": 12,
+                "startsHere": true,
+                "stops": [1341, 1346, 1358, 1362, 1367, 1375, 1382],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": true,
+                "stops": [343, 349, 354, 359, 370, 376, 385, 393, 402, 407, 417, 428, 433],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
                 "startsHere": false,
-                "stops": [891, 896, 907, 911, 918, 925, 933, 941, 947, 956, 961, 966, 974],
+                "stops": [409, 416, 420, 425, 434, 449, 458, 465, 474, 478, 482, 492, 497],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [458, 465, 470, 476, 485, 497, 510, 517, 525, 529, 537, 547, 552],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [500, 507, 512, 517, 526, 532, 540],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [560, 592, 597, 602, 611, 618, 625],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [567, 574, -1, 582, 590, 596, 605, 611, 618, -1, 625, -1, 638],
+                "terminates": true,
+                "type": "LimitedExpress"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [623, 644, 649, 656, 666, 672, 686, 694, 701, 706, 710, 720, 725],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [634, 639],
+                "terminates": true,
+                "type": "LimitedExpress"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [678, 696, 701, 718, 728, 734, 742],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [742, 758, 763, 768, 777, 784, 805, 812, 820, 824, 828, 839, 843],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [751, 756],
+                "terminates": true,
+                "type": "LimitedExpress"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [792, 798, 803, 807, 819, 825, 843, 851, 858, 862, 866, 877, 881],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [804, 812, -1, 819, 827, 834, 841],
+                "terminates": true,
+                "type": "LimitedExpress"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [850, 857, 861, 866, 875, 881],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [866, 874, -1, 881, 890, 896, 905, 912, -1, -1, 923, -1, 936],
+                "terminates": true,
+                "type": "LimitedExpress"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [912, 921, 926, 931, 941, 947, 956, 963, 973, 978, 982, 992, 996],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [973, 979, 984, 988, 998, 1004, 1013, 1020, 1030, 1035, 1039, 1050, 1054],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [989, 994],
+                "terminates": true,
+                "type": "LimitedExpress"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [1034, 1041, 1046, 1052, 1073, 1079, 1088, 1096, 1103, 1108, 1112, 1123, 1127],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [1095, 1101, 1107, 1112, 1122, 1129, 1140, 1148, 1164, 1169, 1173, 1184, 1188],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [1163, 1169, 1175, 1181, 1194, 1201, 1210, 1218, 1226, 1231, 1236, 1247, 1251],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [1188, 1194, -1, 1204, 1212, 1218, 1226],
+                "terminates": true,
+                "type": "LimitedExpress"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [1219, 1226, 1230, 1235, 1247, 1253, 1262, 1270, 1278, 1283, 1289, 1300, 1305],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [1271, 1277, 1282, 1288, 1299, 1305, 1316, 1324, 1334, 1339, 1358, 1369, 1373],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [1354, 1360, 1365, 1370, 1381, 1387, 1396],
                 "terminates": true,
                 "type": "Local"
             },
             {
                 "ascending": false,
-                "calendar": "SaturdayHoliday",
-                "startIndex": 12,
-                "startsHere": false,
-                "stops": [949, 954, 965, 969, 976, 983, 991, 999, 1005, 1014, 1019, 1024, 1032],
-                "terminates": true,
+                "calendar": "Weekday",
+                "startIndex": 6,
+                "startsHere": true,
+                "stops": [355, 364, 370, 379, 384, 389, 395],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Nishimaizuru",
+                    "ja": "西舞鶴",
+                    "ko": "니시마이즈루",
+                    "zh-Hans": "西舞鹤",
+                    "zh-Hant": "西舞鶴"
+                },
                 "type": "Local"
             },
             {
                 "ascending": false,
-                "calendar": "SaturdayHoliday",
+                "calendar": "Weekday",
                 "startIndex": 12,
-                "startsHere": false,
-                "stops": [1006, 1011, 1022, 1026, 1033, 1040, 1048, 1056, 1062, 1071, 1076, 1081, 1089],
-                "terminates": true,
+                "startsHere": true,
+                "stops": [378, 383, 394, 398, 402, 409, 417, 425, 434, 443, 447, 452, 466],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Nishimaizuru",
+                    "ja": "西舞鶴",
+                    "ko": "니시마이즈루",
+                    "zh-Hans": "西舞鹤",
+                    "zh-Hant": "西舞鶴"
+                },
                 "type": "Local"
             },
             {
                 "ascending": false,
-                "calendar": "SaturdayHoliday",
+                "calendar": "Weekday",
+                "startIndex": 6,
+                "startsHere": true,
+                "stops": [399, 408, 414, 425, 429, 434, 441],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Nishimaizuru",
+                    "ja": "西舞鶴",
+                    "ko": "니시마이즈루",
+                    "zh-Hans": "西舞鹤",
+                    "zh-Hant": "西舞鶴"
+                },
+                "type": "Local"
+            },
+            {
+                "ascending": false,
+                "calendar": "Weekday",
                 "startIndex": 12,
-                "startsHere": false,
-                "stops": [1023, 1028, 1039, 1043, 1050, 1057, 1065, 1073, 1079, 1088, 1093, 1098, 1106],
-                "terminates": true,
+                "startsHere": true,
+                "stops": [402, 406, 417, 421, 426, 433, 441, 450, 456, 474, 479, 484, 500],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Nishimaizuru",
+                    "ja": "西舞鶴",
+                    "ko": "니시마이즈루",
+                    "zh-Hans": "西舞鹤",
+                    "zh-Hant": "西舞鶴"
+                },
+                "type": "Local"
+            },
+            {
+                "ascending": false,
+                "calendar": "Weekday",
+                "startIndex": 12,
+                "startsHere": true,
+                "stops": [449, 454, 465, 469, 474, 481, 489, 498, 504, 516, 521, 526, 533],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Nishimaizuru",
+                    "ja": "西舞鶴",
+                    "ko": "니시마이즈루",
+                    "zh-Hans": "西舞鹤",
+                    "zh-Hant": "西舞鶴"
+                },
+                "type": "Local"
+            },
+            {
+                "ascending": false,
+                "calendar": "Weekday",
+                "startIndex": 12,
+                "startsHere": true,
+                "stops": [523, -1, 537, -1, -1, 549, 556, 565, 571, 582, -1, 590, 605],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Kyoto",
+                    "ja": "京都",
+                    "ko": "교토",
+                    "zh-Hans": "京都",
+                    "zh-Hant": "京都"
+                },
                 "type": "Rapid"
             },
             {
                 "ascending": false,
-                "calendar": "SaturdayHoliday",
-                "startIndex": 12,
-                "startsHere": false,
-                "stops": [1076, 1081, 1092, 1096, 1103, 1110, 1118, 1126, 1132, 1141, 1146, 1151, 1159],
-                "terminates": true,
-                "type": "Local"
-            },
-            {
-                "ascending": false,
-                "calendar": "SaturdayHoliday",
-                "startIndex": 12,
-                "startsHere": false,
-                "stops": [1139, 1144, 1155, 1159, 1166, 1173, 1181, 1189, 1195, 1204, 1209, 1214, 1222],
-                "terminates": true,
-                "type": "Local"
-            },
-            {
-                "ascending": false,
-                "calendar": "SaturdayHoliday",
-                "startIndex": 12,
-                "startsHere": false,
-                "stops": [1216, 1221, 1232, 1236, 1243, 1250, 1258, 1266, 1272, 1281, 1286, 1291, 1299],
-                "terminates": true,
-                "type": "Local"
-            },
-            {
-                "ascending": false,
-                "calendar": "SaturdayHoliday",
-                "startIndex": 12,
-                "startsHere": false,
-                "stops": [1272, 1277, 1288, 1292, 1299, 1306, 1314, 1322, 1328, 1337, 1342, 1347, 1355],
-                "terminates": true,
-                "type": "Local"
-            },
-            {
-                "ascending": false,
-                "calendar": "SaturdayHoliday",
-                "startIndex": 12,
-                "startsHere": false,
-                "stops": [1341, 1346, 1357, 1361, 1368, 1375, 1383],
-                "terminates": true,
+                "calendar": "Weekday",
+                "startIndex": 6,
+                "startsHere": true,
+                "stops": [573, 581, 590, 601, 606, 611, 618],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Nishimaizuru",
+                    "ja": "西舞鶴",
+                    "ko": "니시마이즈루",
+                    "zh-Hans": "西舞鹤",
+                    "zh-Hant": "西舞鶴"
+                },
                 "type": "Local"
             },
             {
                 "ascending": false,
                 "calendar": "Weekday",
                 "startIndex": 12,
-                "startsHere": false,
-                "stops": [378, 383, 394, 398, 405, 412, 420, 428, 434, 443, 448, 453, 461],
-                "terminates": true,
-                "type": "Local"
-            },
-            {
-                "ascending": false,
-                "calendar": "Weekday",
-                "startIndex": 12,
-                "startsHere": false,
-                "stops": [402, 407, 418, 422, 429, 436, 444, 452, 458, 467, 472, 477, 485],
-                "terminates": true,
-                "type": "Local"
-            },
-            {
-                "ascending": false,
-                "calendar": "Weekday",
-                "startIndex": 12,
-                "startsHere": false,
-                "stops": [449, 454, 465, 469, 476, 483, 491, 499, 505, 514, 519, 524, 532],
-                "terminates": true,
-                "type": "Local"
-            },
-            {
-                "ascending": false,
-                "calendar": "Weekday",
-                "startIndex": 12,
-                "startsHere": false,
-                "stops": [523, 528, 539, 543, 550, 557, 565, 573, 579, 588, 593, 598, 606],
-                "terminates": true,
-                "type": "Rapid"
-            },
-            {
-                "ascending": false,
-                "calendar": "Weekday",
-                "startIndex": 12,
-                "startsHere": false,
+                "startsHere": true,
                 "stops": [591, 596, 607, 611, 618, 625, 633, 641, 647, 656, 661, 666, 674],
-                "terminates": true,
+                "terminates": false,
+                "throughDest": {
+                    "en": "Nishimaizuru",
+                    "ja": "西舞鶴",
+                    "ko": "니시마이즈루",
+                    "zh-Hans": "西舞鹤",
+                    "zh-Hant": "西舞鶴"
+                },
                 "type": "Local"
             },
             {
                 "ascending": false,
                 "calendar": "Weekday",
                 "startIndex": 12,
-                "startsHere": false,
-                "stops": [654, 659, 670, 674, 681, 688, 696, 704, 710, 719, 724, 729, 737],
-                "terminates": true,
+                "startsHere": true,
+                "stops": [654, -1, 667, -1, 673, 679, 686, 694, 700, 708, -1, 715, 725],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Fukuchiyama",
+                    "ja": "福知山",
+                    "ko": "후쿠치야마",
+                    "zh-Hans": "福知山",
+                    "zh-Hant": "福知山"
+                },
+                "type": "Rapid"
+            },
+            {
+                "ascending": false,
+                "calendar": "Weekday",
+                "startIndex": 6,
+                "startsHere": true,
+                "stops": [694, 703, 710, 718, 723, 728, 735],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Nishimaizuru",
+                    "ja": "西舞鶴",
+                    "ko": "니시마이즈루",
+                    "zh-Hans": "西舞鹤",
+                    "zh-Hant": "西舞鶴"
+                },
+                "type": "Local"
+            },
+            {
+                "ascending": false,
+                "calendar": "Weekday",
+                "startIndex": 6,
+                "startsHere": true,
+                "stops": [760, 769, 777, 786, 790, 798, 804],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Nishimaizuru",
+                    "ja": "西舞鶴",
+                    "ko": "니시마이즈루",
+                    "zh-Hans": "西舞鹤",
+                    "zh-Hant": "西舞鶴"
+                },
+                "type": "Local"
+            },
+            {
+                "ascending": false,
+                "calendar": "Weekday",
+                "startIndex": 12,
+                "startsHere": true,
+                "stops": [766, 770, 781, 785, 790, 797, 805, 813, 827, 836, 840, 856, 865],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Nishimaizuru",
+                    "ja": "西舞鶴",
+                    "ko": "니시마이즈루",
+                    "zh-Hans": "西舞鹤",
+                    "zh-Hant": "西舞鶴"
+                },
+                "type": "Local"
+            },
+            {
+                "ascending": false,
+                "calendar": "Weekday",
+                "startIndex": 1,
+                "startsHere": true,
+                "stops": [827, 837],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Kyoto",
+                    "ja": "京都",
+                    "ko": "교토",
+                    "zh-Hans": "京都",
+                    "zh-Hant": "京都"
+                },
+                "type": "LimitedExpress"
+            },
+            {
+                "ascending": false,
+                "calendar": "Weekday",
+                "startIndex": 12,
+                "startsHere": true,
+                "stops": [891, 896, 907, 911, 918, 925, 934, 948, 954, 965, 969, 979, 987],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Nishimaizuru",
+                    "ja": "西舞鶴",
+                    "ko": "니시마이즈루",
+                    "zh-Hans": "西舞鹤",
+                    "zh-Hant": "西舞鶴"
+                },
+                "type": "Local"
+            },
+            {
+                "ascending": false,
+                "calendar": "Weekday",
+                "startIndex": 5,
+                "startsHere": true,
+                "stops": [896, 903, 912, 916, 922, 928],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Nishimaizuru",
+                    "ja": "西舞鶴",
+                    "ko": "니시마이즈루",
+                    "zh-Hans": "西舞鹤",
+                    "zh-Hant": "西舞鶴"
+                },
+                "type": "Local"
+            },
+            {
+                "ascending": false,
+                "calendar": "Weekday",
+                "startIndex": 12,
+                "startsHere": true,
+                "stops": [949, 953, 965, 968, 973, 980, 990, 1004, 1010, 1019, 1023, 1028, 1034],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Nishimaizuru",
+                    "ja": "西舞鶴",
+                    "ko": "니시마이즈루",
+                    "zh-Hans": "西舞鹤",
+                    "zh-Hant": "西舞鶴"
+                },
+                "type": "Local"
+            },
+            {
+                "ascending": false,
+                "calendar": "Weekday",
+                "startIndex": 1,
+                "startsHere": true,
+                "stops": [951, 962],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Kyoto",
+                    "ja": "京都",
+                    "ko": "교토",
+                    "zh-Hans": "京都",
+                    "zh-Hant": "京都"
+                },
+                "type": "LimitedExpress"
+            },
+            {
+                "ascending": false,
+                "calendar": "Weekday",
+                "startIndex": 6,
+                "startsHere": true,
+                "stops": [981, 989, 998, 1006, -1, 1013, 1024],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Fukuchiyama",
+                    "ja": "福知山",
+                    "ko": "후쿠치야마",
+                    "zh-Hans": "福知山",
+                    "zh-Hant": "福知山"
+                },
+                "type": "LimitedExpress"
+            },
+            {
+                "ascending": false,
+                "calendar": "Weekday",
+                "startIndex": 12,
+                "startsHere": true,
+                "stops": [1006, 1010, 1021, 1025, 1030, 1036, 1044, 1053, 1061, 1070, 1075, 1080, 1091],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Nishimaizuru",
+                    "ja": "西舞鶴",
+                    "ko": "니시마이즈루",
+                    "zh-Hans": "西舞鹤",
+                    "zh-Hant": "西舞鶴"
+                },
+                "type": "Local"
+            },
+            {
+                "ascending": false,
+                "calendar": "Weekday",
+                "startIndex": 12,
+                "startsHere": true,
+                "stops": [1023, -1, 1039, -1, -1, 1051, 1058, 1066, 1073, 1081, -1, 1089, 1100],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Kyoto",
+                    "ja": "京都",
+                    "ko": "교토",
+                    "zh-Hans": "京都",
+                    "zh-Hant": "京都"
+                },
                 "type": "Rapid"
             },
             {
                 "ascending": false,
                 "calendar": "Weekday",
                 "startIndex": 12,
-                "startsHere": false,
-                "stops": [766, 771, 782, 786, 793, 800, 808, 816, 822, 831, 836, 841, 849],
+                "startsHere": true,
+                "stops": [1076, 1081, 1092, 1096, 1103, 1110, 1118, 1128, 1134, 1144, 1148, 1153, 1159],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Nishimaizuru",
+                    "ja": "西舞鶴",
+                    "ko": "니시마이즈루",
+                    "zh-Hans": "西舞鹤",
+                    "zh-Hant": "西舞鶴"
+                },
+                "type": "Local"
+            },
+            {
+                "ascending": false,
+                "calendar": "Weekday",
+                "startIndex": 12,
+                "startsHere": true,
+                "stops": [1139, 1143, 1155, 1159, 1164, 1171, 1179, 1188, 1195, 1204, 1208, 1213, 1220],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Nishimaizuru",
+                    "ja": "西舞鶴",
+                    "ko": "니시마이즈루",
+                    "zh-Hans": "西舞鹤",
+                    "zh-Hant": "西舞鶴"
+                },
+                "type": "Local"
+            },
+            {
+                "ascending": false,
+                "calendar": "Weekday",
+                "startIndex": 12,
+                "startsHere": true,
+                "stops": [1216, 1221, 1235, 1239, 1245, 1252, 1263, 1272, 1278, 1288, 1293, 1298, 1304],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Nishimaizuru",
+                    "ja": "西舞鶴",
+                    "ko": "니시마이즈루",
+                    "zh-Hans": "西舞鹤",
+                    "zh-Hant": "西舞鶴"
+                },
+                "type": "Local"
+            },
+            {
+                "ascending": false,
+                "calendar": "Weekday",
+                "startIndex": 6,
+                "startsHere": true,
+                "stops": [1232, 1241, 1247, 1256, 1260, 1265, 1271],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Nishimaizuru",
+                    "ja": "西舞鶴",
+                    "ko": "니시마이즈루",
+                    "zh-Hans": "西舞鹤",
+                    "zh-Hant": "西舞鶴"
+                },
+                "type": "Local"
+            },
+            {
+                "ascending": false,
+                "calendar": "Weekday",
+                "startIndex": 12,
+                "startsHere": true,
+                "stops": [1272, 1277, 1289, 1293, 1299, 1306, 1314, 1323, 1329, 1338, 1342, 1348, 1353],
                 "terminates": true,
                 "type": "Local"
             },
@@ -507,84 +1664,12 @@
                 "ascending": false,
                 "calendar": "Weekday",
                 "startIndex": 12,
-                "startsHere": false,
-                "stops": [891, 896, 907, 911, 918, 925, 933, 941, 947, 956, 961, 966, 974],
-                "terminates": true,
-                "type": "Local"
-            },
-            {
-                "ascending": false,
-                "calendar": "Weekday",
-                "startIndex": 12,
-                "startsHere": false,
-                "stops": [949, 954, 965, 969, 976, 983, 991, 999, 1005, 1014, 1019, 1024, 1032],
-                "terminates": true,
-                "type": "Local"
-            },
-            {
-                "ascending": false,
-                "calendar": "Weekday",
-                "startIndex": 12,
-                "startsHere": false,
-                "stops": [1006, 1011, 1022, 1026, 1033, 1040, 1048, 1056, 1062, 1071, 1076, 1081, 1089],
-                "terminates": true,
-                "type": "Local"
-            },
-            {
-                "ascending": false,
-                "calendar": "Weekday",
-                "startIndex": 12,
-                "startsHere": false,
-                "stops": [1023, 1028, 1039, 1043, 1050, 1057, 1065, 1073, 1079, 1088, 1093, 1098, 1106],
-                "terminates": true,
-                "type": "Rapid"
-            },
-            {
-                "ascending": false,
-                "calendar": "Weekday",
-                "startIndex": 12,
-                "startsHere": false,
-                "stops": [1076, 1081, 1092, 1096, 1103, 1110, 1118, 1126, 1132, 1141, 1146, 1151, 1159],
-                "terminates": true,
-                "type": "Local"
-            },
-            {
-                "ascending": false,
-                "calendar": "Weekday",
-                "startIndex": 12,
-                "startsHere": false,
-                "stops": [1139, 1144, 1155, 1159, 1166, 1173, 1181, 1189, 1195, 1204, 1209, 1214, 1222],
-                "terminates": true,
-                "type": "Local"
-            },
-            {
-                "ascending": false,
-                "calendar": "Weekday",
-                "startIndex": 12,
-                "startsHere": false,
-                "stops": [1216, 1221, 1232, 1236, 1243, 1250, 1258, 1266, 1272, 1281, 1286, 1291, 1299],
-                "terminates": true,
-                "type": "Local"
-            },
-            {
-                "ascending": false,
-                "calendar": "Weekday",
-                "startIndex": 12,
-                "startsHere": false,
-                "stops": [1272, 1277, 1288, 1292, 1299, 1306, 1314, 1322, 1328, 1337, 1342, 1347, 1355],
-                "terminates": true,
-                "type": "Local"
-            },
-            {
-                "ascending": false,
-                "calendar": "Weekday",
-                "startIndex": 12,
-                "startsHere": false,
-                "stops": [1341, 1346, 1357, 1361, 1368, 1375, 1383],
+                "startsHere": true,
+                "stops": [1341, 1346, 1358, 1362, 1367, 1375, 1382],
                 "terminates": true,
                 "type": "Local"
             }
         ],
-        "upHopTimesMinutes": [8, 5, 5, 9, 6, 8, 8, 7, 7, 4, 11, 5]
+        "upHopTimesMinutes": [7, 5, 4, 9, 6, 9, 8, 7, 5, 4, 11, 5]
     }
 ]
