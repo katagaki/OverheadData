@@ -29,23 +29,55 @@
                 "saturdayHoliday": {
                     "bands": [
                         {
-                            "from": "06:00",
+                            "from": "06:35",
+                            "headwayMinutes": 60
+                        },
+                        {
+                            "from": "07:21",
+                            "headwayMinutes": 30
+                        },
+                        {
+                            "from": "10:18",
+                            "headwayMinutes": 60
+                        },
+                        {
+                            "from": "21:11",
+                            "headwayMinutes": 30
+                        },
+                        {
+                            "from": "22:38",
                             "headwayMinutes": 60
                         }
                     ],
-                    "firstDeparture": "06:00",
-                    "lastDeparture": "23:00",
+                    "firstDeparture": "06:35",
+                    "lastDeparture": "22:38",
                     "trainType": "Local"
                 },
                 "weekday": {
                     "bands": [
                         {
-                            "from": "06:00",
+                            "from": "06:35",
+                            "headwayMinutes": 60
+                        },
+                        {
+                            "from": "07:21",
+                            "headwayMinutes": 30
+                        },
+                        {
+                            "from": "10:18",
+                            "headwayMinutes": 60
+                        },
+                        {
+                            "from": "21:11",
+                            "headwayMinutes": 30
+                        },
+                        {
+                            "from": "22:38",
                             "headwayMinutes": 60
                         }
                     ],
-                    "firstDeparture": "06:00",
-                    "lastDeparture": "23:00",
+                    "firstDeparture": "06:35",
+                    "lastDeparture": "22:38",
                     "trainType": "Local"
                 }
             },
@@ -102,7 +134,7 @@
                 }
             }
         ],
-        "hopTimesMinutes": [3, 3, 3, 3, 3, 3],
+        "hopTimesMinutes": [6, 8, 3, 5, 5, 6],
         "id": "Railway:KyotoTango.Miyamai",
         "isLoop": false,
         "name": {
@@ -208,14 +240,196 @@
             }
         ],
         "stopPatterns": [],
-        "throughServices": [],
+        "throughServices": [
+            {
+                "connectingLineId": "Railway:KyotoTango.Miyatoyo",
+                "end": "descending",
+                "junctionStationId": "Station:KyotoTango.Miyamai.Miyazu",
+                "lineName": {
+                    "en": "Kyoto Tango Railway Miyatoyo Line",
+                    "ja": "京都丹後鉄道宮豊線",
+                    "ko": "교토 탄고 철도 미야토요선",
+                    "zh-Hans": "京都丹后铁道宫丰线",
+                    "zh-Hant": "京都丹後鐵道宮豐線"
+                },
+                "toward": {
+                    "en": "for Toyooka",
+                    "ja": "豊岡方面",
+                    "ko": "토요오카 방면",
+                    "zh-Hans": "丰冈方向",
+                    "zh-Hant": "豐岡方向"
+                }
+            }
+        ],
         "timetableRuns": [
             {
-                "ascending": false,
+                "ascending": true,
                 "calendar": "SaturdayHoliday",
-                "startIndex": 6,
+                "startIndex": 0,
                 "startsHere": false,
-                "stops": [377, 384, 389, 394, 397, 405, 416],
+                "stops": [395, 403, 411, 414, 419, 427, 434],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [441, 449, 456, 459, 464, 472, 478],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [466, 476, 486, 489, 494, 499, 505],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [500, 506, 514, 517, 522, 529, 536],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [533, 539, 547, 550, 555, 563, 569],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [618, 624, 634, 637, 642, 647, 653],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [674, 681, 688, 691, 696, 704, 710],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [735, 741, 748, 751, 756, 764, 770],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [804, 810, 818, 821, 828, 833, 839],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [865, 871, 879, 882, 889, 894, 900],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [928, 935, 942, 946, 951, 956, 962],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [987, 993, 1000, 1003, 1010, 1015, 1021],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [1034, 1040, 1048, 1051, 1056, 1063, 1070],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [1091, 1097, 1104, 1107, 1113, 1124, 1130],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [1159, 1166, 1173, 1176, 1181, 1186, 1192],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [1220, 1226, 1234, 1237, 1242, 1247, 1253],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [1271, 1277, 1284, 1287, 1292, 1296, 1302],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [1304, 1311, 1319, 1322, 1331, 1336, 1342],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 0,
+                "startsHere": true,
+                "stops": [1358, 1364, 1373, 1376, 1381, 1386, 1392],
                 "terminates": true,
                 "type": "Local"
             },
@@ -223,152 +437,451 @@
                 "ascending": false,
                 "calendar": "SaturdayHoliday",
                 "startIndex": 6,
-                "startsHere": false,
-                "stops": [421, 428, 433, 438, 441, 449, 460],
-                "terminates": true,
+                "startsHere": true,
+                "stops": [377, 383, 388, 393, 396, 403, 409],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Toyooka",
+                    "ja": "豊岡",
+                    "ko": "토요오카",
+                    "zh-Hans": "丰冈",
+                    "zh-Hant": "豐岡"
+                },
                 "type": "Local"
             },
             {
                 "ascending": false,
                 "calendar": "SaturdayHoliday",
                 "startIndex": 6,
-                "startsHere": false,
-                "stops": [465, 472, 477, 482, 485, 493, 504],
-                "terminates": true,
+                "startsHere": true,
+                "stops": [421, 428, 433, 438, 442, 450, 458],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Toyooka",
+                    "ja": "豊岡",
+                    "ko": "토요오카",
+                    "zh-Hans": "丰冈",
+                    "zh-Hant": "豐岡"
+                },
                 "type": "Local"
             },
             {
                 "ascending": false,
                 "calendar": "SaturdayHoliday",
                 "startIndex": 6,
-                "startsHere": false,
-                "stops": [522, 529, 534, 539, 542, 550, 561],
-                "terminates": true,
+                "startsHere": true,
+                "stops": [465, 472, 478, 483, 486, 493, 500],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Amino",
+                    "ja": "網野",
+                    "ko": "아미노",
+                    "zh-Hans": "网野",
+                    "zh-Hant": "网野"
+                },
                 "type": "Local"
             },
             {
                 "ascending": false,
                 "calendar": "SaturdayHoliday",
                 "startIndex": 6,
-                "startsHere": false,
+                "startsHere": true,
+                "stops": [522, 529, 535, 540, 547, 554, 560],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Amino",
+                    "ja": "網野",
+                    "ko": "아미노",
+                    "zh-Hans": "网野",
+                    "zh-Hant": "网野"
+                },
+                "type": "Local"
+            },
+            {
+                "ascending": false,
+                "calendar": "SaturdayHoliday",
+                "startIndex": 6,
+                "startsHere": true,
                 "stops": [584, 591, 596, 601, 604, 612, 623],
-                "terminates": true,
+                "terminates": false,
+                "throughDest": {
+                    "en": "Toyooka",
+                    "ja": "豊岡",
+                    "ko": "토요오카",
+                    "zh-Hans": "丰冈",
+                    "zh-Hant": "豐岡"
+                },
                 "type": "Local"
             },
             {
                 "ascending": false,
                 "calendar": "SaturdayHoliday",
                 "startIndex": 6,
-                "startsHere": false,
-                "stops": [637, 644, 649, 654, 657, 665, 676],
-                "terminates": true,
+                "startsHere": true,
+                "stops": [637, 647, 652, 657, 660, 668, 678],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Amino",
+                    "ja": "網野",
+                    "ko": "아미노",
+                    "zh-Hans": "网野",
+                    "zh-Hant": "网野"
+                },
                 "type": "Local"
             },
             {
                 "ascending": false,
                 "calendar": "SaturdayHoliday",
                 "startIndex": 6,
-                "startsHere": false,
-                "stops": [697, 704, 709, 714, 717, 725, 736],
-                "terminates": true,
+                "startsHere": true,
+                "stops": [697, 705, 711, 716, 719, 726, 742],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Toyooka",
+                    "ja": "豊岡",
+                    "ko": "토요오카",
+                    "zh-Hans": "丰冈",
+                    "zh-Hant": "豐岡"
+                },
                 "type": "Local"
             },
             {
                 "ascending": false,
                 "calendar": "SaturdayHoliday",
                 "startIndex": 6,
-                "startsHere": false,
-                "stops": [757, 764, 769, 774, 777, 785, 796],
-                "terminates": true,
+                "startsHere": true,
+                "stops": [757, 764, 769, 774, 778, 785, 792],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Toyooka",
+                    "ja": "豊岡",
+                    "ko": "토요오카",
+                    "zh-Hans": "丰冈",
+                    "zh-Hant": "豐岡"
+                },
                 "type": "Local"
             },
             {
                 "ascending": false,
                 "calendar": "SaturdayHoliday",
                 "startIndex": 6,
-                "startsHere": false,
-                "stops": [817, 824, 829, 834, 837, 845, 856],
-                "terminates": true,
+                "startsHere": true,
+                "stops": [817, 823, 828, 833, 836, 843, 850],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Mineyama",
+                    "ja": "峰山",
+                    "ko": "미네야마",
+                    "zh-Hans": "峰山",
+                    "zh-Hant": "峰山"
+                },
                 "type": "Local"
             },
             {
                 "ascending": false,
                 "calendar": "SaturdayHoliday",
                 "startIndex": 6,
-                "startsHere": false,
-                "stops": [877, 884, 889, 894, 897, 905, 916],
-                "terminates": true,
+                "startsHere": true,
+                "stops": [877, 884, 889, 894, 898, 905, 912],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Toyooka",
+                    "ja": "豊岡",
+                    "ko": "토요오카",
+                    "zh-Hans": "丰冈",
+                    "zh-Hant": "豐岡"
+                },
                 "type": "Local"
             },
             {
                 "ascending": false,
                 "calendar": "SaturdayHoliday",
                 "startIndex": 6,
-                "startsHere": false,
-                "stops": [937, 944, 949, 954, 957, 965, 976],
-                "terminates": true,
+                "startsHere": true,
+                "stops": [937, 943, 951, 956, 959, 966, 973],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Toyooka",
+                    "ja": "豊岡",
+                    "ko": "토요오카",
+                    "zh-Hans": "丰冈",
+                    "zh-Hant": "豐岡"
+                },
                 "type": "Local"
             },
             {
                 "ascending": false,
                 "calendar": "SaturdayHoliday",
                 "startIndex": 6,
-                "startsHere": false,
-                "stops": [997, 1004, 1009, 1014, 1017, 1025, 1036],
-                "terminates": true,
+                "startsHere": true,
+                "stops": [997, 1005, 1010, 1015, 1018, 1025, 1034],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Toyooka",
+                    "ja": "豊岡",
+                    "ko": "토요오카",
+                    "zh-Hans": "丰冈",
+                    "zh-Hant": "豐岡"
+                },
                 "type": "Local"
             },
             {
                 "ascending": false,
                 "calendar": "SaturdayHoliday",
                 "startIndex": 6,
-                "startsHere": false,
-                "stops": [1057, 1064, 1069, 1074, 1077, 1085, 1096],
-                "terminates": true,
+                "startsHere": true,
+                "stops": [1057, 1064, 1069, 1074, 1077, 1084, 1095],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Toyooka",
+                    "ja": "豊岡",
+                    "ko": "토요오카",
+                    "zh-Hans": "丰冈",
+                    "zh-Hant": "豐岡"
+                },
                 "type": "Local"
             },
             {
                 "ascending": false,
                 "calendar": "SaturdayHoliday",
                 "startIndex": 6,
-                "startsHere": false,
-                "stops": [1117, 1124, 1129, 1134, 1137, 1145, 1156],
-                "terminates": true,
+                "startsHere": true,
+                "stops": [1117, 1124, 1129, 1134, 1138, 1148, 1163],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Toyooka",
+                    "ja": "豊岡",
+                    "ko": "토요오카",
+                    "zh-Hans": "丰冈",
+                    "zh-Hant": "豐岡"
+                },
                 "type": "Local"
             },
             {
                 "ascending": false,
                 "calendar": "SaturdayHoliday",
                 "startIndex": 6,
-                "startsHere": false,
-                "stops": [1177, 1184, 1189, 1194, 1197, 1205, 1216],
-                "terminates": true,
+                "startsHere": true,
+                "stops": [1177, 1186, 1192, 1197, 1200, 1208, 1219],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Toyooka",
+                    "ja": "豊岡",
+                    "ko": "토요오카",
+                    "zh-Hans": "丰冈",
+                    "zh-Hant": "豐岡"
+                },
                 "type": "Local"
             },
             {
                 "ascending": false,
                 "calendar": "SaturdayHoliday",
                 "startIndex": 6,
-                "startsHere": false,
-                "stops": [1227, 1234, 1239, 1244, 1247, 1255, 1266],
-                "terminates": true,
+                "startsHere": true,
+                "stops": [1227, 1234, 1242, 1247, 1250, 1259, 1271],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Toyooka",
+                    "ja": "豊岡",
+                    "ko": "토요오카",
+                    "zh-Hans": "丰冈",
+                    "zh-Hant": "豐岡"
+                },
                 "type": "Local"
             },
             {
                 "ascending": false,
                 "calendar": "SaturdayHoliday",
                 "startIndex": 6,
-                "startsHere": false,
-                "stops": [1319, 1326, 1331, 1336, 1339, 1347, 1358],
-                "terminates": true,
+                "startsHere": true,
+                "stops": [1319, 1326, 1331, 1336, 1340, 1347, 1354],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Amino",
+                    "ja": "網野",
+                    "ko": "아미노",
+                    "zh-Hans": "网野",
+                    "zh-Hant": "网野"
+                },
                 "type": "Local"
             },
             {
                 "ascending": false,
                 "calendar": "SaturdayHoliday",
                 "startIndex": 6,
+                "startsHere": true,
+                "stops": [1353, 1360, 1365, 1370, 1373, 1381, 1387],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
                 "startsHere": false,
-                "stops": [1353, 1360, 1365, 1370, 1373, 1381, 1392],
+                "stops": [395, 403, 411, 414, 419, 427, 434],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [441, 449, 456, 459, 464, 472, 478],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [466, 476, 486, 489, 494, 499, 505],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [500, 506, 514, 517, 522, 529, 536],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [533, 539, 547, 550, 555, 563, 569],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [618, 624, 634, 637, 642, 647, 653],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [674, 681, 688, 691, 696, 704, 710],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [735, 741, 748, 751, 756, 764, 770],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [804, 810, 818, 821, 828, 833, 839],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [865, 871, 879, 882, 889, 894, 900],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [928, 935, 942, 946, 951, 956, 962],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [987, 993, 1000, 1003, 1010, 1015, 1021],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [1034, 1040, 1048, 1051, 1056, 1063, 1070],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [1091, 1097, 1104, 1107, 1113, 1124, 1130],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [1159, 1166, 1173, 1176, 1181, 1186, 1192],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [1220, 1226, 1234, 1237, 1242, 1247, 1253],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [1271, 1277, 1284, 1287, 1292, 1296, 1302],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": false,
+                "stops": [1304, 1311, 1319, 1322, 1331, 1336, 1342],
+                "terminates": true,
+                "type": "Local"
+            },
+            {
+                "ascending": true,
+                "calendar": "Weekday",
+                "startIndex": 0,
+                "startsHere": true,
+                "stops": [1358, 1364, 1373, 1376, 1381, 1386, 1392],
                 "terminates": true,
                 "type": "Local"
             },
@@ -376,165 +889,284 @@
                 "ascending": false,
                 "calendar": "Weekday",
                 "startIndex": 6,
-                "startsHere": false,
-                "stops": [377, 384, 389, 394, 397, 405, 416],
-                "terminates": true,
+                "startsHere": true,
+                "stops": [377, 383, 388, 393, 396, 403, 409],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Toyooka",
+                    "ja": "豊岡",
+                    "ko": "토요오카",
+                    "zh-Hans": "丰冈",
+                    "zh-Hant": "豐岡"
+                },
                 "type": "Local"
             },
             {
                 "ascending": false,
                 "calendar": "Weekday",
                 "startIndex": 6,
-                "startsHere": false,
-                "stops": [421, 428, 433, 438, 441, 449, 460],
-                "terminates": true,
+                "startsHere": true,
+                "stops": [421, 428, 433, 438, 442, 450, 458],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Toyooka",
+                    "ja": "豊岡",
+                    "ko": "토요오카",
+                    "zh-Hans": "丰冈",
+                    "zh-Hant": "豐岡"
+                },
                 "type": "Local"
             },
             {
                 "ascending": false,
                 "calendar": "Weekday",
                 "startIndex": 6,
-                "startsHere": false,
-                "stops": [465, 472, 477, 482, 485, 493, 504],
-                "terminates": true,
+                "startsHere": true,
+                "stops": [465, 472, 478, 483, 486, 493, 500],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Amino",
+                    "ja": "網野",
+                    "ko": "아미노",
+                    "zh-Hans": "网野",
+                    "zh-Hant": "网野"
+                },
                 "type": "Local"
             },
             {
                 "ascending": false,
                 "calendar": "Weekday",
                 "startIndex": 6,
-                "startsHere": false,
-                "stops": [522, 529, 534, 539, 542, 550, 561],
-                "terminates": true,
+                "startsHere": true,
+                "stops": [522, 529, 535, 540, 547, 554, 560],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Amino",
+                    "ja": "網野",
+                    "ko": "아미노",
+                    "zh-Hans": "网野",
+                    "zh-Hant": "网野"
+                },
                 "type": "Local"
             },
             {
                 "ascending": false,
                 "calendar": "Weekday",
                 "startIndex": 6,
-                "startsHere": false,
+                "startsHere": true,
                 "stops": [584, 591, 596, 601, 604, 612, 623],
-                "terminates": true,
+                "terminates": false,
+                "throughDest": {
+                    "en": "Toyooka",
+                    "ja": "豊岡",
+                    "ko": "토요오카",
+                    "zh-Hans": "丰冈",
+                    "zh-Hant": "豐岡"
+                },
                 "type": "Local"
             },
             {
                 "ascending": false,
                 "calendar": "Weekday",
                 "startIndex": 6,
-                "startsHere": false,
-                "stops": [637, 644, 649, 654, 657, 665, 676],
-                "terminates": true,
+                "startsHere": true,
+                "stops": [637, 647, 652, 657, 660, 668, 678],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Amino",
+                    "ja": "網野",
+                    "ko": "아미노",
+                    "zh-Hans": "网野",
+                    "zh-Hant": "网野"
+                },
                 "type": "Local"
             },
             {
                 "ascending": false,
                 "calendar": "Weekday",
                 "startIndex": 6,
-                "startsHere": false,
-                "stops": [697, 704, 709, 714, 717, 725, 736],
-                "terminates": true,
+                "startsHere": true,
+                "stops": [697, 705, 711, 716, 719, 726, 742],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Toyooka",
+                    "ja": "豊岡",
+                    "ko": "토요오카",
+                    "zh-Hans": "丰冈",
+                    "zh-Hant": "豐岡"
+                },
                 "type": "Local"
             },
             {
                 "ascending": false,
                 "calendar": "Weekday",
                 "startIndex": 6,
-                "startsHere": false,
-                "stops": [757, 764, 769, 774, 777, 785, 796],
-                "terminates": true,
+                "startsHere": true,
+                "stops": [757, 764, 769, 774, 778, 785, 792],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Toyooka",
+                    "ja": "豊岡",
+                    "ko": "토요오카",
+                    "zh-Hans": "丰冈",
+                    "zh-Hant": "豐岡"
+                },
                 "type": "Local"
             },
             {
                 "ascending": false,
                 "calendar": "Weekday",
                 "startIndex": 6,
-                "startsHere": false,
-                "stops": [817, 824, 829, 834, 837, 845, 856],
-                "terminates": true,
+                "startsHere": true,
+                "stops": [817, 823, 828, 833, 836, 843, 850],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Mineyama",
+                    "ja": "峰山",
+                    "ko": "미네야마",
+                    "zh-Hans": "峰山",
+                    "zh-Hant": "峰山"
+                },
                 "type": "Local"
             },
             {
                 "ascending": false,
                 "calendar": "Weekday",
                 "startIndex": 6,
-                "startsHere": false,
-                "stops": [877, 884, 889, 894, 897, 905, 916],
-                "terminates": true,
+                "startsHere": true,
+                "stops": [877, 884, 889, 894, 898, 905, 912],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Toyooka",
+                    "ja": "豊岡",
+                    "ko": "토요오카",
+                    "zh-Hans": "丰冈",
+                    "zh-Hant": "豐岡"
+                },
                 "type": "Local"
             },
             {
                 "ascending": false,
                 "calendar": "Weekday",
                 "startIndex": 6,
-                "startsHere": false,
-                "stops": [937, 944, 949, 954, 957, 965, 976],
-                "terminates": true,
+                "startsHere": true,
+                "stops": [937, 943, 951, 956, 959, 966, 973],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Toyooka",
+                    "ja": "豊岡",
+                    "ko": "토요오카",
+                    "zh-Hans": "丰冈",
+                    "zh-Hant": "豐岡"
+                },
                 "type": "Local"
             },
             {
                 "ascending": false,
                 "calendar": "Weekday",
                 "startIndex": 6,
-                "startsHere": false,
-                "stops": [997, 1004, 1009, 1014, 1017, 1025, 1036],
-                "terminates": true,
+                "startsHere": true,
+                "stops": [997, 1005, 1010, 1015, 1018, 1025, 1034],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Toyooka",
+                    "ja": "豊岡",
+                    "ko": "토요오카",
+                    "zh-Hans": "丰冈",
+                    "zh-Hant": "豐岡"
+                },
                 "type": "Local"
             },
             {
                 "ascending": false,
                 "calendar": "Weekday",
                 "startIndex": 6,
-                "startsHere": false,
-                "stops": [1057, 1064, 1069, 1074, 1077, 1085, 1096],
-                "terminates": true,
+                "startsHere": true,
+                "stops": [1057, 1064, 1069, 1074, 1077, 1084, 1095],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Toyooka",
+                    "ja": "豊岡",
+                    "ko": "토요오카",
+                    "zh-Hans": "丰冈",
+                    "zh-Hant": "豐岡"
+                },
                 "type": "Local"
             },
             {
                 "ascending": false,
                 "calendar": "Weekday",
                 "startIndex": 6,
-                "startsHere": false,
-                "stops": [1117, 1124, 1129, 1134, 1137, 1145, 1156],
-                "terminates": true,
+                "startsHere": true,
+                "stops": [1117, 1124, 1129, 1134, 1138, 1148, 1163],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Toyooka",
+                    "ja": "豊岡",
+                    "ko": "토요오카",
+                    "zh-Hans": "丰冈",
+                    "zh-Hant": "豐岡"
+                },
                 "type": "Local"
             },
             {
                 "ascending": false,
                 "calendar": "Weekday",
                 "startIndex": 6,
-                "startsHere": false,
-                "stops": [1177, 1184, 1189, 1194, 1197, 1205, 1216],
-                "terminates": true,
+                "startsHere": true,
+                "stops": [1177, 1186, 1192, 1197, 1200, 1208, 1219],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Toyooka",
+                    "ja": "豊岡",
+                    "ko": "토요오카",
+                    "zh-Hans": "丰冈",
+                    "zh-Hant": "豐岡"
+                },
                 "type": "Local"
             },
             {
                 "ascending": false,
                 "calendar": "Weekday",
                 "startIndex": 6,
-                "startsHere": false,
-                "stops": [1227, 1234, 1239, 1244, 1247, 1255, 1266],
-                "terminates": true,
+                "startsHere": true,
+                "stops": [1227, 1234, 1242, 1247, 1250, 1259, 1271],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Toyooka",
+                    "ja": "豊岡",
+                    "ko": "토요오카",
+                    "zh-Hans": "丰冈",
+                    "zh-Hant": "豐岡"
+                },
                 "type": "Local"
             },
             {
                 "ascending": false,
                 "calendar": "Weekday",
                 "startIndex": 6,
-                "startsHere": false,
-                "stops": [1319, 1326, 1331, 1336, 1339, 1347, 1358],
-                "terminates": true,
+                "startsHere": true,
+                "stops": [1319, 1326, 1331, 1336, 1340, 1347, 1354],
+                "terminates": false,
+                "throughDest": {
+                    "en": "Amino",
+                    "ja": "網野",
+                    "ko": "아미노",
+                    "zh-Hans": "网野",
+                    "zh-Hant": "网野"
+                },
                 "type": "Local"
             },
             {
                 "ascending": false,
                 "calendar": "Weekday",
                 "startIndex": 6,
-                "startsHere": false,
-                "stops": [1353, 1360, 1365, 1370, 1373, 1381, 1392],
+                "startsHere": true,
+                "stops": [1353, 1360, 1365, 1370, 1373, 1381, 1387],
                 "terminates": true,
                 "type": "Local"
             }
         ],
-        "upHopTimesMinutes": [11, 8, 3, 5, 5, 7]
+        "upHopTimesMinutes": [8, 7, 3, 5, 5, 7]
     }
 ]
